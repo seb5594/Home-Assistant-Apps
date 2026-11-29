@@ -2,7 +2,7 @@
 # Home Assistant Apps by seb5594
 
 [![Home Assistant](https://img.shields.io/static/v1?label=Home%20Assistant&message=Add%20app%20repository&color=18BCF2&logo=homeassistant&logoColor=white&style=flat)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fseb5594%2FHome-Assistant-Apps)<br>
-[![catalog sync](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Apps/update.yml?branch=main&label=catalog%20sync&style=flat)](https://github.com/seb5594/Home-Assistant-Apps/actions/workflows/update.yml) ![apps](https://img.shields.io/static/v1?label=apps&message=16&color=1877A5&style=flat)<br>
+[![catalog sync](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Apps/update.yml?branch=main&label=catalog%20sync&style=flat)](https://github.com/seb5594/Home-Assistant-Apps/actions/workflows/update.yml) ![apps](https://img.shields.io/static/v1?label=apps&message=17&color=1877A5&style=flat)<br>
 [![synced](https://img.shields.io/github/last-commit/seb5594/Home-Assistant-Apps?label=synced&style=flat)](https://github.com/seb5594/Home-Assistant-Apps/commits/main)
 
 **🇬🇧 English** · [🇩🇪 Deutsch](README.de.md)
@@ -15,10 +15,11 @@ Welcome to my Home Assistant apps and add-ons! 🏠 From local backups to smart 
 
 ## Contents
 
-📦 **16 Apps** · ⬇ **671 known image pulls**
+📦 **17 Apps** · ⬇ **671 known image pulls**
 
 | 📦 App / Add-on | Version / HA | Architecture | ⬇ Pulls |
 | :--- | :---: | :---: | ---: |
+| <a href="#app-addon-rollback-manager-example-app"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Addon-Rollback-Manager-App/630403275bcaa5af94eb20b311dfc240ccbaddc0/example-app/icon.png" height="24" alt=""> <strong>Example App</strong><br><sub>Starting point for a new Home Assistant app.</sub></a> | <a href="#app-addon-rollback-manager-example-app">0.1.0</a> | <a href="#app-addon-rollback-manager-example-app">amd64<br>aarch64<br>armv7<br>armhf<br>i386</a> | <a href="#app-addon-rollback-manager-example-app">—</a> |
 | <a href="#app-assist-ai-router-assist_ai_router"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Assist-AI-Router-App/0723f5aef59246ff32c7bf82f46ff78ed4d535b9/assist_ai_router/icon.png" height="24" alt=""> <strong>Assist AI Router</strong><br><sub>Connect Assist to multiple AI providers.</sub></a> | <a href="#app-assist-ai-router-assist_ai_router">2026.11.21.1<br><sub>HA ≥ 2026.8.0</sub></a> | <a href="#app-assist-ai-router-assist_ai_router">amd64<br>aarch64</a> | <a href="#app-assist-ai-router-assist_ai_router">8</a> |
 | <a href="#app-caddy-forge-caddy-forge"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Caddy-Forge-App/a297514d596d0a97d2e7fe00cae8bf9032c455b3/caddy-forge/icon.png" height="24" alt=""> <strong>Caddy Forge</strong><br><sub>Build Caddy with the plugins you choose.</sub></a> | <a href="#app-caddy-forge-caddy-forge">2026.11.21.10</a> | <a href="#app-caddy-forge-caddy-forge">amd64<br>aarch64<br>armv7<br>armhf<br>i386</a> | <a href="#app-caddy-forge-caddy-forge">50</a> |
 | <a href="#app-docker-socket-proxy-docker-socket-proxy"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App/388d6f1dc61c31a704ddebc3db85b6541d0e36d7/docker-socket-proxy/icon.png" height="24" alt=""> <strong>Docker Socket Proxy</strong><br><sub>Read-only access to the Docker API.</sub></a> | <a href="#app-docker-socket-proxy-docker-socket-proxy">1.0.0</a> | <a href="#app-docker-socket-proxy-docker-socket-proxy">amd64<br>aarch64<br>armv7<br>armhf<br>i386</a> | <a href="#app-docker-socket-proxy-docker-socket-proxy">10</a> |
@@ -45,6 +46,31 @@ Tap any linked cell to jump straight to the app. Pulls are container image downl
 ## Apps
 
 <!-- Generated from the source repositories by the hass-workflows catalog action. -->
+<a name="app-addon-rollback-manager-example-app"></a>
+
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Addon-Rollback-Manager-App/630403275bcaa5af94eb20b311dfc240ccbaddc0/example-app/icon.png" height="48" alt=""><br>Example App
+
+A starting point for a Home Assistant app with the shared pipeline already wired in: validation, multi-architecture build, runtime tests, GHCR release and README badges.
+
+<p>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Addon-Rollback-Manager-App/blob/630403275bcaa5af94eb20b311dfc240ccbaddc0/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Addon-Rollback-Manager-App/blob/dev/example-app/CHANGELOG.md">Changelog</a><br>
+  <a href="https://github.com/seb5594/Home-Assistant-Addon-Rollback-Manager-App/releases"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=0.1.0&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a><br>
+  <img src="https://img.shields.io/static/v1?label=stage&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=arch&amp;message=amd64%20%C2%B7%20aarch64%20%C2%B7%20armv7%20%C2%B7%20armhf%20%C2%B7%20i386&amp;color=157F71&amp;style=flat" alt="arch" height="22"> <img src="https://img.shields.io/static/v1?label=mounts%20%28read-only%29&amp;message=config&amp;color=157F71&amp;style=flat" alt="mounts (read-only)" height="22"><br>
+  <a href="https://github.com/seb5594/Home-Assistant-Addon-Rollback-Manager-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Addon-Rollback-Manager-App/ci.yml?branch=dev&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <a href="https://github.com/seb5594/Home-Assistant-Addon-Rollback-Manager-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Addon-Rollback-Manager-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
+  📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-example-app">Container image</a>
+</p>
+
+<details>
+<summary>Build, image and repository details</summary>
+
+[Pinned commit 6304032](https://github.com/seb5594/Home-Assistant-Addon-Rollback-Manager-App/commit/630403275bcaa5af94eb20b311dfc240ccbaddc0)
+
+</details>
+
+[⬆ Back to overview](#catalog-overview)
+
+---
+
 <a name="app-assist-ai-router-assist_ai_router"></a>
 
 ### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Assist-AI-Router-App/0723f5aef59246ff32c7bf82f46ff78ed4d535b9/assist_ai_router/icon.png" height="48" alt=""><br>Assist AI Router

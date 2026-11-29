@@ -1,5 +1,9 @@
 [
   {
+    "repository": "seb5594/Home-Assistant-Addon-Rollback-Manager-App",
+    "commit": "630403275bcaa5af94eb20b311dfc240ccbaddc0"
+  },
+  {
     "repository": "seb5594/Home-Assistant-Assist-AI-Router-App",
     "commit": "0723f5aef59246ff32c7bf82f46ff78ed4d535b9"
   },

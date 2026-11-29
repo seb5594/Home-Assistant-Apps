@@ -47,3 +47,6 @@
 [submodule "WiFi-Drone"]
 	path = WiFi-Drone
 	url = https://github.com/seb5594/Home-Assistant-WiFi-Drone-App.git
+[submodule "Addon-Rollback-Manager"]
+	path = Addon-Rollback-Manager
+	url = https://github.com/seb5594/Home-Assistant-Addon-Rollback-Manager-App.git
