@@ -5,66 +5,66 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Assist-AI-Router-App",
-    "commit": "0723f5aef59246ff32c7bf82f46ff78ed4d535b9"
+    "commit": "3e87af0ad8524b6747965902f362b098b015de8a"
   },
   {
     "repository": "seb5594/Home-Assistant-Caddy-Forge-App",
-    "commit": "a297514d596d0a97d2e7fe00cae8bf9032c455b3"
+    "commit": "1fb6ca98288510e2853f4446b6d77ab5e4a76746"
   },
   {
     "repository": "seb5594/Home-Assistant-Docker-Socket-Proxy-App",
-    "commit": "388d6f1dc61c31a704ddebc3db85b6541d0e36d7"
+    "commit": "3262edd82ded03956a833f243db50d476d94a0d6"
   },
   {
     "repository": "seb5594/Home-Assistant-Git-Exporter-Addon",
-    "commit": "b9fb2325b1733665d7b742d02f27a569dacd0088"
+    "commit": "7ccf489be0c7c3f3a31b57fbe4330be920e2a0a5"
   },
   {
     "repository": "seb5594/Home-Assistant-Gitea-MCP-Server-App",
-    "commit": "b796b16ff0c93d70fdd6969706043fb19c04067a"
+    "commit": "b4e428597a1b2087e7bbcd50bdfc9b514caf0cd4"
   },
   {
     "repository": "seb5594/Home-Assistant-Gitea-Mirror-App",
-    "commit": "d106bfd2e0d92230681cd487792ec334a05666c2"
+    "commit": "d2811bc0fa4ca0ac23cf62587844d646270e78a0"
   },
   {
     "repository": "seb5594/Home-Assistant-Gitea-Runner-App",
-    "commit": "ec17f69b7d69d3400657446aca836265b8917daa"
+    "commit": "5a56776be680bead09d359b69a0e2db527995476"
   },
   {
     "repository": "seb5594/Home-Assistant-Mail-Forwarder-App",
-    "commit": "8786a1f1c6304290f0413801b2d5160395a6ad4a"
+    "commit": "be890e4196abf2df4c012cf5143776e7eb608b95"
   },
   {
     "repository": "seb5594/Home-Assistant-NPMplus-App",
-    "commit": "32e2e6d267d12547af8e14d4de3e70e9b41a54c3"
+    "commit": "2391e71b2c8d3772fe093e979e93b6b446d9c0b8"
   },
   {
     "repository": "seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App",
-    "commit": "667f2ff5f593cfb1548dd49ba606d8a46d3952f4"
+    "commit": "dd99b7e94c4e1b6fa570f241ed3651e38242417e"
   },
   {
     "repository": "seb5594/Home-Assistant-Renovate-App",
-    "commit": "8d837572f850f1c35fd68319b34d05d0d4a9b0af"
+    "commit": "aaf76d66b821e946df7d7f8992c84e767f93f378"
   },
   {
     "repository": "seb5594/Home-Assistant-Rsync-Local-Addon",
-    "commit": "f03826edc2b76203febe7b054304ff0f605ab3b9"
+    "commit": "4c5aa13eb4a8302a52b5c76ab1fbf36ddb753ab7"
   },
   {
     "repository": "seb5594/Home-Assistant-Tuya-Breaker-App",
-    "commit": "fead167486ea238930dad4fcc0b52f206ff1cdb3"
+    "commit": "8c2f33b25ea716a28beb449783f213ddb46b9a6b"
   },
   {
     "repository": "seb5594/Home-Assistant-UnTuyaOS3-App",
-    "commit": "a29def0c819f6725a077d6d027cf313153faa08f"
+    "commit": "8b3d9a1d27b305f37ec4b56f1b660ef5b0df61cd"
   },
   {
     "repository": "seb5594/Home-Assistant-WiFi-Drone-App",
-    "commit": "c1e019821d04e1d8ad6d3c588ab719f7304e7f0b"
+    "commit": "c79499cbc38e4c495e7ec0aec5f5073e50470aed"
   },
   {
     "repository": "seb5594/Home-Assistant-WiFi-Helper-App",
-    "commit": "7fbfc19b8624a2cf7fbcf3df3109b5479ecaa833"
+    "commit": "936e923584b1e1cb56cc47410933690b294d7e50"
   }
 ]
