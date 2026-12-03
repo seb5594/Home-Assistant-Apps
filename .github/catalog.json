@@ -25,7 +25,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Gitea-Mirror-App",
-    "commit": "d2811bc0fa4ca0ac23cf62587844d646270e78a0"
+    "commit": "14665bdf3f2689a38302aa9fc0f72bd094522a9b"
   },
   {
     "repository": "seb5594/Home-Assistant-Gitea-Runner-App",
@@ -45,7 +45,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Renovate-App",
-    "commit": "0f6336a9e36395b02690079f55d058db8d582f04"
+    "commit": "d4cb9ac0875c2ccda0a75698b005109b590e59e9"
   },
   {
     "repository": "seb5594/Home-Assistant-Rsync-Local-Addon",
