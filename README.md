@@ -15,7 +15,7 @@ Welcome to my Home Assistant apps and add-ons! 🏠 From local backups to smart 
 
 ## Contents
 
-📦 **17 Apps** · ⬇ **669 known image pulls**
+📦 **17 Apps** · ⬇ **679 known image pulls**
 
 | 📦 App / Add-on | Version / HA | Architecture | ⬇ Pulls |
 | :--- | :---: | :---: | ---: |
@@ -30,7 +30,7 @@ Welcome to my Home Assistant apps and add-ons! 🏠 From local backups to smart 
 | <a href="#app-mail-forwarder-mail_forwarder"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Mail-Forwarder-App/be890e4196abf2df4c012cf5143776e7eb608b95/mail_forwarder/icon.png" height="24" alt=""> <strong>Mail Forwarder</strong><br><sub>Forward mail from your own domains.</sub></a> | <a href="#app-mail-forwarder-mail_forwarder">2026.11.20.4</a> | <a href="#app-mail-forwarder-mail_forwarder">amd64<br>aarch64<br>armv7<br>armhf<br>i386</a> | <a href="#app-mail-forwarder-mail_forwarder">15</a> |
 | <a href="#app-npmplus-npmplus"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-NPMplus-App/2391e71b2c8d3772fe093e979e93b6b446d9c0b8/npmplus/icon.png" height="24" alt=""> <strong>NPMplus</strong><br><sub>Reverse proxy with TLS and HTTP/3.</sub></a> | <a href="#app-npmplus-npmplus">2026.11.21.8</a> | <a href="#app-npmplus-npmplus">amd64<br>aarch64</a> | <a href="#app-npmplus-npmplus">74</a> |
 | <a href="#app-playstation-vr-camera-loader-sony_playstation_vr_camera_loader"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App/d2f42371bc8bfdfc2ee0ae433605fe4e8a570a49/sony_playstation_vr_camera_loader/icon.png" height="24" alt=""> <strong>Sony PlayStation VR Camera Loader</strong><br><sub>Reuse your PlayStation camera for Assist.</sub></a> | <a href="#app-playstation-vr-camera-loader-sony_playstation_vr_camera_loader">1.0.0-beta.6</a> | <a href="#app-playstation-vr-camera-loader-sony_playstation_vr_camera_loader">amd64<br>aarch64<br>armv7<br>armhf<br>i386</a> | <a href="#app-playstation-vr-camera-loader-sony_playstation_vr_camera_loader">24</a> |
-| <a href="#app-renovate-renovate"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Renovate-App/019c98ede5a5a4282e37c8f45d01dda1539a287b/renovate/icon.png" height="24" alt=""> <strong>Renovate</strong><br><sub>Keep repository dependencies up to date.</sub></a> | <a href="#app-renovate-renovate">2026.12.05</a> | <a href="#app-renovate-renovate">amd64<br>aarch64<br>armv7<br>armhf<br>i386</a> | <a href="#app-renovate-renovate">145</a> |
+| <a href="#app-renovate-renovate"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Renovate-App/a73231b4388976f31717749574183ddb5bafaa9a/renovate/icon.png" height="24" alt=""> <strong>Renovate</strong><br><sub>Keep repository dependencies up to date.</sub></a> | <a href="#app-renovate-renovate">2026.12.05</a> | <a href="#app-renovate-renovate">amd64<br>aarch64<br>armv7<br>armhf<br>i386</a> | <a href="#app-renovate-renovate">155</a> |
 | <a href="#app-rsync-local-rsync-local"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Rsync-Local-Addon/4c5aa13eb4a8302a52b5c76ab1fbf36ddb753ab7/rsync-local/icon.png" height="24" alt=""> <strong>Rsync Local</strong><br><sub>Back up HA files to a local USB drive.</sub></a> | <a href="#app-rsync-local-rsync-local">1.75.1</a> | <a href="#app-rsync-local-rsync-local">amd64<br>aarch64<br>armv7<br>armhf<br>i386</a> | <a href="#app-rsync-local-rsync-local">32</a> |
 | <a href="#app-tuya-breaker-tuya_breaker"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Tuya-Breaker-App/d3f41c439669bdf8f9f9437708a26ebe5fb32fc6/tuya_breaker/icon.png" height="24" alt=""> <strong>Tuya Breaker</strong><br><sub>A workspace for compatible Tuya devices.</sub></a> | <a href="#app-tuya-breaker-tuya_breaker">2026.11.26</a> | <a href="#app-tuya-breaker-tuya_breaker">amd64<br>aarch64<br>armv7<br>armhf<br>i386</a> | <a href="#app-tuya-breaker-tuya_breaker">21</a> |
 | <a href="#app-untuyaos3-untuyaos3"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-UnTuyaOS3-App/867f62b2972a207bba33415972567a106a7fa42a/untuyaos3/icon.png" height="24" alt=""> <strong>UnTuyaOS3</strong><br><sub>Flash compatible Tuya devices with open firmware.</sub></a> | <a href="#app-untuyaos3-untuyaos3">2026.11.26</a> | <a href="#app-untuyaos3-untuyaos3">amd64<br>aarch64<br>armv7<br>armhf<br>i386</a> | <a href="#app-untuyaos3-untuyaos3">14</a> |
@@ -324,14 +324,14 @@ A far-field microphone for Assist, made from a PlayStation 4 / PlayStation VR ca
 
 <a name="app-renovate-renovate"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Renovate-App/019c98ede5a5a4282e37c8f45d01dda1539a287b/renovate/icon.png" height="48" alt=""><br>Renovate
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Renovate-App/a73231b4388976f31717749574183ddb5bafaa9a/renovate/icon.png" height="48" alt=""><br>Renovate
 
 Keeps the dependencies of your GitHub, GitLab, Gitea and Forgejo repositories up to date. Renovate opens a pull request when something you use has a new version, and this app runs it on your Home Assistant with a web interface, a schedule and optional webhooks.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/blob/019c98ede5a5a4282e37c8f45d01dda1539a287b/renovate/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/blob/main/renovate/CHANGELOG.md">Changelog</a><br>
-  <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/releases"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=2026.12.05&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=145&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
-  <img src="https://img.shields.io/static/v1?label=stage&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%2077.9%20%C2%B7%20aarch64%2077.4%20%C2%B7%20armv7%2074.2%20%C2%B7%20armhf%2075.6%20%C2%B7%20i386%2077.3%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"> <img src="https://img.shields.io/static/v1?label=mounts%20%28read-only%29&amp;message=addon_config%20%C2%B7%20ssl&amp;color=157F71&amp;style=flat" alt="mounts (read-only)" height="22"><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/blob/a73231b4388976f31717749574183ddb5bafaa9a/renovate/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/blob/main/renovate/CHANGELOG.md">Changelog</a><br>
+  <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/releases/tag/2026.12.05"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=2026.12.05&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=155&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
+  <img src="https://img.shields.io/static/v1?label=stage&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%2078.2%20%C2%B7%20aarch64%2077.7%20%C2%B7%20armv7%2074.5%20%C2%B7%20armhf%2075.8%20%C2%B7%20i386%2077.5%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"> <img src="https://img.shields.io/static/v1?label=mounts%20%28read-only%29&amp;message=addon_config%20%C2%B7%20ssl&amp;color=157F71&amp;style=flat" alt="mounts (read-only)" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Renovate-App/ci.yml?branch=main&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <img src="https://img.shields.io/static/v1?label=runtime%20tests&amp;message=120%20passed&amp;color=2F855A&amp;style=flat" alt="runtime tests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Renovate-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-renovate-app">Container image</a>
 </p>
@@ -339,7 +339,7 @@ Keeps the dependencies of your GitHub, GitLab, Gitea and Forgejo repositories up
 <details>
 <summary>Build, image and repository details</summary>
 
-[Pinned commit 019c98e](https://github.com/seb5594/Home-Assistant-Renovate-App/commit/019c98ede5a5a4282e37c8f45d01dda1539a287b)
+[Pinned commit a73231b](https://github.com/seb5594/Home-Assistant-Renovate-App/commit/a73231b4388976f31717749574183ddb5bafaa9a)
 
 </details>
 
