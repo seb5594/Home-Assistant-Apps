@@ -25,11 +25,11 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Gitea-Mirror-App",
-    "commit": "a3791a3d99f0f8fdc89df1da90412abc05443048"
+    "commit": "031cb8fbbc92227b41350f4a1ee895fbb27c9c52"
   },
   {
     "repository": "seb5594/Home-Assistant-Gitea-Runner-App",
-    "commit": "5a56776be680bead09d359b69a0e2db527995476"
+    "commit": "a149c2fc9b25ade677377f51b4e16a67401e4af6"
   },
   {
     "repository": "seb5594/Home-Assistant-Mail-Forwarder-App",

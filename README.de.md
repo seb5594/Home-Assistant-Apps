@@ -15,7 +15,7 @@ Willkommen in meiner Sammlung an Home-Assistant-Apps und Add-ons! 🏠 Von lokal
 
 ## Inhaltsverzeichnis
 
-📦 **17 Apps** · ⬇ **661 bekannte Image-Pulls**
+📦 **17 Apps** · ⬇ **665 bekannte Image-Pulls**
 
 | 📦 App / Add-on | Version / HA | Architektur | ⬇ Pulls |
 | :--- | :---: | :---: | ---: |
@@ -25,8 +25,8 @@ Willkommen in meiner Sammlung an Home-Assistant-Apps und Add-ons! 🏠 Von lokal
 | <a href="#app-docker-socket-proxy-docker-socket-proxy"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App/3262edd82ded03956a833f243db50d476d94a0d6/docker-socket-proxy/icon.png" height="24" alt=""> <strong>Docker Socket Proxy</strong><br><sub>Lesezugriff auf die Docker-API.</sub></a> | <a href="#app-docker-socket-proxy-docker-socket-proxy">1.0.0</a> | <a href="#app-docker-socket-proxy-docker-socket-proxy">amd64<br>aarch64<br>armv7<br>armhf<br>i386</a> | <a href="#app-docker-socket-proxy-docker-socket-proxy">10</a> |
 | <a href="#app-git-exporter-git-exporter"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Git-Exporter-Addon/7ccf489be0c7c3f3a31b57fbe4330be920e2a0a5/git-exporter/icon.png" height="24" alt=""> <strong>Home Assistant Git Exporter</strong><br><sub>HA-Konfiguration in Git sichern.</sub></a> | <a href="#app-git-exporter-git-exporter">2.0.0-beta.3</a> | <a href="#app-git-exporter-git-exporter">amd64<br>aarch64<br>armv7<br>armhf<br>i386</a> | <a href="#app-git-exporter-git-exporter">85</a> |
 | <a href="#app-gitea-mcp-server-gitea_mcp_server"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-MCP-Server-App/b4e428597a1b2087e7bbcd50bdfc9b514caf0cd4/gitea_mcp_server/icon.png" height="24" alt=""> <strong>Gitea MCP-Server</strong><br><sub>MCP-Clients mit Gitea verbinden.</sub></a> | <a href="#app-gitea-mcp-server-gitea_mcp_server">1.13.0</a> | <a href="#app-gitea-mcp-server-gitea_mcp_server">amd64<br>aarch64</a> | <a href="#app-gitea-mcp-server-gitea_mcp_server">132</a> |
-| <a href="#app-gitea-mirror-gitea_mirror"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-Mirror-App/a3791a3d99f0f8fdc89df1da90412abc05443048/gitea_mirror/icon.png" height="24" alt=""> <strong>Gitea Mirror</strong><br><sub>Git-Repositorys automatisch nach Gitea spiegeln.</sub></a> | <a href="#app-gitea-mirror-gitea_mirror">3.63.0</a> | <a href="#app-gitea-mirror-gitea_mirror">amd64<br>aarch64</a> | <a href="#app-gitea-mirror-gitea_mirror">4</a> |
-| <a href="#app-gitea-runner-gitea_runner"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-Runner-App/5a56776be680bead09d359b69a0e2db527995476/gitea_runner/icon.png" height="24" alt=""> <strong>Gitea Runner</strong><br><sub>Gitea Actions in einer isolierten App ausführen.</sub></a> | <a href="#app-gitea-runner-gitea_runner">6.1.0</a> | <a href="#app-gitea-runner-gitea_runner">amd64<br>aarch64</a> | <a href="#app-gitea-runner-gitea_runner">9</a> |
+| <a href="#app-gitea-mirror-gitea_mirror"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-Mirror-App/031cb8fbbc92227b41350f4a1ee895fbb27c9c52/gitea_mirror/icon.png" height="24" alt=""> <strong>Gitea Mirror</strong><br><sub>Git-Repositorys automatisch nach Gitea spiegeln.</sub></a> | <a href="#app-gitea-mirror-gitea_mirror">3.68.1</a> | <a href="#app-gitea-mirror-gitea_mirror">amd64<br>aarch64</a> | <a href="#app-gitea-mirror-gitea_mirror">4</a> |
+| <a href="#app-gitea-runner-gitea_runner"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-Runner-App/a149c2fc9b25ade677377f51b4e16a67401e4af6/gitea_runner/icon.png" height="24" alt=""> <strong>Gitea Runner</strong><br><sub>Gitea Actions in einer isolierten App ausführen.</sub></a> | <a href="#app-gitea-runner-gitea_runner">6.2.0</a> | <a href="#app-gitea-runner-gitea_runner">amd64<br>aarch64</a> | <a href="#app-gitea-runner-gitea_runner">13</a> |
 | <a href="#app-mail-forwarder-mail_forwarder"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Mail-Forwarder-App/be890e4196abf2df4c012cf5143776e7eb608b95/mail_forwarder/icon.png" height="24" alt=""> <strong>Mail Forwarder</strong><br><sub>E-Mails eigener Domains weiterleiten.</sub></a> | <a href="#app-mail-forwarder-mail_forwarder">2026.11.20.4</a> | <a href="#app-mail-forwarder-mail_forwarder">amd64<br>aarch64<br>armv7<br>armhf<br>i386</a> | <a href="#app-mail-forwarder-mail_forwarder">15</a> |
 | <a href="#app-npmplus-npmplus"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-NPMplus-App/2391e71b2c8d3772fe093e979e93b6b446d9c0b8/npmplus/icon.png" height="24" alt=""> <strong>NPMplus</strong><br><sub>Reverse Proxy mit TLS und HTTP/3.</sub></a> | <a href="#app-npmplus-npmplus">2026.11.21.8</a> | <a href="#app-npmplus-npmplus">amd64<br>aarch64</a> | <a href="#app-npmplus-npmplus">74</a> |
 | <a href="#app-playstation-vr-camera-loader-sony_playstation_vr_camera_loader"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App/d2f42371bc8bfdfc2ee0ae433605fe4e8a570a49/sony_playstation_vr_camera_loader/icon.png" height="24" alt=""> <strong>Sony PlayStation VR Camera Loader</strong><br><sub>Deine PlayStation-Kamera für Assist nutzen.</sub></a> | <a href="#app-playstation-vr-camera-loader-sony_playstation_vr_camera_loader">1.0.0-beta.6</a> | <a href="#app-playstation-vr-camera-loader-sony_playstation_vr_camera_loader">amd64<br>aarch64<br>armv7<br>armhf<br>i386</a> | <a href="#app-playstation-vr-camera-loader-sony_playstation_vr_camera_loader">24</a> |
@@ -199,13 +199,13 @@ Connect MCP clients to your Gitea repositories, files, issues and pull requests 
 
 <a name="app-gitea-mirror-gitea_mirror"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-Mirror-App/a3791a3d99f0f8fdc89df1da90412abc05443048/gitea_mirror/icon.png" height="48" alt=""><br>Gitea Mirror
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-Mirror-App/031cb8fbbc92227b41350f4a1ee895fbb27c9c52/gitea_mirror/icon.png" height="48" alt=""><br>Gitea Mirror
 
 Mirrors repositories from GitHub, GitLab or another Gitea to your own Gitea and keeps them up to date, with the original web interface inside Home Assistant.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/blob/a3791a3d99f0f8fdc89df1da90412abc05443048/gitea_mirror/README.md">Englische Dokumentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/blob/dev/gitea_mirror/CHANGELOG.md">Änderungen</a><br>
-  <a href="https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/releases"><img src="https://img.shields.io/static/v1?label=App-Version&amp;message=3.63.0&amp;color=1877A5&amp;style=flat" alt="App-Version" height="26"></a> <img src="https://img.shields.io/static/v1?label=Image-Pulls&amp;message=4&amp;color=1877A5&amp;style=flat" alt="Image-Pulls" height="26"><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/blob/031cb8fbbc92227b41350f4a1ee895fbb27c9c52/gitea_mirror/README.md">Englische Dokumentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/blob/dev/gitea_mirror/CHANGELOG.md">Änderungen</a><br>
+  <a href="https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/releases"><img src="https://img.shields.io/static/v1?label=App-Version&amp;message=3.68.1&amp;color=1877A5&amp;style=flat" alt="App-Version" height="26"></a> <img src="https://img.shields.io/static/v1?label=Image-Pulls&amp;message=4&amp;color=1877A5&amp;style=flat" alt="Image-Pulls" height="26"><br>
   <img src="https://img.shields.io/static/v1?label=Status&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="Status" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=Architektur%20%26%20Gr%C3%B6%C3%9Fe&amp;message=amd64%20591.2%20%C2%B7%20aarch64%20587.2%20MiB&amp;color=157F71&amp;style=flat" alt="Architektur &amp; Größe" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Gitea-Mirror-App/ci.yml?branch=dev&amp;label=Pr%C3%BCfungen&amp;style=flat" alt="Prüfungen" height="20"></a> <img src="https://img.shields.io/static/v1?label=Laufzeittests&amp;message=24%20bestanden&amp;color=2F855A&amp;style=flat" alt="Laufzeittests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Gitea-Mirror-App?label=Issues&amp;style=flat" alt="Issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-gitea_mirror-app">Container-Image</a>
@@ -214,7 +214,7 @@ Mirrors repositories from GitHub, GitLab or another Gitea to your own Gitea and 
 <details>
 <summary>Build-, Image- und Repository-Details</summary>
 
-[Fixierter Commit a3791a3](https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/commit/a3791a3d99f0f8fdc89df1da90412abc05443048)
+[Fixierter Commit 031cb8f](https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/commit/031cb8fbbc92227b41350f4a1ee895fbb27c9c52)
 
 </details>
 
@@ -224,14 +224,14 @@ Mirrors repositories from GitHub, GitLab or another Gitea to your own Gitea and 
 
 <a name="app-gitea-runner-gitea_runner"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-Runner-App/5a56776be680bead09d359b69a0e2db527995476/gitea_runner/icon.png" height="48" alt=""><br>Gitea Runner
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-Runner-App/a149c2fc9b25ade677377f51b4e16a67401e4af6/gitea_runner/icon.png" height="48" alt=""><br>Gitea Runner
 
 Runs the Actions workflows of your own Gitea on Home Assistant, inside an isolated app.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-Gitea-Runner-App/blob/5a56776be680bead09d359b69a0e2db527995476/gitea_runner/README.md">Englische Dokumentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Gitea-Runner-App/blob/dev/gitea_runner/CHANGELOG.md">Änderungen</a><br>
-  <a href="https://github.com/seb5594/Home-Assistant-Gitea-Runner-App/releases/tag/v6.1.0"><img src="https://img.shields.io/static/v1?label=App-Version&amp;message=6.1.0&amp;color=1877A5&amp;style=flat" alt="App-Version" height="26"></a> <img src="https://img.shields.io/static/v1?label=Image-Pulls&amp;message=9&amp;color=1877A5&amp;style=flat" alt="Image-Pulls" height="26"><br>
-  <img src="https://img.shields.io/static/v1?label=Status&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="Status" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=Architektur%20%26%20Gr%C3%B6%C3%9Fe&amp;message=amd64%2053.1%20%C2%B7%20aarch64%2052.1%20MiB&amp;color=157F71&amp;style=flat" alt="Architektur &amp; Größe" height="22"><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Gitea-Runner-App/blob/a149c2fc9b25ade677377f51b4e16a67401e4af6/gitea_runner/README.md">Englische Dokumentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Gitea-Runner-App/blob/dev/gitea_runner/CHANGELOG.md">Änderungen</a><br>
+  <a href="https://github.com/seb5594/Home-Assistant-Gitea-Runner-App/releases/tag/v6.2.0"><img src="https://img.shields.io/static/v1?label=App-Version&amp;message=6.2.0&amp;color=1877A5&amp;style=flat" alt="App-Version" height="26"></a> <img src="https://img.shields.io/static/v1?label=Image-Pulls&amp;message=13&amp;color=1877A5&amp;style=flat" alt="Image-Pulls" height="26"><br>
+  <img src="https://img.shields.io/static/v1?label=Status&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="Status" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=Architektur%20%26%20Gr%C3%B6%C3%9Fe&amp;message=amd64%2053.6%20%C2%B7%20aarch64%2052.6%20MiB&amp;color=157F71&amp;style=flat" alt="Architektur &amp; Größe" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Gitea-Runner-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Gitea-Runner-App/ci.yml?branch=dev&amp;label=Pr%C3%BCfungen&amp;style=flat" alt="Prüfungen" height="20"></a> <img src="https://img.shields.io/static/v1?label=Laufzeittests&amp;message=13%20bestanden&amp;color=2F855A&amp;style=flat" alt="Laufzeittests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-Gitea-Runner-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Gitea-Runner-App?label=Issues&amp;style=flat" alt="Issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-gitea_runner-app">Container-Image</a>
 </p>
@@ -239,7 +239,7 @@ Runs the Actions workflows of your own Gitea on Home Assistant, inside an isolat
 <details>
 <summary>Build-, Image- und Repository-Details</summary>
 
-[Fixierter Commit 5a56776](https://github.com/seb5594/Home-Assistant-Gitea-Runner-App/commit/5a56776be680bead09d359b69a0e2db527995476)
+[Fixierter Commit a149c2f](https://github.com/seb5594/Home-Assistant-Gitea-Runner-App/commit/a149c2fc9b25ade677377f51b4e16a67401e4af6)
 
 </details>
 
