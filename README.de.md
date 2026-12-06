@@ -15,7 +15,7 @@ Willkommen in meiner Sammlung an Home-Assistant-Apps und Add-ons! 🏠 Von lokal
 
 ## Inhaltsverzeichnis
 
-📦 **17 Apps** · ⬇ **687 bekannte Image-Pulls**
+📦 **17 Apps** · ⬇ **697 bekannte Image-Pulls**
 
 | 📦 App / Add-on | Version / HA | Architektur | ⬇ Pulls |
 | :--- | :---: | :---: | ---: |
@@ -30,7 +30,7 @@ Willkommen in meiner Sammlung an Home-Assistant-Apps und Add-ons! 🏠 Von lokal
 | <a href="#app-mail-forwarder-mail_forwarder"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Mail-Forwarder-App/be890e4196abf2df4c012cf5143776e7eb608b95/mail_forwarder/icon.png" height="24" alt=""> <strong>Mail Forwarder</strong><br><sub>E-Mails eigener Domains weiterleiten.</sub></a> | <a href="#app-mail-forwarder-mail_forwarder">2026.11.20.4</a> | <a href="#app-mail-forwarder-mail_forwarder">amd64<br>aarch64<br>armv7<br>armhf<br>i386</a> | <a href="#app-mail-forwarder-mail_forwarder">15</a> |
 | <a href="#app-npmplus-npmplus"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-NPMplus-App/2391e71b2c8d3772fe093e979e93b6b446d9c0b8/npmplus/icon.png" height="24" alt=""> <strong>NPMplus</strong><br><sub>Reverse Proxy mit TLS und HTTP/3.</sub></a> | <a href="#app-npmplus-npmplus">2026.11.21.8</a> | <a href="#app-npmplus-npmplus">amd64<br>aarch64</a> | <a href="#app-npmplus-npmplus">74</a> |
 | <a href="#app-playstation-vr-camera-loader-sony_playstation_vr_camera_loader"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App/d2f42371bc8bfdfc2ee0ae433605fe4e8a570a49/sony_playstation_vr_camera_loader/icon.png" height="24" alt=""> <strong>Sony PlayStation VR Camera Loader</strong><br><sub>Deine PlayStation-Kamera für Assist nutzen.</sub></a> | <a href="#app-playstation-vr-camera-loader-sony_playstation_vr_camera_loader">1.0.0-beta.6</a> | <a href="#app-playstation-vr-camera-loader-sony_playstation_vr_camera_loader">amd64<br>aarch64<br>armv7<br>armhf<br>i386</a> | <a href="#app-playstation-vr-camera-loader-sony_playstation_vr_camera_loader">24</a> |
-| <a href="#app-renovate-renovate"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Renovate-App/fd6e24c31db48f1bb607f46185ce65d555990fdf/renovate/icon.png" height="24" alt=""> <strong>Renovate</strong><br><sub>Repository-Abhängigkeiten aktuell halten.</sub></a> | <a href="#app-renovate-renovate">2026.12.06</a> | <a href="#app-renovate-renovate">amd64<br>aarch64<br>armv7<br>armhf<br>i386</a> | <a href="#app-renovate-renovate">155</a> |
+| <a href="#app-renovate-renovate"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Renovate-App/6bfa32669d089ce527a7e34f62a6434e7692fd74/renovate/icon.png" height="24" alt=""> <strong>Renovate</strong><br><sub>Repository-Abhängigkeiten aktuell halten.</sub></a> | <a href="#app-renovate-renovate">2026.12.06</a> | <a href="#app-renovate-renovate">amd64<br>aarch64<br>armv7<br>armhf<br>i386</a> | <a href="#app-renovate-renovate">165</a> |
 | <a href="#app-rsync-local-rsync-local"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Rsync-Local-Addon/4c5aa13eb4a8302a52b5c76ab1fbf36ddb753ab7/rsync-local/icon.png" height="24" alt=""> <strong>Rsync Local</strong><br><sub>HA-Dateien lokal auf USB sichern.</sub></a> | <a href="#app-rsync-local-rsync-local">1.75.1</a> | <a href="#app-rsync-local-rsync-local">amd64<br>aarch64<br>armv7<br>armhf<br>i386</a> | <a href="#app-rsync-local-rsync-local">32</a> |
 | <a href="#app-tuya-breaker-tuya_breaker"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Tuya-Breaker-App/d3f41c439669bdf8f9f9437708a26ebe5fb32fc6/tuya_breaker/icon.png" height="24" alt=""> <strong>Tuya Breaker</strong><br><sub>Eine Toolbox für kompatible Tuya-Geräte.</sub></a> | <a href="#app-tuya-breaker-tuya_breaker">2026.11.26</a> | <a href="#app-tuya-breaker-tuya_breaker">amd64<br>aarch64<br>armv7<br>armhf<br>i386</a> | <a href="#app-tuya-breaker-tuya_breaker">21</a> |
 | <a href="#app-untuyaos3-untuyaos3"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-UnTuyaOS3-App/867f62b2972a207bba33415972567a106a7fa42a/untuyaos3/icon.png" height="24" alt=""> <strong>UnTuyaOS3</strong><br><sub>Kompatible Tuya-Geräte mit offener Firmware flashen.</sub></a> | <a href="#app-untuyaos3-untuyaos3">2026.11.26</a> | <a href="#app-untuyaos3-untuyaos3">amd64<br>aarch64<br>armv7<br>armhf<br>i386</a> | <a href="#app-untuyaos3-untuyaos3">14</a> |
@@ -324,13 +324,13 @@ A far-field microphone for Assist, made from a PlayStation 4 / PlayStation VR ca
 
 <a name="app-renovate-renovate"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Renovate-App/fd6e24c31db48f1bb607f46185ce65d555990fdf/renovate/icon.png" height="48" alt=""><br>Renovate
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Renovate-App/6bfa32669d089ce527a7e34f62a6434e7692fd74/renovate/icon.png" height="48" alt=""><br>Renovate
 
 Abhängigkeiten veralten unbemerkt: ein Docker-Tag hier, eine GitHub Action dort, ein Python-Paket in deiner Custom Integration. **Renovate** beobachtet deine Repositories und öffnet einen Pull Request, sobald es von etwas, das du nutzt, eine neue Version gibt. Aus einer lästigen Pflicht wird eine Prüfung. Diese App betreibt Renovate **auf deinem eigenen Home Assistant**, neben deinem eigenen Git-Server, mit einer Weboberfläche ohne Kommandozeile.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/blob/fd6e24c31db48f1bb607f46185ce65d555990fdf/README.de.md">Quellcode &amp; Dokumentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/blob/main/renovate/CHANGELOG.md">Änderungen</a><br>
-  <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/releases"><img src="https://img.shields.io/static/v1?label=App-Version&amp;message=2026.12.06&amp;color=1877A5&amp;style=flat" alt="App-Version" height="26"></a> <img src="https://img.shields.io/static/v1?label=Image-Pulls&amp;message=155&amp;color=1877A5&amp;style=flat" alt="Image-Pulls" height="26"><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/blob/6bfa32669d089ce527a7e34f62a6434e7692fd74/README.de.md">Quellcode &amp; Dokumentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/blob/main/renovate/CHANGELOG.md">Änderungen</a><br>
+  <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/releases/tag/2026.12.06"><img src="https://img.shields.io/static/v1?label=App-Version&amp;message=2026.12.06&amp;color=1877A5&amp;style=flat" alt="App-Version" height="26"></a> <img src="https://img.shields.io/static/v1?label=Image-Pulls&amp;message=165&amp;color=1877A5&amp;style=flat" alt="Image-Pulls" height="26"><br>
   <img src="https://img.shields.io/static/v1?label=Status&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="Status" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=Architektur%20%26%20Gr%C3%B6%C3%9Fe&amp;message=amd64%2078.2%20%C2%B7%20aarch64%2077.7%20%C2%B7%20armv7%2074.5%20%C2%B7%20armhf%2075.8%20%C2%B7%20i386%2077.5%20MiB&amp;color=157F71&amp;style=flat" alt="Architektur &amp; Größe" height="22"> <img src="https://img.shields.io/static/v1?label=mounts%20%28read-only%29&amp;message=addon_config%20%C2%B7%20ssl&amp;color=157F71&amp;style=flat" alt="mounts (read-only)" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Renovate-App/ci.yml?branch=main&amp;label=Pr%C3%BCfungen&amp;style=flat" alt="Prüfungen" height="20"></a> <img src="https://img.shields.io/static/v1?label=Laufzeittests&amp;message=120%20bestanden&amp;color=2F855A&amp;style=flat" alt="Laufzeittests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Renovate-App?label=Issues&amp;style=flat" alt="Issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-renovate-app">Container-Image</a>
@@ -339,7 +339,7 @@ Abhängigkeiten veralten unbemerkt: ein Docker-Tag hier, eine GitHub Action dort
 <details>
 <summary>Build-, Image- und Repository-Details</summary>
 
-[Fixierter Commit fd6e24c](https://github.com/seb5594/Home-Assistant-Renovate-App/commit/fd6e24c31db48f1bb607f46185ce65d555990fdf)
+[Fixierter Commit 6bfa326](https://github.com/seb5594/Home-Assistant-Renovate-App/commit/6bfa32669d089ce527a7e34f62a6434e7692fd74)
 
 </details>
 
