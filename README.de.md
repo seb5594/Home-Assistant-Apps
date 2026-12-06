@@ -2,7 +2,7 @@
 # Home Assistant Apps by seb5594
 
 [![Home Assistant](https://img.shields.io/static/v1?label=Home%20Assistant&message=Add%20app%20repository&color=18BCF2&logo=homeassistant&logoColor=white&style=flat)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fseb5594%2FHome-Assistant-Apps)<br>
-[![catalog sync](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Apps/update.yml?branch=main&label=catalog%20sync&style=flat)](https://github.com/seb5594/Home-Assistant-Apps/actions/workflows/update.yml) ![apps](https://img.shields.io/static/v1?label=apps&message=17&color=1877A5&style=flat)<br>
+[![catalog sync](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Apps/update.yml?branch=main&label=catalog%20sync&style=flat)](https://github.com/seb5594/Home-Assistant-Apps/actions/workflows/update.yml) ![apps](https://img.shields.io/static/v1?label=apps&message=18&color=1877A5&style=flat)<br>
 [![synced](https://img.shields.io/github/last-commit/seb5594/Home-Assistant-Apps?label=synced&style=flat)](https://github.com/seb5594/Home-Assistant-Apps/commits/main)
 
 [🇬🇧 English](README.md) · **🇩🇪 Deutsch**
@@ -15,7 +15,7 @@ Willkommen in meiner Sammlung an Home-Assistant-Apps und Add-ons! 🏠 Von lokal
 
 ## Inhaltsverzeichnis
 
-📦 **17 Apps** · ⬇ **697 bekannte Image-Pulls**
+📦 **18 Apps** · ⬇ **707 bekannte Image-Pulls**
 
 | 📦 App / Add-on | Version / HA | Architektur | ⬇ Pulls |
 | :--- | :---: | :---: | ---: |
@@ -30,6 +30,7 @@ Willkommen in meiner Sammlung an Home-Assistant-Apps und Add-ons! 🏠 Von lokal
 | <a href="#app-mail-forwarder-mail_forwarder"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Mail-Forwarder-App/be890e4196abf2df4c012cf5143776e7eb608b95/mail_forwarder/icon.png" height="24" alt=""> <strong>Mail Forwarder</strong><br><sub>E-Mails eigener Domains weiterleiten.</sub></a> | <a href="#app-mail-forwarder-mail_forwarder">2026.11.20.4</a> | <a href="#app-mail-forwarder-mail_forwarder">amd64<br>aarch64<br>armv7<br>armhf<br>i386</a> | <a href="#app-mail-forwarder-mail_forwarder">15</a> |
 | <a href="#app-npmplus-npmplus"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-NPMplus-App/2391e71b2c8d3772fe093e979e93b6b446d9c0b8/npmplus/icon.png" height="24" alt=""> <strong>NPMplus</strong><br><sub>Reverse Proxy mit TLS und HTTP/3.</sub></a> | <a href="#app-npmplus-npmplus">2026.11.21.8</a> | <a href="#app-npmplus-npmplus">amd64<br>aarch64</a> | <a href="#app-npmplus-npmplus">74</a> |
 | <a href="#app-playstation-vr-camera-loader-sony_playstation_vr_camera_loader"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App/d2f42371bc8bfdfc2ee0ae433605fe4e8a570a49/sony_playstation_vr_camera_loader/icon.png" height="24" alt=""> <strong>Sony PlayStation VR Camera Loader</strong><br><sub>Deine PlayStation-Kamera für Assist nutzen.</sub></a> | <a href="#app-playstation-vr-camera-loader-sony_playstation_vr_camera_loader">1.0.0-beta.6</a> | <a href="#app-playstation-vr-camera-loader-sony_playstation_vr_camera_loader">amd64<br>aarch64<br>armv7<br>armhf<br>i386</a> | <a href="#app-playstation-vr-camera-loader-sony_playstation_vr_camera_loader">24</a> |
+| <a href="#app-privatebin-privatebin"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-PrivateBin-App/a38d6bee3c525457ac8b527f1ac048e4904f1ef5/privatebin/icon.png" height="24" alt=""> <strong>PrivateBin</strong><br><sub>Betreibe deinen eigenen verschlüsselten Paste-Dienst direkt in Home…</sub></a> | <a href="#app-privatebin-privatebin">2.1.1-dev1</a> | <a href="#app-privatebin-privatebin">amd64<br>aarch64<br>armv7<br>armhf<br>i386</a> | <a href="#app-privatebin-privatebin">10</a> |
 | <a href="#app-renovate-renovate"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Renovate-App/6bfa32669d089ce527a7e34f62a6434e7692fd74/renovate/icon.png" height="24" alt=""> <strong>Renovate</strong><br><sub>Repository-Abhängigkeiten aktuell halten.</sub></a> | <a href="#app-renovate-renovate">2026.12.06</a> | <a href="#app-renovate-renovate">amd64<br>aarch64<br>armv7<br>armhf<br>i386</a> | <a href="#app-renovate-renovate">165</a> |
 | <a href="#app-rsync-local-rsync-local"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Rsync-Local-Addon/4c5aa13eb4a8302a52b5c76ab1fbf36ddb753ab7/rsync-local/icon.png" height="24" alt=""> <strong>Rsync Local</strong><br><sub>HA-Dateien lokal auf USB sichern.</sub></a> | <a href="#app-rsync-local-rsync-local">1.75.1</a> | <a href="#app-rsync-local-rsync-local">amd64<br>aarch64<br>armv7<br>armhf<br>i386</a> | <a href="#app-rsync-local-rsync-local">32</a> |
 | <a href="#app-tuya-breaker-tuya_breaker"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Tuya-Breaker-App/d3f41c439669bdf8f9f9437708a26ebe5fb32fc6/tuya_breaker/icon.png" height="24" alt=""> <strong>Tuya Breaker</strong><br><sub>Eine Toolbox für kompatible Tuya-Geräte.</sub></a> | <a href="#app-tuya-breaker-tuya_breaker">2026.11.26</a> | <a href="#app-tuya-breaker-tuya_breaker">amd64<br>aarch64<br>armv7<br>armhf<br>i386</a> | <a href="#app-tuya-breaker-tuya_breaker">21</a> |
@@ -315,6 +316,31 @@ A far-field microphone for Assist, made from a PlayStation 4 / PlayStation VR ca
 <summary>Build-, Image- und Repository-Details</summary>
 
 [Fixierter Commit d2f4237](https://github.com/seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App/commit/d2f42371bc8bfdfc2ee0ae433605fe4e8a570a49)
+
+</details>
+
+[⬆ Zurück zur Übersicht](#catalog-overview)
+
+---
+
+<a name="app-privatebin-privatebin"></a>
+
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-PrivateBin-App/a38d6bee3c525457ac8b527f1ac048e4904f1ef5/privatebin/icon.png" height="48" alt=""><br>PrivateBin
+
+Betreibe deinen eigenen verschlüsselten Paste-Dienst direkt in Home Assistant. PrivateBin verschlüsselt und entschlüsselt Inhalte im Browser. Der Server speichert nur verschlüsselte Daten und erhält den Schlüssel aus dem Link-Fragment nicht.
+
+<p>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/blob/a38d6bee3c525457ac8b527f1ac048e4904f1ef5/README.de.md">Quellcode &amp; Dokumentation</a> · <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/blob/dev/privatebin/CHANGELOG.md">Änderungen</a><br>
+  <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/releases/tag/v2.1.1-dev1"><img src="https://img.shields.io/static/v1?label=App-Version&amp;message=Dev%201&amp;color=1877A5&amp;style=flat" alt="App-Version" height="26"></a> <img src="https://img.shields.io/static/v1?label=Image-Pulls&amp;message=10&amp;color=1877A5&amp;style=flat" alt="Image-Pulls" height="26"><br>
+  <img src="https://img.shields.io/static/v1?label=Status&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="Status" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=Architektur%20%26%20Gr%C3%B6%C3%9Fe&amp;message=amd64%2042.7%20%C2%B7%20aarch64%2042.9%20%C2%B7%20armv7%2017.1%20%C2%B7%20armhf%2018.0%20%C2%B7%20i386%2018.4%20MiB&amp;color=157F71&amp;style=flat" alt="Architektur &amp; Größe" height="22"><br>
+  <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-PrivateBin-App/ci.yml?branch=dev&amp;label=Pr%C3%BCfungen&amp;style=flat" alt="Prüfungen" height="20"></a> <img src="https://img.shields.io/static/v1?label=Laufzeittests&amp;message=1%20bestanden&amp;color=2F855A&amp;style=flat" alt="Laufzeittests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-PrivateBin-App?label=Issues&amp;style=flat" alt="Issues" height="20"></a><br>
+  📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-privatebin-app">Container-Image</a>
+</p>
+
+<details>
+<summary>Build-, Image- und Repository-Details</summary>
+
+[Fixierter Commit a38d6be](https://github.com/seb5594/Home-Assistant-PrivateBin-App/commit/a38d6bee3c525457ac8b527f1ac048e4904f1ef5)
 
 </details>
 

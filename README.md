@@ -2,7 +2,7 @@
 # Home Assistant Apps by seb5594
 
 [![Home Assistant](https://img.shields.io/static/v1?label=Home%20Assistant&message=Add%20app%20repository&color=18BCF2&logo=homeassistant&logoColor=white&style=flat)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fseb5594%2FHome-Assistant-Apps)<br>
-[![catalog sync](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Apps/update.yml?branch=main&label=catalog%20sync&style=flat)](https://github.com/seb5594/Home-Assistant-Apps/actions/workflows/update.yml) ![apps](https://img.shields.io/static/v1?label=apps&message=17&color=1877A5&style=flat)<br>
+[![catalog sync](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Apps/update.yml?branch=main&label=catalog%20sync&style=flat)](https://github.com/seb5594/Home-Assistant-Apps/actions/workflows/update.yml) ![apps](https://img.shields.io/static/v1?label=apps&message=18&color=1877A5&style=flat)<br>
 [![synced](https://img.shields.io/github/last-commit/seb5594/Home-Assistant-Apps?label=synced&style=flat)](https://github.com/seb5594/Home-Assistant-Apps/commits/main)
 
 **🇬🇧 English** · [🇩🇪 Deutsch](README.de.md)
@@ -15,7 +15,7 @@ Welcome to my Home Assistant apps and add-ons! 🏠 From local backups to smart 
 
 ## Contents
 
-📦 **17 Apps** · ⬇ **697 known image pulls**
+📦 **18 Apps** · ⬇ **707 known image pulls**
 
 | 📦 App / Add-on | Version / HA | Architecture | ⬇ Pulls |
 | :--- | :---: | :---: | ---: |
@@ -30,6 +30,7 @@ Welcome to my Home Assistant apps and add-ons! 🏠 From local backups to smart 
 | <a href="#app-mail-forwarder-mail_forwarder"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Mail-Forwarder-App/be890e4196abf2df4c012cf5143776e7eb608b95/mail_forwarder/icon.png" height="24" alt=""> <strong>Mail Forwarder</strong><br><sub>Forward mail from your own domains.</sub></a> | <a href="#app-mail-forwarder-mail_forwarder">2026.11.20.4</a> | <a href="#app-mail-forwarder-mail_forwarder">amd64<br>aarch64<br>armv7<br>armhf<br>i386</a> | <a href="#app-mail-forwarder-mail_forwarder">15</a> |
 | <a href="#app-npmplus-npmplus"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-NPMplus-App/2391e71b2c8d3772fe093e979e93b6b446d9c0b8/npmplus/icon.png" height="24" alt=""> <strong>NPMplus</strong><br><sub>Reverse proxy with TLS and HTTP/3.</sub></a> | <a href="#app-npmplus-npmplus">2026.11.21.8</a> | <a href="#app-npmplus-npmplus">amd64<br>aarch64</a> | <a href="#app-npmplus-npmplus">74</a> |
 | <a href="#app-playstation-vr-camera-loader-sony_playstation_vr_camera_loader"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App/d2f42371bc8bfdfc2ee0ae433605fe4e8a570a49/sony_playstation_vr_camera_loader/icon.png" height="24" alt=""> <strong>Sony PlayStation VR Camera Loader</strong><br><sub>Reuse your PlayStation camera for Assist.</sub></a> | <a href="#app-playstation-vr-camera-loader-sony_playstation_vr_camera_loader">1.0.0-beta.6</a> | <a href="#app-playstation-vr-camera-loader-sony_playstation_vr_camera_loader">amd64<br>aarch64<br>armv7<br>armhf<br>i386</a> | <a href="#app-playstation-vr-camera-loader-sony_playstation_vr_camera_loader">24</a> |
+| <a href="#app-privatebin-privatebin"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-PrivateBin-App/a38d6bee3c525457ac8b527f1ac048e4904f1ef5/privatebin/icon.png" height="24" alt=""> <strong>PrivateBin</strong><br><sub>Encrypted, self-hosted paste sharing with Home Assistant Ingress</sub></a> | <a href="#app-privatebin-privatebin">2.1.1-dev1</a> | <a href="#app-privatebin-privatebin">amd64<br>aarch64<br>armv7<br>armhf<br>i386</a> | <a href="#app-privatebin-privatebin">10</a> |
 | <a href="#app-renovate-renovate"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Renovate-App/6bfa32669d089ce527a7e34f62a6434e7692fd74/renovate/icon.png" height="24" alt=""> <strong>Renovate</strong><br><sub>Keep repository dependencies up to date.</sub></a> | <a href="#app-renovate-renovate">2026.12.06</a> | <a href="#app-renovate-renovate">amd64<br>aarch64<br>armv7<br>armhf<br>i386</a> | <a href="#app-renovate-renovate">165</a> |
 | <a href="#app-rsync-local-rsync-local"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Rsync-Local-Addon/4c5aa13eb4a8302a52b5c76ab1fbf36ddb753ab7/rsync-local/icon.png" height="24" alt=""> <strong>Rsync Local</strong><br><sub>Back up HA files to a local USB drive.</sub></a> | <a href="#app-rsync-local-rsync-local">1.75.1</a> | <a href="#app-rsync-local-rsync-local">amd64<br>aarch64<br>armv7<br>armhf<br>i386</a> | <a href="#app-rsync-local-rsync-local">32</a> |
 | <a href="#app-tuya-breaker-tuya_breaker"><img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Tuya-Breaker-App/d3f41c439669bdf8f9f9437708a26ebe5fb32fc6/tuya_breaker/icon.png" height="24" alt=""> <strong>Tuya Breaker</strong><br><sub>A workspace for compatible Tuya devices.</sub></a> | <a href="#app-tuya-breaker-tuya_breaker">2026.11.26</a> | <a href="#app-tuya-breaker-tuya_breaker">amd64<br>aarch64<br>armv7<br>armhf<br>i386</a> | <a href="#app-tuya-breaker-tuya_breaker">21</a> |
@@ -315,6 +316,31 @@ A far-field microphone for Assist, made from a PlayStation 4 / PlayStation VR ca
 <summary>Build, image and repository details</summary>
 
 [Pinned commit d2f4237](https://github.com/seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App/commit/d2f42371bc8bfdfc2ee0ae433605fe4e8a570a49)
+
+</details>
+
+[⬆ Back to overview](#catalog-overview)
+
+---
+
+<a name="app-privatebin-privatebin"></a>
+
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-PrivateBin-App/a38d6bee3c525457ac8b527f1ac048e4904f1ef5/privatebin/icon.png" height="48" alt=""><br>PrivateBin
+
+Run your own encrypted paste service alongside Home Assistant. PrivateBin encrypts and decrypts paste contents in the browser; its server stores encrypted data and does not receive the link's encryption key.
+
+<p>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/blob/a38d6bee3c525457ac8b527f1ac048e4904f1ef5/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/blob/dev/privatebin/CHANGELOG.md">Changelog</a><br>
+  <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/releases/tag/v2.1.1-dev1"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=Dev%201&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=10&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
+  <img src="https://img.shields.io/static/v1?label=stage&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%2042.7%20%C2%B7%20aarch64%2042.9%20%C2%B7%20armv7%2017.1%20%C2%B7%20armhf%2018.0%20%C2%B7%20i386%2018.4%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"><br>
+  <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-PrivateBin-App/ci.yml?branch=dev&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <img src="https://img.shields.io/static/v1?label=runtime%20tests&amp;message=1%20passed&amp;color=2F855A&amp;style=flat" alt="runtime tests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-PrivateBin-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
+  📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-privatebin-app">Container image</a>
+</p>
+
+<details>
+<summary>Build, image and repository details</summary>
+
+[Pinned commit a38d6be](https://github.com/seb5594/Home-Assistant-PrivateBin-App/commit/a38d6bee3c525457ac8b527f1ac048e4904f1ef5)
 
 </details>
 

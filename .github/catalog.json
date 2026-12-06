@@ -44,6 +44,10 @@
     "commit": "d2f42371bc8bfdfc2ee0ae433605fe4e8a570a49"
   },
   {
+    "repository": "seb5594/Home-Assistant-PrivateBin-App",
+    "commit": "a38d6bee3c525457ac8b527f1ac048e4904f1ef5"
+  },
+  {
     "repository": "seb5594/Home-Assistant-Renovate-App",
     "commit": "6bfa32669d089ce527a7e34f62a6434e7692fd74"
   },
