@@ -44,8 +44,12 @@
     "commit": "d2f42371bc8bfdfc2ee0ae433605fe4e8a570a49"
   },
   {
+    "repository": "seb5594/Home-Assistant-Pocket-ID-App",
+    "commit": "bf6eb58d30e50755873799da6e92ea60b9b0f242"
+  },
+  {
     "repository": "seb5594/Home-Assistant-PrivateBin-App",
-    "commit": "f7fda67f6e17e919a3e8d18c23f62e93d3d9ed42"
+    "commit": "c2d7a4728994ff0a8cf7e18223b6c79fbf40d31f"
   },
   {
     "repository": "seb5594/Home-Assistant-Renovate-App",

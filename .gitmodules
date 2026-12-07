@@ -53,3 +53,6 @@
 [submodule "PrivateBin"]
 	path = PrivateBin
 	url = https://github.com/seb5594/Home-Assistant-PrivateBin-App.git
+[submodule "Pocket-ID"]
+	path = Pocket-ID
+	url = https://github.com/seb5594/Home-Assistant-Pocket-ID-App.git
