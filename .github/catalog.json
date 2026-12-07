@@ -21,7 +21,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Git-Exporter-Addon",
-    "commit": "1bf1f86317e77b21cf5368dcc343c705669f2184"
+    "commit": "43b148d96c95d6d85fe697ecba9fe32a4b48f0f3"
   },
   {
     "repository": "seb5594/Home-Assistant-Gitea-MCP-Server-App",
@@ -45,7 +45,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App",
-    "commit": "c9b8e197e90bc6c8dd3d0869bf31e220f6b5eb6a"
+    "commit": "64a5c884bbc0fba9cc4c40dbab2bbff58a7e26ab"
   },
   {
     "repository": "seb5594/Home-Assistant-Pocket-ID-App",
@@ -69,7 +69,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-UnTuyaOS3-App",
-    "commit": "9120ed9d9afe3102288db30ede395e6a08a03f1f"
+    "commit": "7ba14b69b48fdc10ace5dc59312cfeae9b65da50"
   },
   {
     "repository": "seb5594/Home-Assistant-WiFi-Drone-App",
