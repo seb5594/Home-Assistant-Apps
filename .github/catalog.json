@@ -17,7 +17,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Docker-Socket-Proxy-App",
-    "commit": "10cd585edce1ca9580b4a20f3febf9d9d2a21de7"
+    "commit": "5f130c48e60fa64f5acf79b02275c8d766e8c577"
   },
   {
     "repository": "seb5594/Home-Assistant-Git-Exporter-Addon",
@@ -29,7 +29,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Gitea-Mirror-App",
-    "commit": "16b9ae5abc84ff4609ecee0a607e23565efa7c43"
+    "commit": "7a28e478376eb803514a37be56151172e74073f4"
   },
   {
     "repository": "seb5594/Home-Assistant-Gitea-Runner-App",
@@ -41,7 +41,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-NPMplus-App",
-    "commit": "577b977f71fab6b4785ff2c8a08d64b91a56f477"
+    "commit": "83040a9589f96be8db3ae38ab7781a1f24dee873"
   },
   {
     "repository": "seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App",
@@ -61,7 +61,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Rsync-Local-Addon",
-    "commit": "e69283b85730cb4bbfaaded6ca229f85873c16b3"
+    "commit": "35db64e796e64e39b8c0473992c9bc0bc4657baa"
   },
   {
     "repository": "seb5594/Home-Assistant-Tuya-Breaker-App",
