@@ -15,7 +15,7 @@ Welcome to my Home Assistant apps and add-ons! 🏠 From local backups to smart 
 
 ## Contents
 
-📦 **20 Apps** · ⬇ **911 known image pulls**
+📦 **20 Apps** · ⬇ **926 known image pulls**
 
 - <a href="#app-addon-rollback-manager-example-app"><strong>Example App</strong></a> · 0.1.0 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: —<br>  Starting point for a new Home Assistant app.
 - <a href="#app-assist-ai-router-assist_ai_router"><strong>Assist AI Router</strong></a> · 2026.11.21.1 · HA ≥ 2026.8.0 · Architecture: amd64, aarch64 · ⬇ Pulls: 8<br>  Connect Assist to multiple AI providers.
@@ -29,7 +29,7 @@ Welcome to my Home Assistant apps and add-ons! 🏠 From local backups to smart 
 - <a href="#app-mail-forwarder-mail_forwarder"><strong>Mail Forwarder</strong></a> · 2026.11.20.4 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 15<br>  Forward mail from your own domains.
 - <a href="#app-npmplus-npmplus"><strong>NPMplus</strong></a> · 2026.11.21.8 · Architecture: amd64, aarch64 · ⬇ Pulls: 74<br>  Reverse proxy with TLS and HTTP/3.
 - <a href="#app-playstation-vr-camera-loader-sony_playstation_vr_camera_loader"><strong>Sony PlayStation VR Camera Loader</strong></a> · 1.0.0-beta.6 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 24<br>  Reuse your PlayStation camera for Assist.
-- <a href="#app-pocket-id-pocket-id"><strong>Pocket ID (Experimental v3)</strong></a> · 3.0.0-dev.20261207.4 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 66<br>  Experimental Pocket ID development build with rootless execution,…
+- <a href="#app-pocket-id-pocket-id"><strong>Pocket ID (Experimental v3)</strong></a> · 3.0.0-dev.20261207.5 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 81<br>  Experimental Pocket ID development build with rootless execution,…
 - <a href="#app-privatebin-privatebin"><strong>PrivateBin</strong></a> · 2.1.1-1 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 140<br>  Encrypted, self-hosted paste sharing with Home Assistant Ingress
 - <a href="#app-renovate-renovate"><strong>Renovate</strong></a> · 2026.12.07 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 165<br>  Keep repository dependencies up to date.
 - <a href="#app-rsync-local-rsync-local"><strong>Rsync Local</strong></a> · 1.75.1 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 32<br>  Back up HA files to a local USB drive.
@@ -100,12 +100,12 @@ Assist AI Router combines cloud providers and local models behind an authenticat
 
 <a name="app-caddy-forge-caddy-forge"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Caddy-Forge-App/76352f01a7ed19ed30d6d09465df882b1c83f040/caddy-forge/icon.png" height="48" alt=""><br>Caddy Forge
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Caddy-Forge-App/35a4cdc23a43c5121b96368f9609a9b9741586da/caddy-forge/icon.png" height="48" alt=""><br>Caddy Forge
 
 Caddy and its build workshop in a single Home Assistant app. Start with the pinned upstream release, or list the plugins you need and let the app compile a matching binary, check for newer releases on every start and swap the result in only after it passed validation. No Caddyfile knowledge needed for the usual setups; a full Caddyfile mode is there when they are not enough.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-Caddy-Forge-App/blob/76352f01a7ed19ed30d6d09465df882b1c83f040/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Caddy-Forge-App/blob/dev/caddy-forge/CHANGELOG.md">Changelog</a><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Caddy-Forge-App/blob/35a4cdc23a43c5121b96368f9609a9b9741586da/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Caddy-Forge-App/blob/dev/caddy-forge/CHANGELOG.md">Changelog</a><br>
   <a href="https://github.com/seb5594/Home-Assistant-Caddy-Forge-App/releases/tag/2026.11.21.10"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=2026.11.21.10&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=50&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
   <img src="https://img.shields.io/static/v1?label=stage&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%20167.4%20%C2%B7%20aarch64%20154.3%20%C2%B7%20armv7%20138.2%20%C2%B7%20armhf%20143.7%20%C2%B7%20i386%20161.1%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"> <img src="https://img.shields.io/static/v1?label=mounts&amp;message=addon_config%20%28rw%29%20%C2%B7%20app%20configs%20%C2%B7%20homeassistant_config%20%C2%B7%20media%20%C2%B7%20share%20%C2%B7%20ssl&amp;color=B45309&amp;style=flat" alt="mounts" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Caddy-Forge-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Caddy-Forge-App/ci.yml?branch=dev&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <img src="https://img.shields.io/static/v1?label=runtime%20tests&amp;message=286%20passed&amp;color=2F855A&amp;style=flat" alt="runtime tests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-Caddy-Forge-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Caddy-Forge-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
@@ -115,7 +115,7 @@ Caddy and its build workshop in a single Home Assistant app. Start with the pinn
 <details>
 <summary>Build, image and repository details</summary>
 
-[Pinned commit 76352f0](https://github.com/seb5594/Home-Assistant-Caddy-Forge-App/commit/76352f01a7ed19ed30d6d09465df882b1c83f040)
+[Pinned commit 35a4cdc](https://github.com/seb5594/Home-Assistant-Caddy-Forge-App/commit/35a4cdc23a43c5121b96368f9609a9b9741586da)
 
 </details>
 
@@ -125,12 +125,12 @@ Caddy and its build workshop in a single Home Assistant app. Start with the pinn
 
 <a name="app-cryptgeon-cryptgeon"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Cryptgeon-App/cc37870b7a2b020c03d06c0fd21db535e32e873d/cryptgeon/icon.png" height="48" alt=""><br>Cryptgeon
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Cryptgeon-App/54f758097dbfad9802d9d6fc80852e8f8b03ccbc/cryptgeon/icon.png" height="48" alt=""><br>Cryptgeon
 
 This Home Assistant app lives in this folder. See the repository README and DOCS.md for installation and configuration.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-Cryptgeon-App/blob/cc37870b7a2b020c03d06c0fd21db535e32e873d/cryptgeon/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Cryptgeon-App/blob/main/cryptgeon/CHANGELOG.md">Changelog</a><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Cryptgeon-App/blob/54f758097dbfad9802d9d6fc80852e8f8b03ccbc/cryptgeon/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Cryptgeon-App/blob/main/cryptgeon/CHANGELOG.md">Changelog</a><br>
   <a href="https://github.com/seb5594/Home-Assistant-Cryptgeon-App/releases"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=RC%204&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a><br>
   <img src="https://img.shields.io/static/v1?label=stage&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch&amp;message=amd64%20%C2%B7%20aarch64&amp;color=157F71&amp;style=flat" alt="arch" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Cryptgeon-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Cryptgeon-App/ci.yml?branch=main&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <a href="https://github.com/seb5594/Home-Assistant-Cryptgeon-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Cryptgeon-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
@@ -140,7 +140,7 @@ This Home Assistant app lives in this folder. See the repository README and DOCS
 <details>
 <summary>Build, image and repository details</summary>
 
-[Pinned commit cc37870](https://github.com/seb5594/Home-Assistant-Cryptgeon-App/commit/cc37870b7a2b020c03d06c0fd21db535e32e873d)
+[Pinned commit 54f7580](https://github.com/seb5594/Home-Assistant-Cryptgeon-App/commit/54f758097dbfad9802d9d6fc80852e8f8b03ccbc)
 
 </details>
 
@@ -308,7 +308,7 @@ services behind HTTPS with free certificates, managed in a web interface that op
   📖 <a href="https://github.com/seb5594/Home-Assistant-NPMplus-App/blob/83040a9589f96be8db3ae38ab7781a1f24dee873/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-NPMplus-App/blob/main/npmplus/CHANGELOG.md">Changelog</a><br>
   <a href="https://github.com/seb5594/Home-Assistant-NPMplus-App/releases/tag/2026.11.21.8"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=2026.11.21.8&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=74&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
   <img src="https://img.shields.io/static/v1?label=stage&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%2093.7%20%C2%B7%20aarch64%2092.6%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"> <img src="https://img.shields.io/static/v1?label=mounts&amp;message=addon_config%20%28rw%29%20%C2%B7%20app%20configs&amp;color=B45309&amp;style=flat" alt="mounts" height="22"><br>
-  <a href="https://github.com/seb5594/Home-Assistant-NPMplus-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-NPMplus-App/ci.yml?branch=main&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <img src="https://img.shields.io/static/v1?label=runtime%20tests&amp;message=28%20passed&amp;color=2F855A&amp;style=flat" alt="runtime tests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-NPMplus-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-NPMplus-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
+  <a href="https://github.com/seb5594/Home-Assistant-NPMplus-App/stargazers"><img src="https://img.shields.io/github/stars/seb5594/Home-Assistant-NPMplus-App?label=stars&amp;style=flat" alt="stars" height="20"></a> <a href="https://github.com/seb5594/Home-Assistant-NPMplus-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-NPMplus-App/ci.yml?branch=main&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <img src="https://img.shields.io/static/v1?label=runtime%20tests&amp;message=28%20passed&amp;color=2F855A&amp;style=flat" alt="runtime tests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-NPMplus-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-NPMplus-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-npmplus-app">Container image</a>
 </p>
 
@@ -350,13 +350,13 @@ A far-field microphone for Assist, made from a PlayStation 4 / PlayStation VR ca
 
 <a name="app-pocket-id-pocket-id"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Pocket-ID-App/d2627cf4ef61de78ce3b39bcb1f60e21dd85c8a9/pocket-id/icon.png" height="48" alt=""><br>Pocket ID (Experimental v3)
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Pocket-ID-App/eb80799ac93b4cc85b3ff64a29eb559c6153cfbb/pocket-id/icon.png" height="48" alt=""><br>Pocket ID (Experimental v3)
 
 This experimental Home Assistant app builds Pocket ID from its pinned upstream source on Sebastian's Alpine Home Assistant base image. It supports amd64, aarch64, armv7, armhf and i386, runs Pocket ID as a non-root user, and keeps app data in the Supervisor-managed config mount.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/blob/d2627cf4ef61de78ce3b39bcb1f60e21dd85c8a9/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/blob/dev/pocket-id/CHANGELOG.md">Changelog</a><br>
-  <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/releases/tag/v3.0.0-dev.20261207.4"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=v3.0.0-dev.20261207.4&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=66&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/blob/eb80799ac93b4cc85b3ff64a29eb559c6153cfbb/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/blob/dev/pocket-id/CHANGELOG.md">Changelog</a><br>
+  <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/releases/tag/v3.0.0-dev.20261207.5"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=v3.0.0-dev.20261207.5&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=81&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
   <img src="https://img.shields.io/static/v1?label=stage&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%2097.2%20%C2%B7%20aarch64%2093.2%20%C2%B7%20armv7%2091.6%20%C2%B7%20armhf%2093.0%20%C2%B7%20i386%2095.3%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"> <img src="https://img.shields.io/static/v1?label=mounts&amp;message=addon_config%20%28rw%29%20%C2%B7%20backup%20%C2%B7%20ssl&amp;color=B45309&amp;style=flat" alt="mounts" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Pocket-ID-App/ci.yml?branch=dev&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Pocket-ID-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-pocket-id-app">Container image</a>
@@ -365,7 +365,7 @@ This experimental Home Assistant app builds Pocket ID from its pinned upstream s
 <details>
 <summary>Build, image and repository details</summary>
 
-[Pinned commit d2627cf](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/commit/d2627cf4ef61de78ce3b39bcb1f60e21dd85c8a9)
+[Pinned commit eb80799](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/commit/eb80799ac93b4cc85b3ff64a29eb559c6153cfbb)
 
 </details>
 

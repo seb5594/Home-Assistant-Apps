@@ -9,11 +9,11 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Caddy-Forge-App",
-    "commit": "76352f01a7ed19ed30d6d09465df882b1c83f040"
+    "commit": "35a4cdc23a43c5121b96368f9609a9b9741586da"
   },
   {
     "repository": "seb5594/Home-Assistant-Cryptgeon-App",
-    "commit": "cc37870b7a2b020c03d06c0fd21db535e32e873d"
+    "commit": "54f758097dbfad9802d9d6fc80852e8f8b03ccbc"
   },
   {
     "repository": "seb5594/Home-Assistant-Docker-Socket-Proxy-App",
@@ -49,7 +49,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Pocket-ID-App",
-    "commit": "d2627cf4ef61de78ce3b39bcb1f60e21dd85c8a9"
+    "commit": "eb80799ac93b4cc85b3ff64a29eb559c6153cfbb"
   },
   {
     "repository": "seb5594/Home-Assistant-PrivateBin-App",
