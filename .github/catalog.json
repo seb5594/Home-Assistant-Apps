@@ -21,15 +21,15 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Gitea-MCP-Server-App",
-    "commit": "f7dbd40660e8d62fff43729cf7bc91da7867352c"
+    "commit": "ecde2922c0a5abc604a7182f4b5d31fac538d91f"
   },
   {
     "repository": "seb5594/Home-Assistant-Gitea-Mirror-App",
-    "commit": "a90408a483eebb68a098551f879e58342e17a23f"
+    "commit": "be900733ad9e476160601041dcb2e76ebad502d9"
   },
   {
     "repository": "seb5594/Home-Assistant-Gitea-Runner-App",
-    "commit": "a149c2fc9b25ade677377f51b4e16a67401e4af6"
+    "commit": "b5dd8c556d781db5601a97073615724cfd5827ad"
   },
   {
     "repository": "seb5594/Home-Assistant-Mail-Forwarder-App",
@@ -49,7 +49,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-PrivateBin-App",
-    "commit": "c2d7a4728994ff0a8cf7e18223b6c79fbf40d31f"
+    "commit": "438de52a645cd8e744729a0871b875a10c715050"
   },
   {
     "repository": "seb5594/Home-Assistant-Renovate-App",
