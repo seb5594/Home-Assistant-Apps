@@ -17,11 +17,11 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Git-Exporter-Addon",
-    "commit": "7ccf489be0c7c3f3a31b57fbe4330be920e2a0a5"
+    "commit": "650b122bda1b4f183693b06f2daab515e067eb29"
   },
   {
     "repository": "seb5594/Home-Assistant-Gitea-MCP-Server-App",
-    "commit": "b4e428597a1b2087e7bbcd50bdfc9b514caf0cd4"
+    "commit": "f7dbd40660e8d62fff43729cf7bc91da7867352c"
   },
   {
     "repository": "seb5594/Home-Assistant-Gitea-Mirror-App",
@@ -33,7 +33,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Mail-Forwarder-App",
-    "commit": "be890e4196abf2df4c012cf5143776e7eb608b95"
+    "commit": "3ee630bfe2250e0ce5944b080c65d01de8bbedf2"
   },
   {
     "repository": "seb5594/Home-Assistant-NPMplus-App",
@@ -49,11 +49,11 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Renovate-App",
-    "commit": "6bfa32669d089ce527a7e34f62a6434e7692fd74"
+    "commit": "be9984a44fbd81f6b467027e50a077b997126f0f"
   },
   {
     "repository": "seb5594/Home-Assistant-Rsync-Local-Addon",
-    "commit": "4c5aa13eb4a8302a52b5c76ab1fbf36ddb753ab7"
+    "commit": "383ae71498a35c759fcc257397cdd7ace30a03ae"
   },
   {
     "repository": "seb5594/Home-Assistant-Tuya-Breaker-App",
