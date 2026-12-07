@@ -450,12 +450,12 @@ Rsync Local is a Home Assistant app that backs up the source folders you configu
 
 <a name="app-tuya-breaker-tuya_breaker"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Tuya-Breaker-App/a678e4ad16f463172a3eaef3b78446298d02d57c/tuya_breaker/icon.png" height="48" alt=""><br>Tuya Breaker
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Tuya-Breaker-App/0e2b73bb3e09c72206c22c5c9badee5ceb87588e/tuya_breaker/icon.png" height="48" alt=""><br>Tuya Breaker
 
 Eine experimentelle Home-Assistant-WebUI für **UnTuyaOS3 → Lightleak → Tuya-Cloudcutter**, mit eigenständiger Versionierung und dem separat installierbaren WiFi App Helper.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-Tuya-Breaker-App/blob/a678e4ad16f463172a3eaef3b78446298d02d57c/README.de.md">Quellcode &amp; Dokumentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Tuya-Breaker-App/blob/dev/tuya_breaker/CHANGELOG.md">Änderungen</a><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Tuya-Breaker-App/blob/0e2b73bb3e09c72206c22c5c9badee5ceb87588e/README.de.md">Quellcode &amp; Dokumentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Tuya-Breaker-App/blob/dev/tuya_breaker/CHANGELOG.md">Änderungen</a><br>
   <a href="https://github.com/seb5594/Home-Assistant-Tuya-Breaker-App/releases/tag/2026.11.26"><img src="https://img.shields.io/static/v1?label=App-Version&amp;message=2026.11.26&amp;color=1877A5&amp;style=flat" alt="App-Version" height="26"></a> <img src="https://img.shields.io/static/v1?label=Image-Pulls&amp;message=21&amp;color=1877A5&amp;style=flat" alt="Image-Pulls" height="26"><br>
   <img src="https://img.shields.io/static/v1?label=Status&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="Status" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=Architektur%20%26%20Gr%C3%B6%C3%9Fe&amp;message=amd64%2069.7%20%C2%B7%20aarch64%2069.6%20%C2%B7%20armv7%2066.2%20%C2%B7%20armhf%2067.8%20%C2%B7%20i386%2069.8%20MiB&amp;color=157F71&amp;style=flat" alt="Architektur &amp; Größe" height="22"> <img src="https://img.shields.io/static/v1?label=mounts%20%28read-write%29&amp;message=share&amp;color=B45309&amp;style=flat" alt="mounts (read-write)" height="22"> <img src="https://img.shields.io/static/v1?label=privileged&amp;message=NET_ADMIN%2C%20NET_RAW&amp;color=B45309&amp;style=flat" alt="privileged" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Tuya-Breaker-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Tuya-Breaker-App/ci.yml?branch=dev&amp;label=Pr%C3%BCfungen&amp;style=flat" alt="Prüfungen" height="20"></a> <img src="https://img.shields.io/static/v1?label=Laufzeittests&amp;message=9%20bestanden&amp;color=2F855A&amp;style=flat" alt="Laufzeittests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-Tuya-Breaker-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Tuya-Breaker-App?label=Issues&amp;style=flat" alt="Issues" height="20"></a><br>
@@ -465,7 +465,7 @@ Eine experimentelle Home-Assistant-WebUI für **UnTuyaOS3 → Lightleak → Tuya
 <details>
 <summary>Build-, Image- und Repository-Details</summary>
 
-[Fixierter Commit a678e4a](https://github.com/seb5594/Home-Assistant-Tuya-Breaker-App/commit/a678e4ad16f463172a3eaef3b78446298d02d57c)
+[Fixierter Commit 0e2b73b](https://github.com/seb5594/Home-Assistant-Tuya-Breaker-App/commit/0e2b73bb3e09c72206c22c5c9badee5ceb87588e)
 
 </details>
 
