@@ -15,7 +15,7 @@ Willkommen in meiner Sammlung an Home-Assistant-Apps und Add-ons! 🏠 Von lokal
 
 ## Inhaltsverzeichnis
 
-📦 **20 Apps** · ⬇ **897 bekannte Image-Pulls**
+📦 **20 Apps** · ⬇ **911 bekannte Image-Pulls**
 
 - <a href="#app-addon-rollback-manager-example-app"><strong>Example App</strong></a> · 0.1.0 · Architektur: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: —<br>  Aus dieser Vorlage entsteht eine Supervisor-App mit Image-Builds für…
 - <a href="#app-assist-ai-router-assist_ai_router"><strong>Assist AI Router</strong></a> · 2026.11.21.1 · HA ≥ 2026.8.0 · Architektur: amd64, aarch64 · ⬇ Pulls: 8<br>  Mehrere KI-Anbieter für Assist bündeln.
@@ -29,9 +29,9 @@ Willkommen in meiner Sammlung an Home-Assistant-Apps und Add-ons! 🏠 Von lokal
 - <a href="#app-mail-forwarder-mail_forwarder"><strong>Mail Forwarder</strong></a> · 2026.11.20.4 · Architektur: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 15<br>  E-Mails eigener Domains weiterleiten.
 - <a href="#app-npmplus-npmplus"><strong>NPMplus</strong></a> · 2026.11.21.8 · Architektur: amd64, aarch64 · ⬇ Pulls: 74<br>  Reverse Proxy mit TLS und HTTP/3.
 - <a href="#app-playstation-vr-camera-loader-sony_playstation_vr_camera_loader"><strong>Sony PlayStation VR Camera Loader</strong></a> · 1.0.0-beta.6 · Architektur: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 24<br>  Deine PlayStation-Kamera für Assist nutzen.
-- <a href="#app-pocket-id-pocket-id"><strong>Pocket ID (Experimental v3)</strong></a> · 3.0.0-dev.20261207.3 · Architektur: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 52<br>  Diese experimentelle Home-Assistant-App baut Pocket ID aus einem…
+- <a href="#app-pocket-id-pocket-id"><strong>Pocket ID (Experimental v3)</strong></a> · 3.0.0-dev.20261207.4 · Architektur: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 66<br>  Diese experimentelle Home-Assistant-App baut Pocket ID aus einem…
 - <a href="#app-privatebin-privatebin"><strong>PrivateBin</strong></a> · 2.1.1-1 · Architektur: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 140<br>  Mit PrivateBin teilst du einen kurzen Text, etwas Code oder einen…
-- <a href="#app-renovate-renovate"><strong>Renovate</strong></a> · 2026.12.06 · Architektur: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 165<br>  Repository-Abhängigkeiten aktuell halten.
+- <a href="#app-renovate-renovate"><strong>Renovate</strong></a> · 2026.12.07 · Architektur: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 165<br>  Repository-Abhängigkeiten aktuell halten.
 - <a href="#app-rsync-local-rsync-local"><strong>Rsync Local</strong></a> · 1.75.1 · Architektur: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 32<br>  HA-Dateien lokal auf USB sichern.
 - <a href="#app-tuya-breaker-tuya_breaker"><strong>Tuya Breaker</strong></a> · 2026.11.26 · Architektur: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 21<br>  Eine Toolbox für kompatible Tuya-Geräte.
 - <a href="#app-untuyaos3-untuyaos3"><strong>UnTuyaOS3</strong></a> · 2026.11.26 · Architektur: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 14<br>  Kompatible Tuya-Geräte mit offener Firmware flashen.
@@ -200,12 +200,12 @@ Exports your Home Assistant configuration to one or more git repositories (GitHu
 
 <a name="app-gitea-mcp-server-gitea_mcp_server"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-MCP-Server-App/0cdcea1693ed25df41e93212d8259f708b69caa9/gitea_mcp_server/icon.png" height="48" alt=""><br>Gitea MCP-Server
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-MCP-Server-App/f75f9ec19f3d920feafb13e28da3367f90d6df25/gitea_mcp_server/icon.png" height="48" alt=""><br>Gitea MCP-Server
 
 Connect MCP clients to your Gitea repositories, files, issues and pull requests through Home Assistant.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-Gitea-MCP-Server-App/blob/0cdcea1693ed25df41e93212d8259f708b69caa9/gitea_mcp_server/README.md">Englische Dokumentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Gitea-MCP-Server-App/blob/master/gitea_mcp_server/CHANGELOG.md">Änderungen</a><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Gitea-MCP-Server-App/blob/f75f9ec19f3d920feafb13e28da3367f90d6df25/gitea_mcp_server/README.md">Englische Dokumentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Gitea-MCP-Server-App/blob/master/gitea_mcp_server/CHANGELOG.md">Änderungen</a><br>
   <a href="https://github.com/seb5594/Home-Assistant-Gitea-MCP-Server-App/releases/tag/v1.13.0"><img src="https://img.shields.io/static/v1?label=App-Version&amp;message=1.13.0&amp;color=1877A5&amp;style=flat" alt="App-Version" height="26"></a> <img src="https://img.shields.io/static/v1?label=Image-Pulls&amp;message=132&amp;color=1877A5&amp;style=flat" alt="Image-Pulls" height="26"><br>
   <img src="https://img.shields.io/static/v1?label=Status&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="Status" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=Architektur%20%26%20Gr%C3%B6%C3%9Fe&amp;message=amd64%2058.1%20%C2%B7%20aarch64%2066.4%20MiB&amp;color=157F71&amp;style=flat" alt="Architektur &amp; Größe" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Gitea-MCP-Server-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Gitea-MCP-Server-App/ci.yml?branch=master&amp;label=Pr%C3%BCfungen&amp;style=flat" alt="Prüfungen" height="20"></a> <img src="https://img.shields.io/static/v1?label=Laufzeittests&amp;message=23%20bestanden&amp;color=2F855A&amp;style=flat" alt="Laufzeittests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-Gitea-MCP-Server-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Gitea-MCP-Server-App?label=Issues&amp;style=flat" alt="Issues" height="20"></a><br>
@@ -215,7 +215,7 @@ Connect MCP clients to your Gitea repositories, files, issues and pull requests 
 <details>
 <summary>Build-, Image- und Repository-Details</summary>
 
-[Fixierter Commit 0cdcea1](https://github.com/seb5594/Home-Assistant-Gitea-MCP-Server-App/commit/0cdcea1693ed25df41e93212d8259f708b69caa9)
+[Fixierter Commit f75f9ec](https://github.com/seb5594/Home-Assistant-Gitea-MCP-Server-App/commit/f75f9ec19f3d920feafb13e28da3367f90d6df25)
 
 </details>
 
@@ -350,13 +350,13 @@ A far-field microphone for Assist, made from a PlayStation 4 / PlayStation VR ca
 
 <a name="app-pocket-id-pocket-id"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Pocket-ID-App/b7703127e612098d5b95ace194304353a90eb74f/pocket-id/icon.png" height="48" alt=""><br>Pocket ID (Experimental v3)
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Pocket-ID-App/d2627cf4ef61de78ce3b39bcb1f60e21dd85c8a9/pocket-id/icon.png" height="48" alt=""><br>Pocket ID (Experimental v3)
 
 Diese experimentelle Home-Assistant-App baut Pocket ID aus einem festgehaltenen Upstream-Quellstand auf Sebastians Alpine-Home-Assistant-Basisimage. Sie unterstützt amd64, aarch64, armv7, armhf und i386. Pocket ID läuft ohne Root-Rechte; die Daten liegen im von Supervisor verwalteten Konfigurations-Mount.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/blob/b7703127e612098d5b95ace194304353a90eb74f/README.de.md">Quellcode &amp; Dokumentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/blob/dev/pocket-id/CHANGELOG.md">Änderungen</a><br>
-  <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/releases/tag/v3.0.0-dev.20261207.3"><img src="https://img.shields.io/static/v1?label=App-Version&amp;message=v3.0.0-dev.20261207.3&amp;color=1877A5&amp;style=flat" alt="App-Version" height="26"></a> <img src="https://img.shields.io/static/v1?label=Image-Pulls&amp;message=52&amp;color=1877A5&amp;style=flat" alt="Image-Pulls" height="26"><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/blob/d2627cf4ef61de78ce3b39bcb1f60e21dd85c8a9/README.de.md">Quellcode &amp; Dokumentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/blob/dev/pocket-id/CHANGELOG.md">Änderungen</a><br>
+  <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/releases/tag/v3.0.0-dev.20261207.4"><img src="https://img.shields.io/static/v1?label=App-Version&amp;message=v3.0.0-dev.20261207.4&amp;color=1877A5&amp;style=flat" alt="App-Version" height="26"></a> <img src="https://img.shields.io/static/v1?label=Image-Pulls&amp;message=66&amp;color=1877A5&amp;style=flat" alt="Image-Pulls" height="26"><br>
   <img src="https://img.shields.io/static/v1?label=Status&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="Status" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=Architektur%20%26%20Gr%C3%B6%C3%9Fe&amp;message=amd64%2097.2%20%C2%B7%20aarch64%2093.2%20%C2%B7%20armv7%2091.6%20%C2%B7%20armhf%2093.0%20%C2%B7%20i386%2095.3%20MiB&amp;color=157F71&amp;style=flat" alt="Architektur &amp; Größe" height="22"> <img src="https://img.shields.io/static/v1?label=Mounts&amp;message=addon_config%20%28rw%29%20%C2%B7%20backup%20%C2%B7%20ssl&amp;color=B45309&amp;style=flat" alt="Mounts" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Pocket-ID-App/ci.yml?branch=dev&amp;label=Pr%C3%BCfungen&amp;style=flat" alt="Prüfungen" height="20"></a> <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Pocket-ID-App?label=Issues&amp;style=flat" alt="Issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-pocket-id-app">Container-Image</a>
@@ -365,7 +365,7 @@ Diese experimentelle Home-Assistant-App baut Pocket ID aus einem festgehaltenen 
 <details>
 <summary>Build-, Image- und Repository-Details</summary>
 
-[Fixierter Commit b770312](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/commit/b7703127e612098d5b95ace194304353a90eb74f)
+[Fixierter Commit d2627cf](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/commit/d2627cf4ef61de78ce3b39bcb1f60e21dd85c8a9)
 
 </details>
 
@@ -375,12 +375,12 @@ Diese experimentelle Home-Assistant-App baut Pocket ID aus einem festgehaltenen 
 
 <a name="app-privatebin-privatebin"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-PrivateBin-App/a0ab7c65f7feaa560a0c55f8fe6c1ee9b6126eff/privatebin/icon.png" height="48" alt=""><br>PrivateBin
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-PrivateBin-App/28494762cdd22768a992ec4e13ddf240ebc1788e/privatebin/icon.png" height="48" alt=""><br>PrivateBin
 
 Mit PrivateBin teilst du einen kurzen Text, etwas Code oder einen kleinen Dateianhang über einen Link. Diese Home-Assistant-App betreibt den Dienst auf deinem eigenen Home-Assistant-System. Du brauchst kein Konto bei einer öffentlichen Paste-Webseite. Für die Nutzung in deiner Home-Assistant-Seitenleiste musst du standardmäßig keinen Netzwerk-Port öffnen.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/blob/a0ab7c65f7feaa560a0c55f8fe6c1ee9b6126eff/README.de.md">Quellcode &amp; Dokumentation</a> · <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/blob/dev/privatebin/CHANGELOG.md">Änderungen</a><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/blob/28494762cdd22768a992ec4e13ddf240ebc1788e/README.de.md">Quellcode &amp; Dokumentation</a> · <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/blob/dev/privatebin/CHANGELOG.md">Änderungen</a><br>
   <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/releases/tag/v2.1.1-1"><img src="https://img.shields.io/static/v1?label=App-Version&amp;message=2.1.1-1&amp;color=1877A5&amp;style=flat" alt="App-Version" height="26"></a> <img src="https://img.shields.io/static/v1?label=Image-Pulls&amp;message=140&amp;color=1877A5&amp;style=flat" alt="Image-Pulls" height="26"><br>
   <img src="https://img.shields.io/static/v1?label=Status&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="Status" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=Architektur%20%26%20Gr%C3%B6%C3%9Fe&amp;message=amd64%2046.8%20%C2%B7%20aarch64%2047.0%20%C2%B7%20armv7%2041.8%20%C2%B7%20armhf%2041.7%20%C2%B7%20i386%2045.4%20MiB&amp;color=157F71&amp;style=flat" alt="Architektur &amp; Größe" height="22"> <img src="https://img.shields.io/static/v1?label=mounts%20%28read-write%29&amp;message=app_config&amp;color=B45309&amp;style=flat" alt="mounts (read-write)" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-PrivateBin-App/ci.yml?branch=dev&amp;label=Pr%C3%BCfungen&amp;style=flat" alt="Prüfungen" height="20"></a> <img src="https://img.shields.io/static/v1?label=Laufzeittests&amp;message=1%20bestanden&amp;color=2F855A&amp;style=flat" alt="Laufzeittests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-PrivateBin-App?label=Issues&amp;style=flat" alt="Issues" height="20"></a><br>
@@ -390,7 +390,7 @@ Mit PrivateBin teilst du einen kurzen Text, etwas Code oder einen kleinen Dateia
 <details>
 <summary>Build-, Image- und Repository-Details</summary>
 
-[Fixierter Commit a0ab7c6](https://github.com/seb5594/Home-Assistant-PrivateBin-App/commit/a0ab7c65f7feaa560a0c55f8fe6c1ee9b6126eff)
+[Fixierter Commit 2849476](https://github.com/seb5594/Home-Assistant-PrivateBin-App/commit/28494762cdd22768a992ec4e13ddf240ebc1788e)
 
 </details>
 
@@ -400,13 +400,13 @@ Mit PrivateBin teilst du einen kurzen Text, etwas Code oder einen kleinen Dateia
 
 <a name="app-renovate-renovate"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Renovate-App/b4adc0d813fb74057bd2b63c2f741df8b5ccd1e4/renovate/icon.png" height="48" alt=""><br>Renovate
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Renovate-App/49f4c2affa37df0370ba581f4101373f28738f4f/renovate/icon.png" height="48" alt=""><br>Renovate
 
 Abhängigkeiten veralten unbemerkt: ein Docker-Tag hier, eine GitHub Action dort, ein Python-Paket in deiner Custom Integration. **Renovate** beobachtet deine Repositories und öffnet einen Pull Request, sobald es von etwas, das du nutzt, eine neue Version gibt. Aus einer lästigen Pflicht wird eine Prüfung. Diese App betreibt Renovate **auf deinem eigenen Home Assistant**, neben deinem eigenen Git-Server, mit einer Weboberfläche ohne Kommandozeile.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/blob/b4adc0d813fb74057bd2b63c2f741df8b5ccd1e4/README.de.md">Quellcode &amp; Dokumentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/blob/main/renovate/CHANGELOG.md">Änderungen</a><br>
-  <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/releases/tag/2026.12.06"><img src="https://img.shields.io/static/v1?label=App-Version&amp;message=2026.12.06&amp;color=1877A5&amp;style=flat" alt="App-Version" height="26"></a> <img src="https://img.shields.io/static/v1?label=Image-Pulls&amp;message=165&amp;color=1877A5&amp;style=flat" alt="Image-Pulls" height="26"><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/blob/49f4c2affa37df0370ba581f4101373f28738f4f/README.de.md">Quellcode &amp; Dokumentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/blob/main/renovate/CHANGELOG.md">Änderungen</a><br>
+  <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/releases"><img src="https://img.shields.io/static/v1?label=App-Version&amp;message=2026.12.07&amp;color=1877A5&amp;style=flat" alt="App-Version" height="26"></a> <img src="https://img.shields.io/static/v1?label=Image-Pulls&amp;message=165&amp;color=1877A5&amp;style=flat" alt="Image-Pulls" height="26"><br>
   <img src="https://img.shields.io/static/v1?label=Status&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="Status" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=Architektur%20%26%20Gr%C3%B6%C3%9Fe&amp;message=amd64%2082.6%20%C2%B7%20aarch64%2081.8%20%C2%B7%20armv7%2078.8%20%C2%B7%20armhf%2080.3%20%C2%B7%20i386%2081.8%20MiB&amp;color=157F71&amp;style=flat" alt="Architektur &amp; Größe" height="22"> <img src="https://img.shields.io/static/v1?label=mounts%20%28read-only%29&amp;message=addon_config%20%C2%B7%20ssl&amp;color=157F71&amp;style=flat" alt="mounts (read-only)" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Renovate-App/ci.yml?branch=main&amp;label=Pr%C3%BCfungen&amp;style=flat" alt="Prüfungen" height="20"></a> <img src="https://img.shields.io/static/v1?label=Laufzeittests&amp;message=120%20bestanden&amp;color=2F855A&amp;style=flat" alt="Laufzeittests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Renovate-App?label=Issues&amp;style=flat" alt="Issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-renovate-app">Container-Image</a>
@@ -415,7 +415,7 @@ Abhängigkeiten veralten unbemerkt: ein Docker-Tag hier, eine GitHub Action dort
 <details>
 <summary>Build-, Image- und Repository-Details</summary>
 
-[Fixierter Commit b4adc0d](https://github.com/seb5594/Home-Assistant-Renovate-App/commit/b4adc0d813fb74057bd2b63c2f741df8b5ccd1e4)
+[Fixierter Commit 49f4c2a](https://github.com/seb5594/Home-Assistant-Renovate-App/commit/49f4c2affa37df0370ba581f4101373f28738f4f)
 
 </details>
 
