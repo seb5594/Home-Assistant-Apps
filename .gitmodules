@@ -56,3 +56,6 @@
 [submodule "Pocket-ID"]
 	path = Pocket-ID
 	url = https://github.com/seb5594/Home-Assistant-Pocket-ID-App.git
+[submodule "Cryptgeon"]
+	path = Cryptgeon
+	url = https://github.com/seb5594/Home-Assistant-Cryptgeon-App.git
