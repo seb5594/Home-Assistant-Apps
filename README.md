@@ -15,7 +15,7 @@ Welcome to my Home Assistant apps and add-ons! 🏠 From local backups to smart 
 
 ## Contents
 
-📦 **19 Apps** · ⬇ **873 known image pulls**
+📦 **19 Apps** · ⬇ **883 known image pulls**
 
 - <a href="#app-addon-rollback-manager-example-app"><strong>Example App</strong></a> · 0.1.0 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: —<br>  Starting point for a new Home Assistant app.
 - <a href="#app-assist-ai-router-assist_ai_router"><strong>Assist AI Router</strong></a> · 2026.11.21.1 · HA ≥ 2026.8.0 · Architecture: amd64, aarch64 · ⬇ Pulls: 8<br>  Connect Assist to multiple AI providers.
@@ -29,7 +29,7 @@ Welcome to my Home Assistant apps and add-ons! 🏠 From local backups to smart 
 - <a href="#app-npmplus-npmplus"><strong>NPMplus</strong></a> · 2026.11.21.8 · Architecture: amd64, aarch64 · ⬇ Pulls: 74<br>  Reverse proxy with TLS and HTTP/3.
 - <a href="#app-playstation-vr-camera-loader-sony_playstation_vr_camera_loader"><strong>Sony PlayStation VR Camera Loader</strong></a> · 1.0.0-beta.6 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 24<br>  Reuse your PlayStation camera for Assist.
 - <a href="#app-pocket-id-pocket-id"><strong>Pocket ID (Experimental v3)</strong></a> · 3.0.0-dev.20261207.1 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 38<br>  Experimental Pocket ID development build with rootless execution,…
-- <a href="#app-privatebin-privatebin"><strong>PrivateBin</strong></a> · 2.1.1-0 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 130<br>  Encrypted, self-hosted paste sharing with Home Assistant Ingress
+- <a href="#app-privatebin-privatebin"><strong>PrivateBin</strong></a> · 2.1.1-1 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 140<br>  Encrypted, self-hosted paste sharing with Home Assistant Ingress
 - <a href="#app-renovate-renovate"><strong>Renovate</strong></a> · 2026.12.06 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 165<br>  Keep repository dependencies up to date.
 - <a href="#app-rsync-local-rsync-local"><strong>Rsync Local</strong></a> · 1.75.1 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 32<br>  Back up HA files to a local USB drive.
 - <a href="#app-tuya-breaker-tuya_breaker"><strong>Tuya Breaker</strong></a> · 2026.11.26 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 21<br>  A workspace for compatible Tuya devices.
@@ -349,13 +349,13 @@ This experimental Home Assistant app builds Pocket ID from its pinned upstream s
 
 <a name="app-privatebin-privatebin"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-PrivateBin-App/6d5135a817c65ebb595d6bc7ca502044b6c2ea46/privatebin/icon.png" height="48" alt=""><br>PrivateBin
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-PrivateBin-App/a0ab7c65f7feaa560a0c55f8fe6c1ee9b6126eff/privatebin/icon.png" height="48" alt=""><br>PrivateBin
 
 PrivateBin lets you share a short note, a piece of code, or a small attachment through a link. This Home Assistant app runs the service on your own Home Assistant system. You do not need an account with a public paste website, and the default setup works from the Home Assistant sidebar without opening a network port.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/blob/6d5135a817c65ebb595d6bc7ca502044b6c2ea46/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/blob/dev/privatebin/CHANGELOG.md">Changelog</a><br>
-  <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/releases/tag/v2.1.1-0"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=2.1.1-0&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=130&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/blob/a0ab7c65f7feaa560a0c55f8fe6c1ee9b6126eff/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/blob/dev/privatebin/CHANGELOG.md">Changelog</a><br>
+  <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/releases/tag/v2.1.1-1"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=2.1.1-1&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=140&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
   <img src="https://img.shields.io/static/v1?label=stage&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%2046.8%20%C2%B7%20aarch64%2047.0%20%C2%B7%20armv7%2041.8%20%C2%B7%20armhf%2041.7%20%C2%B7%20i386%2045.4%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"> <img src="https://img.shields.io/static/v1?label=mounts%20%28read-write%29&amp;message=app_config&amp;color=B45309&amp;style=flat" alt="mounts (read-write)" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-PrivateBin-App/ci.yml?branch=dev&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <img src="https://img.shields.io/static/v1?label=runtime%20tests&amp;message=1%20passed&amp;color=2F855A&amp;style=flat" alt="runtime tests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-PrivateBin-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-privatebin-app">Container image</a>
@@ -364,7 +364,7 @@ PrivateBin lets you share a short note, a piece of code, or a small attachment t
 <details>
 <summary>Build, image and repository details</summary>
 
-[Pinned commit 6d5135a](https://github.com/seb5594/Home-Assistant-PrivateBin-App/commit/6d5135a817c65ebb595d6bc7ca502044b6c2ea46)
+[Pinned commit a0ab7c6](https://github.com/seb5594/Home-Assistant-PrivateBin-App/commit/a0ab7c65f7feaa560a0c55f8fe6c1ee9b6126eff)
 
 </details>
 
