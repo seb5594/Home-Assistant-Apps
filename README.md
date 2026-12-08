@@ -2,7 +2,7 @@
 # Home Assistant Apps by seb5594
 
 [![Home Assistant](https://img.shields.io/static/v1?label=Home%20Assistant&message=Add%20app%20repository&color=18BCF2&logo=homeassistant&logoColor=white&style=flat)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fseb5594%2FHome-Assistant-Apps)<br>
-[![catalog sync](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Apps/update.yml?branch=main&label=catalog%20sync&style=flat)](https://github.com/seb5594/Home-Assistant-Apps/actions/workflows/update.yml) ![apps](https://img.shields.io/static/v1?label=apps&message=20&color=1877A5&style=flat)<br>
+[![catalog sync](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Apps/update.yml?branch=main&label=catalog%20sync&style=flat)](https://github.com/seb5594/Home-Assistant-Apps/actions/workflows/update.yml) ![apps](https://img.shields.io/static/v1?label=apps&message=21&color=1877A5&style=flat)<br>
 [![synced](https://img.shields.io/github/last-commit/seb5594/Home-Assistant-Apps?label=synced&style=flat)](https://github.com/seb5594/Home-Assistant-Apps/commits/main)
 
 **🇬🇧 English** · [🇩🇪 Deutsch](README.de.md)
@@ -15,13 +15,14 @@ Welcome to my Home Assistant apps and add-ons! 🏠 From local backups to smart 
 
 ## Contents
 
-📦 **20 Apps** · ⬇ **999 known image pulls**
+📦 **21 Apps** · ⬇ **1,010 known image pulls**
 
 - <a href="#app-addon-rollback-manager-example-app"><strong>Example App</strong></a> · 0.1.0 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: —<br>  Starting point for a new Home Assistant app.
 - <a href="#app-assist-ai-router-assist_ai_router"><strong>Assist AI Router</strong></a> · 2026.11.21.1 · HA ≥ 2026.8.0 · Architecture: amd64, aarch64 · ⬇ Pulls: 8<br>  Connect Assist to multiple AI providers.
 - <a href="#app-caddy-forge-caddy-forge"><strong>Caddy Forge</strong></a> · 2026.11.21.10 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 50<br>  Build Caddy with the plugins you choose.
 - <a href="#app-cryptgeon-cryptgeon"><strong>Cryptgeon</strong></a> · 3.0.0-rc.4.2026.12.07 · Architecture: amd64, aarch64 · ⬇ Pulls: 4<br>  Ephemeral, client-side encrypted notes and file sharing from Home…
 - <a href="#app-docker-socket-proxy-docker-socket-proxy"><strong>Docker Socket Proxy</strong></a> · 1.0.0 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 10<br>  Read-only access to the Docker API.
+- <a href="#app-enclosed-enclosed"><strong>Enclosed</strong></a> · 1.16.1-dev1 · Architecture: amd64, aarch64 · ⬇ Pulls: —<br>  Experimentelle, clientseitig verschlüsselte Privnotiz-Alternative mit…
 - <a href="#app-git-exporter-git-exporter"><strong>Home Assistant Git Exporter</strong></a> · 2.0.0-beta.3 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 101<br>  Export your HA configuration to Git.
 - <a href="#app-gitea-mcp-server-gitea_mcp_server"><strong>Gitea MCP-Server</strong></a> · 1.13.0 · Architecture: amd64, aarch64 · ⬇ Pulls: 132<br>  Connect MCP clients to your Gitea.
 - <a href="#app-gitea-mirror-gitea_mirror"><strong>Gitea Mirror</strong></a> · 3.68.3 · Architecture: amd64, aarch64 · ⬇ Pulls: 12<br>  Mirror Git repositories into your Gitea.
@@ -29,7 +30,7 @@ Welcome to my Home Assistant apps and add-ons! 🏠 From local backups to smart 
 - <a href="#app-mail-forwarder-mail_forwarder"><strong>Mail Forwarder</strong></a> · 2026.11.20.4 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 15<br>  Forward mail from your own domains.
 - <a href="#app-npmplus-npmplus"><strong>NPMplus</strong></a> · 2026.11.21.8 · Architecture: amd64, aarch64 · ⬇ Pulls: 74<br>  Reverse proxy with TLS and HTTP/3.
 - <a href="#app-playstation-vr-camera-loader-sony_playstation_vr_camera_loader"><strong>Sony PlayStation VR Camera Loader</strong></a> · 1.0.0-beta.6 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 24<br>  Reuse your PlayStation camera for Assist.
-- <a href="#app-pocket-id-pocket-id"><strong>Pocket ID (Experimental v3)</strong></a> · 3.0.0-dev.20261208.3 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 130<br>  Experimental Pocket ID development build with rootless execution,…
+- <a href="#app-pocket-id-pocket-id"><strong>Pocket ID (Experimental v3)</strong></a> · 3.0.0-dev.20261208.3 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 141<br>  Experimental Pocket ID development build with rootless execution,…
 - <a href="#app-privatebin-privatebin"><strong>PrivateBin</strong></a> · 2.1.1-2 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 150<br>  Encrypted, self-hosted paste sharing with Home Assistant Ingress
 - <a href="#app-renovate-renovate"><strong>Renovate</strong></a> · 2026.12.07 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 165<br>  Keep repository dependencies up to date.
 - <a href="#app-rsync-local-rsync-local"><strong>Rsync Local</strong></a> · 1.75.1 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 38<br>  Back up HA files to a local USB drive.
@@ -166,6 +167,31 @@ Read-only access to the Docker API over TCP, for Home Assistant. It is made for
 <summary>Build, image and repository details</summary>
 
 [Pinned commit 5f130c4](https://github.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App/commit/5f130c48e60fa64f5acf79b02275c8d766e8c577)
+
+</details>
+
+[⬆ Back to overview](#catalog-overview)
+
+---
+
+<a name="app-enclosed-enclosed"></a>
+
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Enclosed-App/b4594b1aed33c719f3de82bf7387a48fe7ef2f79/enclosed/icon.png" height="48" alt=""><br>Enclosed
+
+An experimental Home Assistant app that packages the open-source
+
+<p>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Enclosed-App/blob/b4594b1aed33c719f3de82bf7387a48fe7ef2f79/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Enclosed-App/blob/dev/enclosed/CHANGELOG.md">Changelog</a><br>
+  <a href="https://github.com/seb5594/Home-Assistant-Enclosed-App/releases"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=Dev%201&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a><br>
+  <img src="https://img.shields.io/static/v1?label=stage&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=arch&amp;message=amd64%20%C2%B7%20aarch64&amp;color=157F71&amp;style=flat" alt="arch" height="22"><br>
+  <a href="https://github.com/seb5594/Home-Assistant-Enclosed-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Enclosed-App/ci.yml?branch=dev&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <a href="https://github.com/seb5594/Home-Assistant-Enclosed-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Enclosed-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
+  📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-enclosed-app">Container image</a>
+</p>
+
+<details>
+<summary>Build, image and repository details</summary>
+
+[Pinned commit b4594b1](https://github.com/seb5594/Home-Assistant-Enclosed-App/commit/b4594b1aed33c719f3de82bf7387a48fe7ef2f79)
 
 </details>
 
@@ -350,13 +376,13 @@ A far-field microphone for Assist, made from a PlayStation 4 / PlayStation VR ca
 
 <a name="app-pocket-id-pocket-id"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Pocket-ID-App/2b2542ab562e56e9b20fe3f8f06f0f370942fc86/pocket-id/icon.png" height="48" alt=""><br>Pocket ID (Experimental v3)
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Pocket-ID-App/01a144ed9a8baf90cfcc01f0f20da090819a1495/pocket-id/icon.png" height="48" alt=""><br>Pocket ID (Experimental v3)
 
 This experimental Home Assistant app builds Pocket ID from its pinned upstream source on Sebastian's Alpine Home Assistant base image. It supports amd64, aarch64, armv7, armhf and i386, runs Pocket ID as a non-root user, and keeps app data in the Supervisor-managed config mount.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/blob/2b2542ab562e56e9b20fe3f8f06f0f370942fc86/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/blob/dev/pocket-id/CHANGELOG.md">Changelog</a><br>
-  <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/releases"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=v3.0.0-dev.20261208.3&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=130&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/blob/01a144ed9a8baf90cfcc01f0f20da090819a1495/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/blob/dev/pocket-id/CHANGELOG.md">Changelog</a><br>
+  <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/releases/tag/v3.0.0-dev.20261208.3"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=v3.0.0-dev.20261208.3&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=141&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
   <img src="https://img.shields.io/static/v1?label=stage&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%2097.3%20%C2%B7%20aarch64%2093.3%20%C2%B7%20armv7%2091.7%20%C2%B7%20armhf%2093.1%20%C2%B7%20i386%2095.4%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"> <img src="https://img.shields.io/static/v1?label=mounts&amp;message=addon_config%20%28rw%29%20%C2%B7%20backup%20%C2%B7%20ssl&amp;color=B45309&amp;style=flat" alt="mounts" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Pocket-ID-App/ci.yml?branch=dev&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Pocket-ID-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-pocket-id-app">Container image</a>
@@ -365,7 +391,7 @@ This experimental Home Assistant app builds Pocket ID from its pinned upstream s
 <details>
 <summary>Build, image and repository details</summary>
 
-[Pinned commit 2b2542a](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/commit/2b2542ab562e56e9b20fe3f8f06f0f370942fc86)
+[Pinned commit 01a144e](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/commit/01a144ed9a8baf90cfcc01f0f20da090819a1495)
 
 </details>
 

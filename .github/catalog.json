@@ -20,6 +20,10 @@
     "commit": "5f130c48e60fa64f5acf79b02275c8d766e8c577"
   },
   {
+    "repository": "seb5594/Home-Assistant-Enclosed-App",
+    "commit": "b4594b1aed33c719f3de82bf7387a48fe7ef2f79"
+  },
+  {
     "repository": "seb5594/Home-Assistant-Git-Exporter-Addon",
     "commit": "43b148d96c95d6d85fe697ecba9fe32a4b48f0f3"
   },
@@ -49,7 +53,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Pocket-ID-App",
-    "commit": "2b2542ab562e56e9b20fe3f8f06f0f370942fc86"
+    "commit": "01a144ed9a8baf90cfcc01f0f20da090819a1495"
   },
   {
     "repository": "seb5594/Home-Assistant-PrivateBin-App",
