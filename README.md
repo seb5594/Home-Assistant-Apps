@@ -15,14 +15,14 @@ Welcome to my Home Assistant apps and add-ons! 🏠 From local backups to smart 
 
 ## Contents
 
-📦 **21 Apps** · ⬇ **1,010 known image pulls**
+📦 **21 Apps** · ⬇ **1,014 known image pulls**
 
 - <a href="#app-addon-rollback-manager-example-app"><strong>Example App</strong></a> · 0.1.0 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: —<br>  Starting point for a new Home Assistant app.
 - <a href="#app-assist-ai-router-assist_ai_router"><strong>Assist AI Router</strong></a> · 2026.11.21.1 · HA ≥ 2026.8.0 · Architecture: amd64, aarch64 · ⬇ Pulls: 8<br>  Connect Assist to multiple AI providers.
 - <a href="#app-caddy-forge-caddy-forge"><strong>Caddy Forge</strong></a> · 2026.11.21.10 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 50<br>  Build Caddy with the plugins you choose.
-- <a href="#app-cryptgeon-cryptgeon"><strong>Cryptgeon</strong></a> · 3.0.0-rc.4.2026.12.07 · Architecture: amd64, aarch64 · ⬇ Pulls: 4<br>  Ephemeral, client-side encrypted notes and file sharing from Home…
+- <a href="#app-cryptgeon-cryptgeon"><strong>Cryptgeon</strong></a> · 3.0.0-rc.4.2026.12.08 · Architecture: amd64, aarch64 · ⬇ Pulls: 4<br>  Ephemeral, client-side encrypted notes and file sharing from Home…
 - <a href="#app-docker-socket-proxy-docker-socket-proxy"><strong>Docker Socket Proxy</strong></a> · 1.0.0 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 10<br>  Read-only access to the Docker API.
-- <a href="#app-enclosed-enclosed"><strong>Enclosed</strong></a> · 1.16.1-dev1 · Architecture: amd64, aarch64 · ⬇ Pulls: —<br>  Experimentelle, clientseitig verschlüsselte Privnotiz-Alternative mit…
+- <a href="#app-enclosed-enclosed"><strong>Enclosed</strong></a> · 1.16.1-dev1 · Architecture: amd64, aarch64 · ⬇ Pulls: 4<br>  Experimentelle, clientseitig verschlüsselte Privnotiz-Alternative mit…
 - <a href="#app-git-exporter-git-exporter"><strong>Home Assistant Git Exporter</strong></a> · 2.0.0-beta.3 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 101<br>  Export your HA configuration to Git.
 - <a href="#app-gitea-mcp-server-gitea_mcp_server"><strong>Gitea MCP-Server</strong></a> · 1.13.0 · Architecture: amd64, aarch64 · ⬇ Pulls: 132<br>  Connect MCP clients to your Gitea.
 - <a href="#app-gitea-mirror-gitea_mirror"><strong>Gitea Mirror</strong></a> · 3.68.3 · Architecture: amd64, aarch64 · ⬇ Pulls: 12<br>  Mirror Git repositories into your Gitea.
@@ -126,13 +126,13 @@ Caddy and its build workshop in a single Home Assistant app. Start with the pinn
 
 <a name="app-cryptgeon-cryptgeon"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Cryptgeon-App/b7a051d2a8dfef36069d3ef54d8096d8cd280afc/cryptgeon/icon.png" height="48" alt=""><br>Cryptgeon
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Cryptgeon-App/4fc28c1e19958000d755088597ddb846b1446099/cryptgeon/icon.png" height="48" alt=""><br>Cryptgeon
 
 This Home Assistant app lives in this folder. See the repository README and DOCS.md for installation and configuration.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-Cryptgeon-App/blob/b7a051d2a8dfef36069d3ef54d8096d8cd280afc/cryptgeon/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Cryptgeon-App/blob/main/cryptgeon/CHANGELOG.md">Changelog</a><br>
-  <a href="https://github.com/seb5594/Home-Assistant-Cryptgeon-App/releases/tag/v3.0.0-rc.4.2026.12.07"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=RC%204&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=4&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Cryptgeon-App/blob/4fc28c1e19958000d755088597ddb846b1446099/cryptgeon/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Cryptgeon-App/blob/main/cryptgeon/CHANGELOG.md">Changelog</a><br>
+  <a href="https://github.com/seb5594/Home-Assistant-Cryptgeon-App/releases"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=RC%204&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=4&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
   <img src="https://img.shields.io/static/v1?label=stage&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%2022.2%20%C2%B7%20aarch64%2022.3%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Cryptgeon-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Cryptgeon-App/ci.yml?branch=main&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <a href="https://github.com/seb5594/Home-Assistant-Cryptgeon-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Cryptgeon-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-cryptgeon-app">Container image</a>
@@ -141,7 +141,7 @@ This Home Assistant app lives in this folder. See the repository README and DOCS
 <details>
 <summary>Build, image and repository details</summary>
 
-[Pinned commit b7a051d](https://github.com/seb5594/Home-Assistant-Cryptgeon-App/commit/b7a051d2a8dfef36069d3ef54d8096d8cd280afc)
+[Pinned commit 4fc28c1](https://github.com/seb5594/Home-Assistant-Cryptgeon-App/commit/4fc28c1e19958000d755088597ddb846b1446099)
 
 </details>
 
@@ -176,22 +176,22 @@ Read-only access to the Docker API over TCP, for Home Assistant. It is made for
 
 <a name="app-enclosed-enclosed"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Enclosed-App/b4594b1aed33c719f3de82bf7387a48fe7ef2f79/enclosed/icon.png" height="48" alt=""><br>Enclosed
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Enclosed-App/0a4b82b0f46b946ccf2d77443d091e4703607be8/enclosed/icon.png" height="48" alt=""><br>Enclosed
 
 An experimental Home Assistant app that packages the open-source
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-Enclosed-App/blob/b4594b1aed33c719f3de82bf7387a48fe7ef2f79/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Enclosed-App/blob/dev/enclosed/CHANGELOG.md">Changelog</a><br>
-  <a href="https://github.com/seb5594/Home-Assistant-Enclosed-App/releases"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=Dev%201&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a><br>
-  <img src="https://img.shields.io/static/v1?label=stage&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=arch&amp;message=amd64%20%C2%B7%20aarch64&amp;color=157F71&amp;style=flat" alt="arch" height="22"><br>
-  <a href="https://github.com/seb5594/Home-Assistant-Enclosed-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Enclosed-App/ci.yml?branch=dev&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <a href="https://github.com/seb5594/Home-Assistant-Enclosed-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Enclosed-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Enclosed-App/blob/0a4b82b0f46b946ccf2d77443d091e4703607be8/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Enclosed-App/blob/dev/enclosed/CHANGELOG.md">Changelog</a><br>
+  <a href="https://github.com/seb5594/Home-Assistant-Enclosed-App/releases/tag/v1.16.1-dev1"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=Dev%201&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=4&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
+  <img src="https://img.shields.io/static/v1?label=stage&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%2043.1%20%C2%B7%20aarch64%2042.9%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"><br>
+  <a href="https://github.com/seb5594/Home-Assistant-Enclosed-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Enclosed-App/ci.yml?branch=dev&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <img src="https://img.shields.io/static/v1?label=runtime%20tests&amp;message=1%20passed&amp;color=2F855A&amp;style=flat" alt="runtime tests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-Enclosed-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Enclosed-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-enclosed-app">Container image</a>
 </p>
 
 <details>
 <summary>Build, image and repository details</summary>
 
-[Pinned commit b4594b1](https://github.com/seb5594/Home-Assistant-Enclosed-App/commit/b4594b1aed33c719f3de82bf7387a48fe7ef2f79)
+[Pinned commit 0a4b82b](https://github.com/seb5594/Home-Assistant-Enclosed-App/commit/0a4b82b0f46b946ccf2d77443d091e4703607be8)
 
 </details>
 

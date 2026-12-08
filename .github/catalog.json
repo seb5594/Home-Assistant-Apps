@@ -13,7 +13,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Cryptgeon-App",
-    "commit": "b7a051d2a8dfef36069d3ef54d8096d8cd280afc"
+    "commit": "4fc28c1e19958000d755088597ddb846b1446099"
   },
   {
     "repository": "seb5594/Home-Assistant-Docker-Socket-Proxy-App",
@@ -21,7 +21,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Enclosed-App",
-    "commit": "b4594b1aed33c719f3de82bf7387a48fe7ef2f79"
+    "commit": "0a4b82b0f46b946ccf2d77443d091e4703607be8"
   },
   {
     "repository": "seb5594/Home-Assistant-Git-Exporter-Addon",
