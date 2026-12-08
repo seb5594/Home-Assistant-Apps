@@ -13,7 +13,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Cryptgeon-App",
-    "commit": "b99cc030f6e8c59c7ed8066e919b65022c7c0695"
+    "commit": "a41b9ecb1cf2d0c74234bc0b325b746f2389d3fc"
   },
   {
     "repository": "seb5594/Home-Assistant-Docker-Socket-Proxy-App",
@@ -21,7 +21,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Enclosed-App",
-    "commit": "0a4b82b0f46b946ccf2d77443d091e4703607be8"
+    "commit": "25c764cb8059fff924935362aa699600d4f81277"
   },
   {
     "repository": "seb5594/Home-Assistant-Git-Exporter-Addon",
@@ -53,7 +53,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Pocket-ID-App",
-    "commit": "01a144ed9a8baf90cfcc01f0f20da090819a1495"
+    "commit": "46b8cd97611da4a01d19277977b118458f5df1c1"
   },
   {
     "repository": "seb5594/Home-Assistant-PrivateBin-App",
