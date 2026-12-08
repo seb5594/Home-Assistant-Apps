@@ -15,12 +15,12 @@ Welcome to my Home Assistant apps and add-ons! 🏠 From local backups to smart 
 
 ## Contents
 
-📦 **21 Apps** · ⬇ **1,040 known image pulls**
+📦 **21 Apps** · ⬇ **1,051 known image pulls**
 
 - <a href="#app-addon-rollback-manager-example-app"><strong>Example App</strong></a> · 0.1.0 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: —<br>  Starting point for a new Home Assistant app.
 - <a href="#app-assist-ai-router-assist_ai_router"><strong>Assist AI Router</strong></a> · 2026.11.21.1 · HA ≥ 2026.8.0 · Architecture: amd64, aarch64 · ⬇ Pulls: 8<br>  Connect Assist to multiple AI providers.
 - <a href="#app-caddy-forge-caddy-forge"><strong>Caddy Forge</strong></a> · 2026.11.21.10 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 50<br>  Build Caddy with the plugins you choose.
-- <a href="#app-cryptgeon-cryptgeon"><strong>Cryptgeon</strong></a> · 3.0.0-rc.4.2026.12.08 · Architecture: amd64, aarch64 · ⬇ Pulls: 12<br>  Ephemeral, client-side encrypted notes and file sharing from Home…
+- <a href="#app-cryptgeon-cryptgeon"><strong>Cryptgeon</strong></a> · 3.0.0-rc.4.2026.12.08 · Architecture: amd64, aarch64 · ⬇ Pulls: 13<br>  Ephemeral, client-side encrypted notes and file sharing from Home…
 - <a href="#app-docker-socket-proxy-docker-socket-proxy"><strong>Docker Socket Proxy</strong></a> · 1.0.0 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 10<br>  Read-only access to the Docker API.
 - <a href="#app-enclosed-enclosed"><strong>Enclosed</strong></a> · 1.16.1-dev1 · Architecture: amd64, aarch64 · ⬇ Pulls: 4<br>  Experimentelle, clientseitig verschlüsselte Privnotiz-Alternative mit…
 - <a href="#app-git-exporter-git-exporter"><strong>Home Assistant Git Exporter</strong></a> · 2.0.0-beta.3 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 101<br>  Export your HA configuration to Git.
@@ -31,7 +31,7 @@ Welcome to my Home Assistant apps and add-ons! 🏠 From local backups to smart 
 - <a href="#app-npmplus-npmplus"><strong>NPMplus</strong></a> · 2026.11.21.8 · Architecture: amd64, aarch64 · ⬇ Pulls: 74<br>  Reverse proxy with TLS and HTTP/3.
 - <a href="#app-playstation-vr-camera-loader-sony_playstation_vr_camera_loader"><strong>Sony PlayStation VR Camera Loader</strong></a> · 1.0.0-beta.6 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 24<br>  Reuse your PlayStation camera for Assist.
 - <a href="#app-pocket-id-pocket-id"><strong>Pocket ID (Experimental v3)</strong></a> · 3.0.0-dev.20261208.3 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 145<br>  Experimental Pocket ID development build with rootless execution,…
-- <a href="#app-privatebin-privatebin"><strong>PrivateBin</strong></a> · 2.1.1-2 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 150<br>  Encrypted, self-hosted paste sharing with Home Assistant Ingress
+- <a href="#app-privatebin-privatebin"><strong>PrivateBin</strong></a> · 2.1.1-3 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 160<br>  Encrypted, self-hosted paste sharing with Home Assistant Ingress
 - <a href="#app-renovate-renovate"><strong>Renovate</strong></a> · 2026.12.08 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 175<br>  Keep repository dependencies up to date.
 - <a href="#app-rsync-local-rsync-local"><strong>Rsync Local</strong></a> · 1.75.1 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 38<br>  Back up HA files to a local USB drive.
 - <a href="#app-tuya-breaker-tuya_breaker"><strong>Tuya Breaker</strong></a> · 2026.11.26 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 21<br>  A workspace for compatible Tuya devices.
@@ -132,7 +132,7 @@ This Home Assistant app lives in this folder. See the repository README and DOCS
 
 <p>
   📖 <a href="https://github.com/seb5594/Home-Assistant-Cryptgeon-App/blob/b99cc030f6e8c59c7ed8066e919b65022c7c0695/cryptgeon/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Cryptgeon-App/blob/main/cryptgeon/CHANGELOG.md">Changelog</a><br>
-  <a href="https://github.com/seb5594/Home-Assistant-Cryptgeon-App/releases/tag/v3.0.0-rc.4.2026.12.08"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=RC%204&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=12&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
+  <a href="https://github.com/seb5594/Home-Assistant-Cryptgeon-App/releases/tag/v3.0.0-rc.4.2026.12.08"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=RC%204&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=13&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
   <img src="https://img.shields.io/static/v1?label=stage&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%2022.2%20%C2%B7%20aarch64%2022.3%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Cryptgeon-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Cryptgeon-App/ci.yml?branch=main&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <a href="https://github.com/seb5594/Home-Assistant-Cryptgeon-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Cryptgeon-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-cryptgeon-app">Container image</a>
@@ -401,14 +401,14 @@ This experimental Home Assistant app builds Pocket ID from its pinned upstream s
 
 <a name="app-privatebin-privatebin"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-PrivateBin-App/7a5f5e7b12014166279b9fa3e97f813bd17d558a/privatebin/icon.png" height="48" alt=""><br>PrivateBin
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-PrivateBin-App/939d8cab5095e5128de5a7197695ded6ac7350e2/privatebin/icon.png" height="48" alt=""><br>PrivateBin
 
 PrivateBin lets you share a short note, a piece of code, or a small attachment through a link. This Home Assistant app runs the service on your own Home Assistant system. You do not need an account with a public paste website, and the default setup works from the Home Assistant sidebar without opening a network port.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/blob/7a5f5e7b12014166279b9fa3e97f813bd17d558a/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/blob/dev/privatebin/CHANGELOG.md">Changelog</a><br>
-  <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/releases/tag/v2.1.1-2"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=2.1.1-2&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=150&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
-  <img src="https://img.shields.io/static/v1?label=stage&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%2046.8%20%C2%B7%20aarch64%2047.0%20%C2%B7%20armv7%2041.8%20%C2%B7%20armhf%2041.7%20%C2%B7%20i386%2045.4%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"> <img src="https://img.shields.io/static/v1?label=mounts%20%28read-write%29&amp;message=app_config&amp;color=B45309&amp;style=flat" alt="mounts (read-write)" height="22"><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/blob/939d8cab5095e5128de5a7197695ded6ac7350e2/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/blob/dev/privatebin/CHANGELOG.md">Changelog</a><br>
+  <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/releases/tag/v2.1.1-3"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=2.1.1-3&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=160&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
+  <img src="https://img.shields.io/static/v1?label=stage&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%2024.5%20%C2%B7%20aarch64%2024.4%20%C2%B7%20armv7%2022.8%20%C2%B7%20armhf%2023.7%20%C2%B7%20i386%2024.8%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"> <img src="https://img.shields.io/static/v1?label=mounts%20%28read-write%29&amp;message=app_config&amp;color=B45309&amp;style=flat" alt="mounts (read-write)" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-PrivateBin-App/ci.yml?branch=dev&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <img src="https://img.shields.io/static/v1?label=runtime%20tests&amp;message=1%20passed&amp;color=2F855A&amp;style=flat" alt="runtime tests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-PrivateBin-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-privatebin-app">Container image</a>
 </p>
@@ -416,7 +416,7 @@ PrivateBin lets you share a short note, a piece of code, or a small attachment t
 <details>
 <summary>Build, image and repository details</summary>
 
-[Pinned commit 7a5f5e7](https://github.com/seb5594/Home-Assistant-PrivateBin-App/commit/7a5f5e7b12014166279b9fa3e97f813bd17d558a)
+[Pinned commit 939d8ca](https://github.com/seb5594/Home-Assistant-PrivateBin-App/commit/939d8cab5095e5128de5a7197695ded6ac7350e2)
 
 </details>
 
