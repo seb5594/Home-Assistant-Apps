@@ -17,7 +17,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Docker-Socket-Proxy-App",
-    "commit": "5f130c48e60fa64f5acf79b02275c8d766e8c577"
+    "commit": "e4a826f3a7b35c40d80ae8d82f10333e60466fcf"
   },
   {
     "repository": "seb5594/Home-Assistant-Enclosed-App",
@@ -45,7 +45,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-NPMplus-App",
-    "commit": "83040a9589f96be8db3ae38ab7781a1f24dee873"
+    "commit": "251548bbd024225d10edb0fedc7a8c429dce5083"
   },
   {
     "repository": "seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App",
