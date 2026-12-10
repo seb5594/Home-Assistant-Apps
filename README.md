@@ -251,14 +251,14 @@ Connect MCP clients to your Gitea repositories, files, issues and pull requests 
 
 <a name="app-gitea-mirror-gitea_mirror"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-Mirror-App/76f99d1037f13b3101d5550c75a40a35a536ba2c/gitea_mirror/icon.png" height="48" alt=""><br>Gitea Mirror
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-Mirror-App/f832fe3b453b1edd8e8a85fcb2304620e7411c5c/gitea_mirror/icon.png" height="48" alt=""><br>Gitea Mirror
 
 Mirrors repositories from GitHub, GitLab or another Gitea to your own Gitea and keeps them up to date, with the original web interface inside Home Assistant.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/blob/76f99d1037f13b3101d5550c75a40a35a536ba2c/gitea_mirror/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/blob/dev/gitea_mirror/CHANGELOG.md">Changelog</a><br>
-  <a href="https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/releases"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=3.75.0&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=24&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
-  <img src="https://img.shields.io/static/v1?label=stage&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%20139.7%20%C2%B7%20aarch64%20140.0%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/blob/f832fe3b453b1edd8e8a85fcb2304620e7411c5c/gitea_mirror/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/blob/dev/gitea_mirror/CHANGELOG.md">Changelog</a><br>
+  <a href="https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/releases/tag/v3.75.0"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=3.75.0&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=24&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
+  <img src="https://img.shields.io/static/v1?label=stage&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%20139.8%20%C2%B7%20aarch64%20140.1%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Gitea-Mirror-App/ci.yml?branch=dev&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <img src="https://img.shields.io/static/v1?label=runtime%20tests&amp;message=24%20passed&amp;color=2F855A&amp;style=flat" alt="runtime tests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Gitea-Mirror-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-gitea_mirror-app">Container image</a>
 </p>
@@ -266,7 +266,7 @@ Mirrors repositories from GitHub, GitLab or another Gitea to your own Gitea and 
 <details>
 <summary>Build, image and repository details</summary>
 
-[Pinned commit 76f99d1](https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/commit/76f99d1037f13b3101d5550c75a40a35a536ba2c)
+[Pinned commit f832fe3](https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/commit/f832fe3b453b1edd8e8a85fcb2304620e7411c5c)
 
 </details>
 
