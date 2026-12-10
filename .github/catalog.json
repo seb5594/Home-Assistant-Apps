@@ -33,7 +33,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Gitea-Mirror-App",
-    "commit": "18e1bfbdc63fa278c1348f8edffa51e314a54b0d"
+    "commit": "76f99d1037f13b3101d5550c75a40a35a536ba2c"
   },
   {
     "repository": "seb5594/Home-Assistant-Gitea-Runner-App",
@@ -45,7 +45,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-NPMplus-App",
-    "commit": "251548bbd024225d10edb0fedc7a8c429dce5083"
+    "commit": "0ab43bb045363523048bd0821148697f201367a6"
   },
   {
     "repository": "seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App",
