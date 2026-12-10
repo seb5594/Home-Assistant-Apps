@@ -176,14 +176,14 @@ Read-only access to the Docker API over TCP, for Home Assistant. It is made for
 
 <a name="app-enclosed-enclosed"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Enclosed-App/73cfd3f5010c42f74227b56c25cf2fe908a3c672/enclosed/icon.png" height="48" alt=""><br>Enclosed
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Enclosed-App/3bf0e9686cc52ddefec1ebf65dd1796c78ce5f8b/enclosed/icon.png" height="48" alt=""><br>Enclosed
 
 An experimental Home Assistant app that packages the open-source
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-Enclosed-App/blob/73cfd3f5010c42f74227b56c25cf2fe908a3c672/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Enclosed-App/blob/dev/enclosed/CHANGELOG.md">Changelog</a><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Enclosed-App/blob/3bf0e9686cc52ddefec1ebf65dd1796c78ce5f8b/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Enclosed-App/blob/dev/enclosed/CHANGELOG.md">Changelog</a><br>
   <a href="https://github.com/seb5594/Home-Assistant-Enclosed-App/releases/tag/v1.16.1-dev3"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=Dev%203&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=12&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
-  <img src="https://img.shields.io/static/v1?label=stage&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%2044.3%20%C2%B7%20aarch64%2044.3%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"><br>
+  <img src="https://img.shields.io/static/v1?label=stage&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%2040.9%20%C2%B7%20aarch64%2040.9%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Enclosed-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Enclosed-App/ci.yml?branch=dev&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <img src="https://img.shields.io/static/v1?label=runtime%20tests&amp;message=1%20passed&amp;color=2F855A&amp;style=flat" alt="runtime tests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-Enclosed-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Enclosed-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-enclosed-app">Container image</a>
 </p>
@@ -191,7 +191,7 @@ An experimental Home Assistant app that packages the open-source
 <details>
 <summary>Build, image and repository details</summary>
 
-[Pinned commit 73cfd3f](https://github.com/seb5594/Home-Assistant-Enclosed-App/commit/73cfd3f5010c42f74227b56c25cf2fe908a3c672)
+[Pinned commit 3bf0e96](https://github.com/seb5594/Home-Assistant-Enclosed-App/commit/3bf0e9686cc52ddefec1ebf65dd1796c78ce5f8b)
 
 </details>
 
