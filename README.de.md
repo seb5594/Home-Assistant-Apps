@@ -15,14 +15,14 @@ Willkommen in meiner Sammlung an Home-Assistant-Apps und Add-ons! 🏠 Von lokal
 
 ## Inhaltsverzeichnis
 
-📦 **21 Apps** · ⬇ **1.170 bekannte Image-Pulls**
+📦 **21 Apps** · ⬇ **1.174 bekannte Image-Pulls**
 
 - <a href="#app-addon-rollback-manager-example-app"><strong>Example App</strong></a> · 0.1.0 · Architektur: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: —<br>  Aus dieser Vorlage entsteht eine Supervisor-App mit Image-Builds für…
 - <a href="#app-assist-ai-router-assist_ai_router"><strong>Assist AI Router</strong></a> · 2026.11.21.1 · HA ≥ 2026.8.0 · Architektur: amd64, aarch64 · ⬇ Pulls: 8<br>  Mehrere KI-Anbieter für Assist bündeln.
 - <a href="#app-caddy-forge-caddy-forge"><strong>Caddy Forge</strong></a> · 2026.11.21.10 · Architektur: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 50<br>  Caddy mit deinen Wunsch-Plugins bauen.
 - <a href="#app-cryptgeon-cryptgeon"><strong>Cryptgeon</strong></a> · 3.0.0-rc.4.2026.12.08.1 · Architektur: amd64, aarch64 · ⬇ Pulls: 20<br>  Ephemeral, client-side encrypted notes and file sharing from Home…
 - <a href="#app-docker-socket-proxy-docker-socket-proxy"><strong>Docker Socket Proxy</strong></a> · 1.0.0 · Architektur: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 10<br>  Lesezugriff auf die Docker-API.
-- <a href="#app-enclosed-enclosed"><strong>Enclosed</strong></a> · 1.16.1-dev4 · Architektur: amd64, aarch64 · ⬇ Pulls: 12<br>  Eine experimentelle Home-Assistant-App, die die Open-Source-Software
+- <a href="#app-enclosed-enclosed"><strong>Enclosed</strong></a> · 1.16.1-dev4 · Architektur: amd64, aarch64 · ⬇ Pulls: 16<br>  Eine experimentelle Home-Assistant-App, die die Open-Source-Software
 - <a href="#app-git-exporter-git-exporter"><strong>Home Assistant Git Exporter</strong></a> · 2.0.0-beta.3 · Architektur: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 101<br>  HA-Konfiguration in Git sichern.
 - <a href="#app-gitea-mcp-server-gitea_mcp_server"><strong>Gitea MCP-Server</strong></a> · 1.13.0 · Architektur: amd64, aarch64 · ⬇ Pulls: 132<br>  MCP-Clients mit Gitea verbinden.
 - <a href="#app-gitea-mirror-gitea_mirror"><strong>Gitea Mirror</strong></a> · 3.72.0 · Architektur: amd64, aarch64 · ⬇ Pulls: 20<br>  Git-Repositorys automatisch nach Gitea spiegeln.
@@ -176,14 +176,14 @@ Lesender Zugriff auf die Docker-API über TCP für Home Assistant. Gedacht für
 
 <a name="app-enclosed-enclosed"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Enclosed-App/faaa171fe3c0b32e211275b5941fa267871a2581/enclosed/icon.png" height="48" alt=""><br>Enclosed
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Enclosed-App/dd6cbacf39d690fcefe2bdec332d464aea5fdadd/enclosed/icon.png" height="48" alt=""><br>Enclosed
 
 Eine experimentelle Home-Assistant-App, die die Open-Source-Software
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-Enclosed-App/blob/faaa171fe3c0b32e211275b5941fa267871a2581/README.de.md">Quellcode &amp; Dokumentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Enclosed-App/blob/dev/enclosed/CHANGELOG.md">Änderungen</a><br>
-  <a href="https://github.com/seb5594/Home-Assistant-Enclosed-App/releases"><img src="https://img.shields.io/static/v1?label=App-Version&amp;message=Dev%204&amp;color=1877A5&amp;style=flat" alt="App-Version" height="26"></a> <img src="https://img.shields.io/static/v1?label=Image-Pulls&amp;message=12&amp;color=1877A5&amp;style=flat" alt="Image-Pulls" height="26"><br>
-  <img src="https://img.shields.io/static/v1?label=Status&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="Status" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=Architektur%20%26%20Gr%C3%B6%C3%9Fe&amp;message=amd64%2040.9%20%C2%B7%20aarch64%2040.9%20MiB&amp;color=157F71&amp;style=flat" alt="Architektur &amp; Größe" height="22"><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Enclosed-App/blob/dd6cbacf39d690fcefe2bdec332d464aea5fdadd/README.de.md">Quellcode &amp; Dokumentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Enclosed-App/blob/dev/enclosed/CHANGELOG.md">Änderungen</a><br>
+  <a href="https://github.com/seb5594/Home-Assistant-Enclosed-App/releases/tag/v1.16.1-dev4"><img src="https://img.shields.io/static/v1?label=App-Version&amp;message=Dev%204&amp;color=1877A5&amp;style=flat" alt="App-Version" height="26"></a> <img src="https://img.shields.io/static/v1?label=Image-Pulls&amp;message=16&amp;color=1877A5&amp;style=flat" alt="Image-Pulls" height="26"><br>
+  <img src="https://img.shields.io/static/v1?label=Status&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="Status" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=Architektur%20%26%20Gr%C3%B6%C3%9Fe&amp;message=amd64%2044.3%20%C2%B7%20aarch64%2043.4%20MiB&amp;color=157F71&amp;style=flat" alt="Architektur &amp; Größe" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Enclosed-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Enclosed-App/ci.yml?branch=dev&amp;label=Pr%C3%BCfungen&amp;style=flat" alt="Prüfungen" height="20"></a> <img src="https://img.shields.io/static/v1?label=Laufzeittests&amp;message=1%20bestanden&amp;color=2F855A&amp;style=flat" alt="Laufzeittests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-Enclosed-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Enclosed-App?label=Issues&amp;style=flat" alt="Issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-enclosed-app">Container-Image</a>
 </p>
@@ -191,7 +191,7 @@ Eine experimentelle Home-Assistant-App, die die Open-Source-Software
 <details>
 <summary>Build-, Image- und Repository-Details</summary>
 
-[Fixierter Commit faaa171](https://github.com/seb5594/Home-Assistant-Enclosed-App/commit/faaa171fe3c0b32e211275b5941fa267871a2581)
+[Fixierter Commit dd6cbac](https://github.com/seb5594/Home-Assistant-Enclosed-App/commit/dd6cbacf39d690fcefe2bdec332d464aea5fdadd)
 
 </details>
 
