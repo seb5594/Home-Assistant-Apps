@@ -75,15 +75,15 @@ A starting point for a Home Assistant app with the shared pipeline already wired
 
 <a name="app-assist-ai-router-assist_ai_router"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Assist-AI-Router-App/174bddfe2fefc8e16bb110ff2cec6896d6e88389/assist_ai_router/icon.png" height="48" alt=""><br>Assist AI Router
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Assist-AI-Router-App/753be723a9926ae0c1922a63958c85a3cf468ef3/assist_ai_router/icon.png" height="48" alt=""><br>Assist AI Router
 
 Assist AI Router combines cloud providers and local models behind an authenticated OpenAI-compatible endpoint. The app uses the included **LiteLLM SDK** for model requests and adds its own routing, usage accounting and ingress interface. Manage profiles, keys, models, priorities and limits in your browser. Saving writes to the app configuration and applies changes immediately.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/blob/174bddfe2fefc8e16bb110ff2cec6896d6e88389/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/blob/dev/assist_ai_router/CHANGELOG.md">Changelog</a><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/blob/753be723a9926ae0c1922a63958c85a3cf468ef3/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/blob/dev/assist_ai_router/CHANGELOG.md">Changelog</a><br>
   <img src="https://img.shields.io/static/v1?label=home%20assistant&amp;message=%E2%89%A5%202026.8.0&amp;color=1877A5&amp;style=flat" alt="home assistant" height="26"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/releases/tag/2026.11.21.1"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=2026.11.21.1&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=8&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
-  <img src="https://img.shields.io/static/v1?label=stage&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%20176.2%20%C2%B7%20aarch64%20174.0%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"><br>
+  <img src="https://img.shields.io/static/v1?label=stage&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%20179.5%20%C2%B7%20aarch64%20177.4%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Assist-AI-Router-App/ci.yml?branch=dev&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <img src="https://img.shields.io/static/v1?label=runtime%20tests&amp;message=5%20passed&amp;color=2F855A&amp;style=flat" alt="runtime tests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Assist-AI-Router-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-assist_ai_router-app">Container image</a>
 </p>
@@ -91,7 +91,7 @@ Assist AI Router combines cloud providers and local models behind an authenticat
 <details>
 <summary>Build, image and repository details</summary>
 
-[Pinned commit 174bddf](https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/commit/174bddfe2fefc8e16bb110ff2cec6896d6e88389)
+[Pinned commit 753be72](https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/commit/753be723a9926ae0c1922a63958c85a3cf468ef3)
 
 </details>
 
