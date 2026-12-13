@@ -5,7 +5,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Assist-AI-Router-App",
-    "commit": "75947523479402a651bcfe1335dc712e7f1a8bdb"
+    "commit": "2937ad697d73d6e775d6f11c614bacb93f99b198"
   },
   {
     "repository": "seb5594/Home-Assistant-Caddy-Forge-App",
@@ -29,19 +29,19 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Gitea-MCP-Server-App",
-    "commit": "9f21ca97ada4790390c8ff4ec9aa2253ce2b1e8f"
+    "commit": "81e37b2227c918d8128616e0a80f1486d3aec980"
   },
   {
     "repository": "seb5594/Home-Assistant-Gitea-Mirror-App",
-    "commit": "3028d65ad8108808be8cd79b1b44073a1d3a36bc"
+    "commit": "2651b429a879a17d3dc9e4c38163ec2ed592de79"
   },
   {
     "repository": "seb5594/Home-Assistant-Gitea-Runner-App",
-    "commit": "4bf698858ad7f07fcb1cd435bee436d9a7c475f7"
+    "commit": "6aa6b38c3d0b215fd83e675a60d2b1ba6f1d237e"
   },
   {
     "repository": "seb5594/Home-Assistant-Mail-Forwarder-App",
-    "commit": "273d6b2b3e3dcecad614f24242d86ce6a6044136"
+    "commit": "4b172bc29b656078add2c538bcdaee684830a5d2"
   },
   {
     "repository": "seb5594/Home-Assistant-NPMplus-App",
@@ -49,7 +49,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App",
-    "commit": "b3e6e0e7931c7f1df3a17602f390a716b16a6599"
+    "commit": "f98b92d8750d71230f349d1ba0f26cebaa4059a0"
   },
   {
     "repository": "seb5594/Home-Assistant-Pocket-ID-App",
@@ -61,7 +61,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Renovate-App",
-    "commit": "e66e69615cc18db618cb9fcfbafb5267dae3a855"
+    "commit": "111899f55c54ae5098813996420611dd069dd995"
   },
   {
     "repository": "seb5594/Home-Assistant-Rsync-Local-Addon",
@@ -69,11 +69,11 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Tuya-Breaker-App",
-    "commit": "4ab3c431c59d8928a1fabd56bd2b97f648ca7d9b"
+    "commit": "74a35a886f68fbde825739bafdfc5c163b764362"
   },
   {
     "repository": "seb5594/Home-Assistant-UnTuyaOS3-App",
-    "commit": "1cb8a4b6be42a5eceae9f55642d95cf3a5c2754a"
+    "commit": "ef64f3253e15a5490b21a210b50f74900fd4399a"
   },
   {
     "repository": "seb5594/Home-Assistant-WiFi-Drone-App",
@@ -81,6 +81,6 @@
   },
   {
     "repository": "seb5594/Home-Assistant-WiFi-Helper-App",
-    "commit": "a0d3a2d40079aa00d8092adfa581da390b931d15"
+    "commit": "cbfbdb915949d77840b6cc24d3d8c074f074d20c"
   }
 ]
