@@ -15,7 +15,7 @@ Welcome to my Home Assistant apps and add-ons! 🏠 From local backups to smart 
 
 ## Contents
 
-📦 **21 Apps** · ⬇ **1,381 known image pulls**
+📦 **21 Apps** · ⬇ **1,387 known image pulls**
 
 - <a href="#app-addon-rollback-manager-example-app"><strong>Example App</strong></a> · 0.1.0 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: —<br>  Starting point for a new Home Assistant app.
 - <a href="#app-assist-ai-router-assist_ai_router"><strong>Assist AI Router</strong></a> · 2026.11.21.1 · HA ≥ 2026.8.0 · Architecture: amd64, aarch64 · ⬇ Pulls: 8<br>  Connect Assist to multiple AI providers.
@@ -25,14 +25,14 @@ Welcome to my Home Assistant apps and add-ons! 🏠 From local backups to smart 
 - <a href="#app-enclosed-enclosed"><strong>Enclosed</strong></a> · 1.16.1-dev4 · Architecture: amd64, aarch64 · ⬇ Pulls: 16<br>  Experimental, client-side encrypted private-note alternative with Home…
 - <a href="#app-git-exporter-git-exporter"><strong>Home Assistant Git Exporter</strong></a> · 2.0.0-beta.3 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 113<br>  Export your HA configuration to Git.
 - <a href="#app-gitea-mcp-server-gitea_mcp_server"><strong>Gitea MCP-Server</strong></a> · 1.13.0 · Architecture: amd64, aarch64 · ⬇ Pulls: 132<br>  Connect MCP clients to your Gitea.
-- <a href="#app-gitea-mirror-gitea_mirror"><strong>Gitea Mirror</strong></a> · 3.82.0 · Architecture: amd64, aarch64 · ⬇ Pulls: 28<br>  Mirror Git repositories into your Gitea.
+- <a href="#app-gitea-mirror-gitea_mirror"><strong>Gitea Mirror</strong></a> · 3.84.1 · Architecture: amd64, aarch64 · ⬇ Pulls: 28<br>  Mirror Git repositories into your Gitea.
 - <a href="#app-gitea-runner-gitea_runner"><strong>Gitea Runner</strong></a> · 6.2.0 · Architecture: amd64, aarch64 · ⬇ Pulls: 13<br>  Run Gitea Actions in an isolated app.
 - <a href="#app-mail-forwarder-mail_forwarder"><strong>Mail Forwarder</strong></a> · 2026.11.20.4 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 15<br>  Forward mail from your own domains.
 - <a href="#app-npmplus-npmplus"><strong>NPMplus</strong></a> · 2026.12.10 · Architecture: amd64, aarch64 · ⬇ Pulls: 78<br>  Reverse proxy with TLS and HTTP/3.
 - <a href="#app-playstation-vr-camera-loader-sony_playstation_vr_camera_loader"><strong>Sony PlayStation VR Camera Loader</strong></a> · 1.0.0-beta.6 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 24<br>  Reuse your PlayStation camera for Assist.
-- <a href="#app-pocket-id-pocket-id"><strong>Pocket ID (v3.1.0)</strong></a> · 3.1.0-20261214 · HA ≥ 2026.12.0 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 378<br>  Home Assistant app for Pocket ID v3.1.0 with rootless execution,…
+- <a href="#app-pocket-id-pocket-id"><strong>Pocket ID (v3.1.0)</strong></a> · 3.1.0-20261214 · HA ≥ 2026.12.0 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 384<br>  Home Assistant app for Pocket ID v3.1.0 with rootless execution,…
 - <a href="#app-privatebin-privatebin"><strong>PrivateBin</strong></a> · 2.1.1-4 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 180<br>  Encrypted, self-hosted paste sharing with Home Assistant Ingress
-- <a href="#app-renovate-renovate"><strong>Renovate</strong></a> · 2026.12.13 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 205<br>  Keep repository dependencies up to date.
+- <a href="#app-renovate-renovate"><strong>Renovate</strong></a> · 2026.12.14 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 205<br>  Keep repository dependencies up to date.
 - <a href="#app-rsync-local-rsync-local"><strong>Rsync Local</strong></a> · 1.75.1 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 38<br>  Back up HA files to a local USB drive.
 - <a href="#app-tuya-breaker-tuya_breaker"><strong>Tuya Breaker</strong></a> · 2026.11.26 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 21<br>  A workspace for compatible Tuya devices.
 - <a href="#app-untuyaos3-untuyaos3"><strong>UnTuyaOS3</strong></a> · 2026.11.26 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 14<br>  Flash compatible Tuya devices with open firmware.
@@ -75,12 +75,12 @@ A starting point for a Home Assistant app with the shared pipeline already wired
 
 <a name="app-assist-ai-router-assist_ai_router"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Assist-AI-Router-App/2937ad697d73d6e775d6f11c614bacb93f99b198/assist_ai_router/icon.png" height="48" alt=""><br>Assist AI Router
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Assist-AI-Router-App/743bfdd9671cc6ff79950f237ec189b9c133ecbb/assist_ai_router/icon.png" height="48" alt=""><br>Assist AI Router
 
 Assist AI Router combines cloud providers and local models behind an authenticated OpenAI-compatible endpoint. The app uses the included **LiteLLM SDK** for model requests and adds its own routing, usage accounting and ingress interface. Manage profiles, keys, models, priorities and limits in your browser. Saving writes to the app configuration and applies changes immediately.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/blob/2937ad697d73d6e775d6f11c614bacb93f99b198/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/blob/dev/assist_ai_router/CHANGELOG.md">Changelog</a><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/blob/743bfdd9671cc6ff79950f237ec189b9c133ecbb/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/blob/dev/assist_ai_router/CHANGELOG.md">Changelog</a><br>
   <img src="https://img.shields.io/static/v1?label=home%20assistant&amp;message=%E2%89%A5%202026.8.0&amp;color=1877A5&amp;style=flat" alt="home assistant" height="26"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/releases/tag/2026.11.21.1"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=2026.11.21.1&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=8&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
   <img src="https://img.shields.io/static/v1?label=stage&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%20179.5%20%C2%B7%20aarch64%20177.4%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"><br>
@@ -91,7 +91,7 @@ Assist AI Router combines cloud providers and local models behind an authenticat
 <details>
 <summary>Build, image and repository details</summary>
 
-[Pinned commit 2937ad6](https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/commit/2937ad697d73d6e775d6f11c614bacb93f99b198)
+[Pinned commit 743bfdd](https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/commit/743bfdd9671cc6ff79950f237ec189b9c133ecbb)
 
 </details>
 
@@ -251,13 +251,13 @@ Connect MCP clients to your Gitea repositories, files, issues and pull requests 
 
 <a name="app-gitea-mirror-gitea_mirror"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-Mirror-App/9856129557b03e0a820c1a0a2f6a5d98cff1d80d/gitea_mirror/icon.png" height="48" alt=""><br>Gitea Mirror
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-Mirror-App/1306b12f2ad999863f7a3d54b7497c63e8a27c7d/gitea_mirror/icon.png" height="48" alt=""><br>Gitea Mirror
 
 Mirrors repositories from GitHub, GitLab or another Gitea to your own Gitea and keeps them up to date, with the original web interface inside Home Assistant.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/blob/9856129557b03e0a820c1a0a2f6a5d98cff1d80d/gitea_mirror/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/blob/dev/gitea_mirror/CHANGELOG.md">Changelog</a><br>
-  <a href="https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/releases"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=3.82.0&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=28&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/blob/1306b12f2ad999863f7a3d54b7497c63e8a27c7d/gitea_mirror/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/blob/dev/gitea_mirror/CHANGELOG.md">Changelog</a><br>
+  <a href="https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/releases"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=3.84.1&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=28&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
   <img src="https://img.shields.io/static/v1?label=stage&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%20139.8%20%C2%B7%20aarch64%20140.1%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Gitea-Mirror-App/ci.yml?branch=dev&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <img src="https://img.shields.io/static/v1?label=runtime%20tests&amp;message=24%20passed&amp;color=2F855A&amp;style=flat" alt="runtime tests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Gitea-Mirror-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-gitea_mirror-app">Container image</a>
@@ -266,7 +266,7 @@ Mirrors repositories from GitHub, GitLab or another Gitea to your own Gitea and 
 <details>
 <summary>Build, image and repository details</summary>
 
-[Pinned commit 9856129](https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/commit/9856129557b03e0a820c1a0a2f6a5d98cff1d80d)
+[Pinned commit 1306b12](https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/commit/1306b12f2ad999863f7a3d54b7497c63e8a27c7d)
 
 </details>
 
@@ -376,14 +376,14 @@ A far-field microphone for Assist, made from a PlayStation 4 / PlayStation VR ca
 
 <a name="app-pocket-id-pocket-id"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Pocket-ID-App/6f1086283152ba0558e04b7f481e7bf419302720/pocket-id/icon.png" height="48" alt=""><br>Pocket ID (v3.1.0)
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Pocket-ID-App/418f71cb2c26d4cc67d81314fb100d3b1c619788/pocket-id/icon.png" height="48" alt=""><br>Pocket ID (v3.1.0)
 
 This Home Assistant app builds Pocket ID v3.1.0 from its upstream release tag on Sebastian's Alpine Home Assistant base image. It supports amd64, aarch64, armv7, armhf and i386, runs Pocket ID as a non-root user, and keeps app data in the Supervisor-managed config mount.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/blob/6f1086283152ba0558e04b7f481e7bf419302720/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/blob/main/pocket-id/CHANGELOG.md">Changelog</a><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/blob/418f71cb2c26d4cc67d81314fb100d3b1c619788/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/blob/main/pocket-id/CHANGELOG.md">Changelog</a><br>
   <img src="https://img.shields.io/static/v1?label=home%20assistant&amp;message=%E2%89%A5%202026.12.0&amp;color=1877A5&amp;style=flat" alt="home assistant" height="26"><br>
-  <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/releases/tag/v3.1.0-20261214"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=3.1.0-20261214&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=378&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
+  <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/releases/tag/v3.1.0-20261214"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=3.1.0-20261214&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=384&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
   <img src="https://img.shields.io/static/v1?label=stage&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%2098.0%20%C2%B7%20aarch64%2094.0%20%C2%B7%20armv7%2092.4%20%C2%B7%20armhf%2093.7%20%C2%B7%20i386%2096.1%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"> <img src="https://img.shields.io/static/v1?label=mounts&amp;message=addon_config%20%28rw%29%20%C2%B7%20backup%20%C2%B7%20ssl&amp;color=B45309&amp;style=flat" alt="mounts" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Pocket-ID-App/ci.yml?branch=main&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Pocket-ID-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-pocket-id-app">Container image</a>
@@ -392,7 +392,7 @@ This Home Assistant app builds Pocket ID v3.1.0 from its upstream release tag on
 <details>
 <summary>Build, image and repository details</summary>
 
-[Pinned commit 6f10862](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/commit/6f1086283152ba0558e04b7f481e7bf419302720)
+[Pinned commit 418f71c](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/commit/418f71cb2c26d4cc67d81314fb100d3b1c619788)
 
 </details>
 
@@ -402,12 +402,12 @@ This Home Assistant app builds Pocket ID v3.1.0 from its upstream release tag on
 
 <a name="app-privatebin-privatebin"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-PrivateBin-App/83a1691d18b0de689dfd93ed18c365b118d214cb/privatebin/icon.png" height="48" alt=""><br>PrivateBin
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-PrivateBin-App/0389f4e09fe8487c058e79555a1bb21d358ba0d0/privatebin/icon.png" height="48" alt=""><br>PrivateBin
 
 PrivateBin lets you share a short note, a piece of code, or a small attachment through a link. This Home Assistant app runs the service on your own Home Assistant system. You do not need an account with a public paste website, and the default setup works from the Home Assistant sidebar without opening a network port.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/blob/83a1691d18b0de689dfd93ed18c365b118d214cb/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/blob/dev/privatebin/CHANGELOG.md">Changelog</a><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/blob/0389f4e09fe8487c058e79555a1bb21d358ba0d0/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/blob/dev/privatebin/CHANGELOG.md">Changelog</a><br>
   <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/releases/tag/v2.1.1-4"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=2.1.1-4&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=180&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
   <img src="https://img.shields.io/static/v1?label=stage&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%2024.5%20%C2%B7%20aarch64%2024.4%20%C2%B7%20armv7%2022.8%20%C2%B7%20armhf%2023.7%20%C2%B7%20i386%2024.8%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"> <img src="https://img.shields.io/static/v1?label=mounts%20%28read-write%29&amp;message=app_config&amp;color=B45309&amp;style=flat" alt="mounts (read-write)" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-PrivateBin-App/ci.yml?branch=dev&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <img src="https://img.shields.io/static/v1?label=runtime%20tests&amp;message=1%20passed&amp;color=2F855A&amp;style=flat" alt="runtime tests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-PrivateBin-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
@@ -417,7 +417,7 @@ PrivateBin lets you share a short note, a piece of code, or a small attachment t
 <details>
 <summary>Build, image and repository details</summary>
 
-[Pinned commit 83a1691](https://github.com/seb5594/Home-Assistant-PrivateBin-App/commit/83a1691d18b0de689dfd93ed18c365b118d214cb)
+[Pinned commit 0389f4e](https://github.com/seb5594/Home-Assistant-PrivateBin-App/commit/0389f4e09fe8487c058e79555a1bb21d358ba0d0)
 
 </details>
 
@@ -427,13 +427,13 @@ PrivateBin lets you share a short note, a piece of code, or a small attachment t
 
 <a name="app-renovate-renovate"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Renovate-App/7db1c24771deaf516eca5353b9c68aa27f3d9605/renovate/icon.png" height="48" alt=""><br>Renovate
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Renovate-App/3af6c2b4415e29436fc186dcc1115e6e24c4868d/renovate/icon.png" height="48" alt=""><br>Renovate
 
 Keeps the dependencies of your GitHub, GitLab, Gitea and Forgejo repositories up to date. Renovate opens a pull request when something you use has a new version, and this app runs it on your Home Assistant with a web interface, a schedule and optional webhooks.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/blob/7db1c24771deaf516eca5353b9c68aa27f3d9605/renovate/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/blob/main/renovate/CHANGELOG.md">Changelog</a><br>
-  <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/releases"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=2026.12.13&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=205&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/blob/3af6c2b4415e29436fc186dcc1115e6e24c4868d/renovate/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/blob/main/renovate/CHANGELOG.md">Changelog</a><br>
+  <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/releases"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=2026.12.14&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=205&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
   <img src="https://img.shields.io/static/v1?label=stage&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%2082.5%20%C2%B7%20aarch64%2081.7%20%C2%B7%20armv7%2078.6%20%C2%B7%20armhf%2080.2%20%C2%B7%20i386%2081.7%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"> <img src="https://img.shields.io/static/v1?label=mounts%20%28read-only%29&amp;message=addon_config%20%C2%B7%20ssl&amp;color=157F71&amp;style=flat" alt="mounts (read-only)" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Renovate-App/ci.yml?branch=main&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <img src="https://img.shields.io/static/v1?label=runtime%20tests&amp;message=120%20passed&amp;color=2F855A&amp;style=flat" alt="runtime tests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Renovate-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-renovate-app">Container image</a>
@@ -442,7 +442,7 @@ Keeps the dependencies of your GitHub, GitLab, Gitea and Forgejo repositories up
 <details>
 <summary>Build, image and repository details</summary>
 
-[Pinned commit 7db1c24](https://github.com/seb5594/Home-Assistant-Renovate-App/commit/7db1c24771deaf516eca5353b9c68aa27f3d9605)
+[Pinned commit 3af6c2b](https://github.com/seb5594/Home-Assistant-Renovate-App/commit/3af6c2b4415e29436fc186dcc1115e6e24c4868d)
 
 </details>
 
@@ -502,12 +502,12 @@ Tuya Breaker combines UnTuyaOS3, Lightleak and Tuya-Cloudcutter in one experimen
 
 <a name="app-untuyaos3-untuyaos3"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-UnTuyaOS3-App/ef64f3253e15a5490b21a210b50f74900fd4399a/untuyaos3/icon.png" height="48" alt=""><br>UnTuyaOS3
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-UnTuyaOS3-App/2a1e4aa0a6e50c122a2aae6a689cce3bffe6a4cd/untuyaos3/icon.png" height="48" alt=""><br>UnTuyaOS3
 
 UnTuyaOS3 provides the original interactive UnTuyaOS3 firmware menus in Home Assistant Ingress, with a live terminal and continuously visible diagnostics. It requires the WiFi App Helper and an unused, AP-capable Wi-Fi adapter.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App/blob/ef64f3253e15a5490b21a210b50f74900fd4399a/untuyaos3/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App/blob/dev/untuyaos3/CHANGELOG.md">Changelog</a><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App/blob/2a1e4aa0a6e50c122a2aae6a689cce3bffe6a4cd/untuyaos3/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App/blob/dev/untuyaos3/CHANGELOG.md">Changelog</a><br>
   <a href="https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App/releases/tag/2026.11.26"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=2026.11.26&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=14&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
   <img src="https://img.shields.io/static/v1?label=stage&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%2050.8%20%C2%B7%20aarch64%2050.6%20%C2%B7%20armv7%2047.6%20%C2%B7%20armhf%2048.7%20%C2%B7%20i386%2051.0%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"> <img src="https://img.shields.io/static/v1?label=mounts%20%28read-write%29&amp;message=share&amp;color=B45309&amp;style=flat" alt="mounts (read-write)" height="22"> <img src="https://img.shields.io/static/v1?label=privileged&amp;message=NET_ADMIN%2C%20NET_RAW&amp;color=B45309&amp;style=flat" alt="privileged" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App/stargazers"><img src="https://img.shields.io/github/stars/seb5594/Home-Assistant-UnTuyaOS3-App?label=stars&amp;style=flat" alt="stars" height="20"></a> <a href="https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-UnTuyaOS3-App/ci.yml?branch=dev&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <img src="https://img.shields.io/static/v1?label=runtime%20tests&amp;message=6%20passed&amp;color=2F855A&amp;style=flat" alt="runtime tests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-UnTuyaOS3-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
@@ -517,7 +517,7 @@ UnTuyaOS3 provides the original interactive UnTuyaOS3 firmware menus in Home Ass
 <details>
 <summary>Build, image and repository details</summary>
 
-[Pinned commit ef64f32](https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App/commit/ef64f3253e15a5490b21a210b50f74900fd4399a)
+[Pinned commit 2a1e4aa](https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App/commit/2a1e4aa0a6e50c122a2aae6a689cce3bffe6a4cd)
 
 </details>
 
