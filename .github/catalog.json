@@ -29,15 +29,15 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Gitea-MCP-Server-App",
-    "commit": "81e37b2227c918d8128616e0a80f1486d3aec980"
+    "commit": "5d14f8d46f7d6f49c7325ea7d67b3ba73c359786"
   },
   {
     "repository": "seb5594/Home-Assistant-Gitea-Mirror-App",
-    "commit": "1306b12f2ad999863f7a3d54b7497c63e8a27c7d"
+    "commit": "c71d926fa642fe7c78e2bc913ab01bb17f86c116"
   },
   {
     "repository": "seb5594/Home-Assistant-Gitea-Runner-App",
-    "commit": "9f3f5d970b8167b1c6d39a5df4ced5e9d63ef59e"
+    "commit": "dc414e30aec99811f2135cba908011e7b8eeffa8"
   },
   {
     "repository": "seb5594/Home-Assistant-Mail-Forwarder-App",
@@ -61,7 +61,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Renovate-App",
-    "commit": "4fcb3586c3e58633f72f1f3cab2207bd1212e275"
+    "commit": "d323af2b9080abcc92b56ac18291aeb6070e44a0"
   },
   {
     "repository": "seb5594/Home-Assistant-Rsync-Local-Addon",
