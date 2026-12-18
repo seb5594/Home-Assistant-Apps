@@ -5,7 +5,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Assist-AI-Router-App",
-    "commit": "743bfdd9671cc6ff79950f237ec189b9c133ecbb"
+    "commit": "f1b1c62dce5a111dec3877a350a708c528540f50"
   },
   {
     "repository": "seb5594/Home-Assistant-Caddy-Forge-App",
@@ -49,7 +49,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App",
-    "commit": "f98b92d8750d71230f349d1ba0f26cebaa4059a0"
+    "commit": "6a7946d09a55ff5bc72631801d8119503de81882"
   },
   {
     "repository": "seb5594/Home-Assistant-Pocket-ID-App",
@@ -61,7 +61,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Renovate-App",
-    "commit": "78787fbcb7ac724ad9cf7299465b59fbbe2ba4a6"
+    "commit": "0a795d2d818cb471db9c8bb394972824a3c9d5b7"
   },
   {
     "repository": "seb5594/Home-Assistant-Rsync-Local-Addon",
