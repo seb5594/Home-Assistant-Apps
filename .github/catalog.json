@@ -45,7 +45,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-NPMplus-App",
-    "commit": "0ab43bb045363523048bd0821148697f201367a6"
+    "commit": "704669bfe255540274fc263075abd74475e649eb"
   },
   {
     "repository": "seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App",
@@ -61,7 +61,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Renovate-App",
-    "commit": "0a795d2d818cb471db9c8bb394972824a3c9d5b7"
+    "commit": "a6c1f817a6ed209d3aa2775a2f42f94918c53dd4"
   },
   {
     "repository": "seb5594/Home-Assistant-Rsync-Local-Addon",
