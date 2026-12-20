@@ -5,7 +5,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Assist-AI-Router-App",
-    "commit": "845e2ddfb80c2953f4119f07d145e143169e6008"
+    "commit": "fa7b1d15d63a99206c800dd5fc22d471b0344ece"
   },
   {
     "repository": "seb5594/Home-Assistant-Caddy-Forge-App",
@@ -25,7 +25,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Git-Exporter-Addon",
-    "commit": "0cef8ace66cc0672be64f80f1aa315bb060f668d"
+    "commit": "0d68e57aaba5042a4199a5c897c3f4c62d628115"
   },
   {
     "repository": "seb5594/Home-Assistant-Gitea-MCP-Server-App",
