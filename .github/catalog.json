@@ -33,7 +33,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Gitea-Mirror-App",
-    "commit": "b2296d0b0b749753f7da68d776b1e2b3dac7e255"
+    "commit": "e4d765451c2e293738e6c3711cbbc13b39388551"
   },
   {
     "repository": "seb5594/Home-Assistant-Gitea-Runner-App",
@@ -53,7 +53,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Pocket-ID-App",
-    "commit": "c0eb990b56a3ec91bfc1d192320317d60a63ecdb"
+    "commit": "3820ecc511c821cb6f691eeceddf6ab204fd2db9"
   },
   {
     "repository": "seb5594/Home-Assistant-PrivateBin-App",
