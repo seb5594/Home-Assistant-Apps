@@ -5,7 +5,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Assist-AI-Router-App",
-    "commit": "70dc3659b109cb982e2ecab5be8ed021d957f7e8"
+    "commit": "ea3b80455650eb050b345000f7ddf5b7baf66dcf"
   },
   {
     "repository": "seb5594/Home-Assistant-Caddy-Forge-App",
@@ -21,11 +21,11 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Enclosed-App",
-    "commit": "dd6cbacf39d690fcefe2bdec332d464aea5fdadd"
+    "commit": "f7ce82d116407e95c0c30e31c6bec54992abc6ad"
   },
   {
     "repository": "seb5594/Home-Assistant-Git-Exporter-Addon",
-    "commit": "096ea589fa63b34b39a1e00b84f60887547f70a6"
+    "commit": "14a64967e7cbcdf9ac96fcde84c10854c3766423"
   },
   {
     "repository": "seb5594/Home-Assistant-Gitea-MCP-Server-App",
@@ -33,7 +33,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Gitea-Mirror-App",
-    "commit": "8a5806ef2ed1cb783891ac3d50e87ee05186f3ee"
+    "commit": "fc6bb8a917e9d9ffd321a1e7c3fdde561c506f6e"
   },
   {
     "repository": "seb5594/Home-Assistant-Gitea-Runner-App",
@@ -53,15 +53,15 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Pocket-ID-App",
-    "commit": "77460fee7ce8ac350a6588595190034a66b9eaad"
+    "commit": "1d33378f19138b73f82cbe799a50238d79248559"
   },
   {
     "repository": "seb5594/Home-Assistant-PrivateBin-App",
-    "commit": "0389f4e09fe8487c058e79555a1bb21d358ba0d0"
+    "commit": "34fb44cb89f943a3344e90ef152f30392ad0c075"
   },
   {
     "repository": "seb5594/Home-Assistant-Renovate-App",
-    "commit": "79a77cc9d5e8234c9b175f22c6785b85980e10a2"
+    "commit": "c939cf294aff8813858a34c9f83d44a5d2bc16af"
   },
   {
     "repository": "seb5594/Home-Assistant-Rsync-Local-Addon",
@@ -73,7 +73,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-UnTuyaOS3-App",
-    "commit": "bf2284b27f67d70d8b06430b6fe7ccb6e393a69a"
+    "commit": "4bd68ba44f4a395c06f8315deb492f26c11f7d7b"
   },
   {
     "repository": "seb5594/Home-Assistant-WiFi-Drone-App",
