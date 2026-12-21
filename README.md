@@ -15,7 +15,7 @@ Welcome to my Home Assistant apps and add-ons! 🏠 From local backups to smart 
 
 ## Contents
 
-📦 **21 Apps** · ⬇ **1,462 known image pulls**
+📦 **21 Apps** · ⬇ **1,466 known image pulls**
 
 - <a href="#app-addon-rollback-manager-example-app"><strong>Example App</strong></a> · 0.1.0 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: —<br>  Starting point for a new Home Assistant app.
 - <a href="#app-assist-ai-router-assist_ai_router"><strong>Assist AI Router</strong></a> · 2026.11.21.1 · HA ≥ 2026.8.0 · Architecture: amd64, aarch64 · ⬇ Pulls: 8<br>  Connect Assist to multiple AI providers.
@@ -28,7 +28,7 @@ Welcome to my Home Assistant apps and add-ons! 🏠 From local backups to smart 
 - <a href="#app-gitea-mirror-gitea_mirror"><strong>Gitea Mirror</strong></a> · 3.88.0 · Architecture: amd64, aarch64 · ⬇ Pulls: 36<br>  Mirror Git repositories into your Gitea.
 - <a href="#app-gitea-runner-gitea_runner"><strong>Gitea Runner</strong></a> · 6.2.1 · Architecture: amd64, aarch64 · ⬇ Pulls: 13<br>  Run Gitea Actions in an isolated app.
 - <a href="#app-mail-forwarder-mail_forwarder"><strong>Mail Forwarder</strong></a> · 2026.11.20.4 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 15<br>  Forward mail from your own domains.
-- <a href="#app-npmplus-npmplus"><strong>NPMplus</strong></a> · 2026.12.19 · Architecture: amd64, aarch64 · ⬇ Pulls: 82<br>  Reverse proxy with TLS and HTTP/3.
+- <a href="#app-npmplus-npmplus"><strong>NPMplus</strong></a> · 2026.12.19.1 · Architecture: amd64, aarch64 · ⬇ Pulls: 86<br>  Reverse proxy with TLS and HTTP/3.
 - <a href="#app-playstation-vr-camera-loader-sony_playstation_vr_camera_loader"><strong>Sony PlayStation VR Camera Loader</strong></a> · 1.0.0-beta.6 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 24<br>  Reuse your PlayStation camera for Assist.
 - <a href="#app-pocket-id-pocket-id"><strong>Pocket ID (v3.3.0)</strong></a> · 3.3.0-20261220 · HA ≥ 2026.12.0 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 419<br>  Home Assistant app for Pocket ID v3.1.0 with rootless execution,…
 - <a href="#app-privatebin-privatebin"><strong>PrivateBin</strong></a> · 2.1.1-4 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 180<br>  Encrypted, self-hosted paste sharing with Home Assistant Ingress
@@ -326,13 +326,13 @@ Give your family and friends e-mail addresses on **your own domain** and forward
 
 <a name="app-npmplus-npmplus"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-NPMplus-App/c2fa3185d8b57f98c6e7dbbe7d00512753223eab/npmplus/icon.png" height="48" alt=""><br>NPMplus
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-NPMplus-App/eef095e1905afa675d785ac873f63dbd136eb838/npmplus/icon.png" height="48" alt=""><br>NPMplus
 
 services behind HTTPS with free certificates, managed in a web interface that opens right in the Home Assistant sidebar.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-NPMplus-App/blob/c2fa3185d8b57f98c6e7dbbe7d00512753223eab/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-NPMplus-App/blob/main/npmplus/CHANGELOG.md">Changelog</a><br>
-  <a href="https://github.com/seb5594/Home-Assistant-NPMplus-App/releases/tag/2026.12.19"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=2026.12.19&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=82&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-NPMplus-App/blob/eef095e1905afa675d785ac873f63dbd136eb838/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-NPMplus-App/blob/main/npmplus/CHANGELOG.md">Changelog</a><br>
+  <a href="https://github.com/seb5594/Home-Assistant-NPMplus-App/releases/tag/2026.12.19.1"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=2026.12.19.1&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=86&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
   <img src="https://img.shields.io/static/v1?label=stage&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%2096.4%20%C2%B7%20aarch64%2095.4%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"> <img src="https://img.shields.io/static/v1?label=mounts&amp;message=addon_config%20%28rw%29%20%C2%B7%20app%20configs&amp;color=B45309&amp;style=flat" alt="mounts" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-NPMplus-App/stargazers"><img src="https://img.shields.io/github/stars/seb5594/Home-Assistant-NPMplus-App?label=stars&amp;style=flat" alt="stars" height="20"></a> <a href="https://github.com/seb5594/Home-Assistant-NPMplus-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-NPMplus-App/ci.yml?branch=main&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <img src="https://img.shields.io/static/v1?label=runtime%20tests&amp;message=28%20passed&amp;color=2F855A&amp;style=flat" alt="runtime tests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-NPMplus-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-NPMplus-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-npmplus-app">Container image</a>
@@ -341,7 +341,7 @@ services behind HTTPS with free certificates, managed in a web interface that op
 <details>
 <summary>Build, image and repository details</summary>
 
-[Pinned commit c2fa318](https://github.com/seb5594/Home-Assistant-NPMplus-App/commit/c2fa3185d8b57f98c6e7dbbe7d00512753223eab)
+[Pinned commit eef095e](https://github.com/seb5594/Home-Assistant-NPMplus-App/commit/eef095e1905afa675d785ac873f63dbd136eb838)
 
 </details>
 
