@@ -75,12 +75,12 @@ Aus dieser Vorlage entsteht eine Supervisor-App mit Image-Builds für mehrere Ar
 
 <a name="app-assist-ai-router-assist_ai_router"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Assist-AI-Router-App/9b63a39d01083016113c00f4f223ef58f65064d7/assist_ai_router/icon.png" height="48" alt=""><br>Assist AI Router
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Assist-AI-Router-App/67db5bf4cbae1cb386c249993b6174441b3c4eb3/assist_ai_router/icon.png" height="48" alt=""><br>Assist AI Router
 
 Assist AI Router bündelt verschiedene KI-Anbieter und lokale Modelle hinter einem authentifizierten, OpenAI-kompatiblen Endpunkt für Home Assistant Assist. Die App nutzt das enthaltene **LiteLLM SDK** für Modellanfragen und ergänzt eine eigene Routinglogik, Verbrauchserfassung und Ingress-Oberfläche. Anbieter, Modelle, Schlüssel, Prioritäten und Limits verwaltest du im Browser. Speichern übernimmt Änderungen in die App-Konfiguration und wendet sie sofort an.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/blob/9b63a39d01083016113c00f4f223ef58f65064d7/README.de.md">Quellcode &amp; Dokumentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/blob/dev/assist_ai_router/CHANGELOG.md">Änderungen</a><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/blob/67db5bf4cbae1cb386c249993b6174441b3c4eb3/README.de.md">Quellcode &amp; Dokumentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/blob/dev/assist_ai_router/CHANGELOG.md">Änderungen</a><br>
   <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202026.8.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant" height="26"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/releases/tag/2026.11.21.1"><img src="https://img.shields.io/static/v1?label=App-Version&amp;message=2026.11.21.1&amp;color=1877A5&amp;style=flat" alt="App-Version" height="26"></a> <img src="https://img.shields.io/static/v1?label=Image-Pulls&amp;message=8&amp;color=1877A5&amp;style=flat" alt="Image-Pulls" height="26"><br>
   <img src="https://img.shields.io/static/v1?label=Status&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="Status" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=Architektur%20%26%20Gr%C3%B6%C3%9Fe&amp;message=amd64%20174.1%20%C2%B7%20aarch64%20171.9%20MiB&amp;color=157F71&amp;style=flat" alt="Architektur &amp; Größe" height="22"><br>
@@ -91,7 +91,7 @@ Assist AI Router bündelt verschiedene KI-Anbieter und lokale Modelle hinter ein
 <details>
 <summary>Build-, Image- und Repository-Details</summary>
 
-[Fixierter Commit 9b63a39](https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/commit/9b63a39d01083016113c00f4f223ef58f65064d7)
+[Fixierter Commit 67db5bf](https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/commit/67db5bf4cbae1cb386c249993b6174441b3c4eb3)
 
 </details>
 
@@ -201,12 +201,12 @@ Eine experimentelle Home-Assistant-App, die die Open-Source-Software
 
 <a name="app-git-exporter-git-exporter"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Git-Exporter-Addon/0d68e57aaba5042a4199a5c897c3f4c62d628115/git-exporter/icon.png" height="48" alt=""><br>Home Assistant Git Exporter
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Git-Exporter-Addon/096ea589fa63b34b39a1e00b84f60887547f70a6/git-exporter/icon.png" height="48" alt=""><br>Home Assistant Git Exporter
 
 Exports your Home Assistant configuration to one or more git repositories (GitHub, GitLab, Gitea, Bitbucket or your own server) and keeps them up to date. A web interface shows what would change before anything is pushed, which files the exclude rules keep out, and lets you adjust those rules with a click.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/blob/0d68e57aaba5042a4199a5c897c3f4c62d628115/README.md">Englische Dokumentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/blob/main/git-exporter/CHANGELOG.md">Änderungen</a><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/blob/096ea589fa63b34b39a1e00b84f60887547f70a6/README.md">Englische Dokumentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/blob/main/git-exporter/CHANGELOG.md">Änderungen</a><br>
   <a href="https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/releases"><img src="https://img.shields.io/static/v1?label=App-Version&amp;message=Beta%203&amp;color=1877A5&amp;style=flat" alt="App-Version" height="26"></a> <img src="https://img.shields.io/static/v1?label=Image-Pulls&amp;message=133&amp;color=1877A5&amp;style=flat" alt="Image-Pulls" height="26"><br>
   <img src="https://img.shields.io/static/v1?label=Status&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="Status" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=Architektur%20%26%20Gr%C3%B6%C3%9Fe&amp;message=amd64%2043.6%20%C2%B7%20aarch64%2043.5%20%C2%B7%20armv7%2040.1%20%C2%B7%20armhf%2041.3%20%C2%B7%20i386%2043.0%20MiB&amp;color=157F71&amp;style=flat" alt="Architektur &amp; Größe" height="22"> <img src="https://img.shields.io/static/v1?label=mounts%20%28read-only%29&amp;message=app%20configs%20%C2%B7%20config%20%C2%B7%20local%20apps&amp;color=157F71&amp;style=flat" alt="mounts (read-only)" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/stargazers"><img src="https://img.shields.io/github/stars/seb5594/Home-Assistant-Git-Exporter-Addon?label=stars&amp;style=flat" alt="stars" height="20"></a> <a href="https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/forks"><img src="https://img.shields.io/github/forks/seb5594/Home-Assistant-Git-Exporter-Addon?label=forks&amp;style=flat" alt="forks" height="20"></a> <a href="https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Git-Exporter-Addon/ci.yml?branch=main&amp;label=Pr%C3%BCfungen&amp;style=flat" alt="Prüfungen" height="20"></a> <img src="https://img.shields.io/static/v1?label=Laufzeittests&amp;message=49%20bestanden&amp;color=2F855A&amp;style=flat" alt="Laufzeittests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Git-Exporter-Addon?label=Issues&amp;style=flat" alt="Issues" height="20"></a><br>
@@ -216,7 +216,7 @@ Exports your Home Assistant configuration to one or more git repositories (GitHu
 <details>
 <summary>Build-, Image- und Repository-Details</summary>
 
-[Fixierter Commit 0d68e57](https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/commit/0d68e57aaba5042a4199a5c897c3f4c62d628115)
+[Fixierter Commit 096ea58](https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/commit/096ea589fa63b34b39a1e00b84f60887547f70a6)
 
 </details>
 
