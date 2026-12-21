@@ -502,14 +502,14 @@ Eine experimentelle Home-Assistant-WebUI für **UnTuyaOS3 → Lightleak → Tuya
 
 <a name="app-untuyaos3-untuyaos3"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-UnTuyaOS3-App/872849e6e741d315dfb5c842e5e34e330572fee7/untuyaos3/icon.png" height="48" alt=""><br>UnTuyaOS3
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-UnTuyaOS3-App/bf2284b27f67d70d8b06430b6fe7ccb6e393a69a/untuyaos3/icon.png" height="48" alt=""><br>UnTuyaOS3
 
 Viele günstige Smart-Home-Geräte (zum Beispiel die LSC-Lampen, LED-Streifen und Steckdosenleisten von Action) sprechen nur mit der Tuya-Cloud. UnTuyaOS3 kann auf **manche** davon per WLAN eine offene Firmware aufspielen, ohne das Gehäuse zu öffnen, sofern ihre Firmware vom Exploit betroffen ist.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App/blob/872849e6e741d315dfb5c842e5e34e330572fee7/README.de.md">Quellcode &amp; Dokumentation</a> · <a href="https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App/blob/dev/untuyaos3/CHANGELOG.md">Änderungen</a><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App/blob/bf2284b27f67d70d8b06430b6fe7ccb6e393a69a/README.de.md">Quellcode &amp; Dokumentation</a> · <a href="https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App/blob/dev/untuyaos3/CHANGELOG.md">Änderungen</a><br>
   <a href="https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App/releases/tag/2026.11.26"><img src="https://img.shields.io/static/v1?label=App-Version&amp;message=2026.11.26&amp;color=1877A5&amp;style=flat" alt="App-Version" height="26"></a> <img src="https://img.shields.io/static/v1?label=Image-Pulls&amp;message=14&amp;color=1877A5&amp;style=flat" alt="Image-Pulls" height="26"><br>
-  <img src="https://img.shields.io/static/v1?label=Status&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="Status" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=Architektur%20%26%20Gr%C3%B6%C3%9Fe&amp;message=amd64%2050.8%20%C2%B7%20aarch64%2050.6%20%C2%B7%20armv7%2047.6%20%C2%B7%20armhf%2048.7%20%C2%B7%20i386%2051.0%20MiB&amp;color=157F71&amp;style=flat" alt="Architektur &amp; Größe" height="22"> <img src="https://img.shields.io/static/v1?label=mounts%20%28read-write%29&amp;message=share&amp;color=B45309&amp;style=flat" alt="mounts (read-write)" height="22"> <img src="https://img.shields.io/static/v1?label=privileged&amp;message=NET_ADMIN%2C%20NET_RAW&amp;color=B45309&amp;style=flat" alt="privileged" height="22"><br>
+  <img src="https://img.shields.io/static/v1?label=Status&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="Status" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=Architektur%20%26%20Gr%C3%B6%C3%9Fe&amp;message=amd64%2051.0%20%C2%B7%20aarch64%2050.8%20%C2%B7%20armv7%2047.8%20%C2%B7%20armhf%2048.9%20%C2%B7%20i386%2051.2%20MiB&amp;color=157F71&amp;style=flat" alt="Architektur &amp; Größe" height="22"> <img src="https://img.shields.io/static/v1?label=mounts%20%28read-write%29&amp;message=share&amp;color=B45309&amp;style=flat" alt="mounts (read-write)" height="22"> <img src="https://img.shields.io/static/v1?label=privileged&amp;message=NET_ADMIN%2C%20NET_RAW&amp;color=B45309&amp;style=flat" alt="privileged" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App/stargazers"><img src="https://img.shields.io/github/stars/seb5594/Home-Assistant-UnTuyaOS3-App?label=stars&amp;style=flat" alt="stars" height="20"></a> <a href="https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-UnTuyaOS3-App/ci.yml?branch=dev&amp;label=Pr%C3%BCfungen&amp;style=flat" alt="Prüfungen" height="20"></a> <img src="https://img.shields.io/static/v1?label=Laufzeittests&amp;message=6%20bestanden&amp;color=2F855A&amp;style=flat" alt="Laufzeittests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-UnTuyaOS3-App?label=Issues&amp;style=flat" alt="Issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-untuyaos3-app">Container-Image</a>
 </p>
@@ -517,7 +517,7 @@ Viele günstige Smart-Home-Geräte (zum Beispiel die LSC-Lampen, LED-Streifen un
 <details>
 <summary>Build-, Image- und Repository-Details</summary>
 
-[Fixierter Commit 872849e](https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App/commit/872849e6e741d315dfb5c842e5e34e330572fee7)
+[Fixierter Commit bf2284b](https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App/commit/bf2284b27f67d70d8b06430b6fe7ccb6e393a69a)
 
 </details>
 

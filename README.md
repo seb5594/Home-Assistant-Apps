@@ -502,14 +502,14 @@ Tuya Breaker combines UnTuyaOS3, Lightleak and Tuya-Cloudcutter in one experimen
 
 <a name="app-untuyaos3-untuyaos3"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-UnTuyaOS3-App/872849e6e741d315dfb5c842e5e34e330572fee7/untuyaos3/icon.png" height="48" alt=""><br>UnTuyaOS3
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-UnTuyaOS3-App/bf2284b27f67d70d8b06430b6fe7ccb6e393a69a/untuyaos3/icon.png" height="48" alt=""><br>UnTuyaOS3
 
 UnTuyaOS3 provides the original interactive UnTuyaOS3 firmware menus in Home Assistant Ingress, with a live terminal and continuously visible diagnostics. It requires the WiFi App Helper and an unused, AP-capable Wi-Fi adapter.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App/blob/872849e6e741d315dfb5c842e5e34e330572fee7/untuyaos3/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App/blob/dev/untuyaos3/CHANGELOG.md">Changelog</a><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App/blob/bf2284b27f67d70d8b06430b6fe7ccb6e393a69a/untuyaos3/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App/blob/dev/untuyaos3/CHANGELOG.md">Changelog</a><br>
   <a href="https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App/releases/tag/2026.11.26"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=2026.11.26&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=14&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
-  <img src="https://img.shields.io/static/v1?label=stage&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%2050.8%20%C2%B7%20aarch64%2050.6%20%C2%B7%20armv7%2047.6%20%C2%B7%20armhf%2048.7%20%C2%B7%20i386%2051.0%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"> <img src="https://img.shields.io/static/v1?label=mounts%20%28read-write%29&amp;message=share&amp;color=B45309&amp;style=flat" alt="mounts (read-write)" height="22"> <img src="https://img.shields.io/static/v1?label=privileged&amp;message=NET_ADMIN%2C%20NET_RAW&amp;color=B45309&amp;style=flat" alt="privileged" height="22"><br>
+  <img src="https://img.shields.io/static/v1?label=stage&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%2051.0%20%C2%B7%20aarch64%2050.8%20%C2%B7%20armv7%2047.8%20%C2%B7%20armhf%2048.9%20%C2%B7%20i386%2051.2%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"> <img src="https://img.shields.io/static/v1?label=mounts%20%28read-write%29&amp;message=share&amp;color=B45309&amp;style=flat" alt="mounts (read-write)" height="22"> <img src="https://img.shields.io/static/v1?label=privileged&amp;message=NET_ADMIN%2C%20NET_RAW&amp;color=B45309&amp;style=flat" alt="privileged" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App/stargazers"><img src="https://img.shields.io/github/stars/seb5594/Home-Assistant-UnTuyaOS3-App?label=stars&amp;style=flat" alt="stars" height="20"></a> <a href="https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-UnTuyaOS3-App/ci.yml?branch=dev&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <img src="https://img.shields.io/static/v1?label=runtime%20tests&amp;message=6%20passed&amp;color=2F855A&amp;style=flat" alt="runtime tests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-UnTuyaOS3-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-untuyaos3-app">Container image</a>
 </p>
@@ -517,7 +517,7 @@ UnTuyaOS3 provides the original interactive UnTuyaOS3 firmware menus in Home Ass
 <details>
 <summary>Build, image and repository details</summary>
 
-[Pinned commit 872849e](https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App/commit/872849e6e741d315dfb5c842e5e34e330572fee7)
+[Pinned commit bf2284b](https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App/commit/bf2284b27f67d70d8b06430b6fe7ccb6e393a69a)
 
 </details>
 
