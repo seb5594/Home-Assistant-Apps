@@ -452,12 +452,12 @@ Keeps the dependencies of your GitHub, GitLab, Gitea and Forgejo repositories up
 
 <a name="app-rsync-local-rsync-local"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Rsync-Local-Addon/0984a9a4e794b4fc580664b77f62cefe1b4b00de/rsync-local/icon.png" height="48" alt=""><br>Rsync Local
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Rsync-Local-Addon/fa03cf2c86cec10d25a2f88d2bcb23df7b2ec270/rsync-local/icon.png" height="48" alt=""><br>Rsync Local
 
 Rsync Local is a Home Assistant app that backs up the source folders you configure, such as `/config`, `/share` or `/media`, to a USB drive attached to your Home Assistant host. It copies with rsync, runs once per start and exits, so a Home Assistant automation can schedule it. The folders are mounted read-only; files you delete at the source are removed from the drive on the next run unless you change the rsync options.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-Rsync-Local-Addon/blob/0984a9a4e794b4fc580664b77f62cefe1b4b00de/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Rsync-Local-Addon/blob/main/rsync-local/CHANGELOG.md">Changelog</a><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Rsync-Local-Addon/blob/fa03cf2c86cec10d25a2f88d2bcb23df7b2ec270/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Rsync-Local-Addon/blob/main/rsync-local/CHANGELOG.md">Changelog</a><br>
   <a href="https://github.com/seb5594/Home-Assistant-Rsync-Local-Addon/releases/tag/v1.75.1"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=1.75.1&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=54&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
   <img src="https://img.shields.io/static/v1?label=stage&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%2018.3%20%C2%B7%20aarch64%2018.3%20%C2%B7%20armv7%2016.9%20%C2%B7%20armhf%2017.7%20%C2%B7%20i386%2018.3%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"> <img src="https://img.shields.io/static/v1?label=mounts%20%28read-only%29&amp;message=app%20configs%20%C2%B7%20backup%20%C2%B7%20config%20%C2%B7%20local%20apps%20%C2%B7%20media%20%C2%B7%20share%20%C2%B7%20ssl&amp;color=157F71&amp;style=flat" alt="mounts (read-only)" height="22"> <img src="https://img.shields.io/static/v1?label=local%20disks&amp;message=attached&amp;color=1877A5&amp;style=flat" alt="local disks" height="22"> <img src="https://img.shields.io/static/v1?label=privileged&amp;message=SYS_ADMIN&amp;color=B45309&amp;style=flat" alt="privileged" height="22"> <img src="https://img.shields.io/static/v1?label=apparmor&amp;message=disabled&amp;color=B45309&amp;style=flat" alt="apparmor" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Rsync-Local-Addon/stargazers"><img src="https://img.shields.io/github/stars/seb5594/Home-Assistant-Rsync-Local-Addon?label=stars&amp;style=flat" alt="stars" height="20"></a> <a href="https://github.com/seb5594/Home-Assistant-Rsync-Local-Addon/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Rsync-Local-Addon/ci.yml?branch=main&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <img src="https://img.shields.io/static/v1?label=runtime%20tests&amp;message=12%20passed&amp;color=2F855A&amp;style=flat" alt="runtime tests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-Rsync-Local-Addon/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Rsync-Local-Addon?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
@@ -467,7 +467,7 @@ Rsync Local is a Home Assistant app that backs up the source folders you configu
 <details>
 <summary>Build, image and repository details</summary>
 
-[Pinned commit 0984a9a](https://github.com/seb5594/Home-Assistant-Rsync-Local-Addon/commit/0984a9a4e794b4fc580664b77f62cefe1b4b00de)
+[Pinned commit fa03cf2](https://github.com/seb5594/Home-Assistant-Rsync-Local-Addon/commit/fa03cf2c86cec10d25a2f88d2bcb23df7b2ec270)
 
 </details>
 
