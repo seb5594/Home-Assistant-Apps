@@ -32,7 +32,7 @@ Willkommen in meiner Sammlung an Home-Assistant-Apps und Add-ons! 🏠 Von lokal
 - <a href="#app-playstation-vr-camera-loader-sony_playstation_vr_camera_loader"><strong>Sony PlayStation VR Camera Loader</strong></a> · 1.0.0-beta.6 · Architektur: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 24<br>  Deine PlayStation-Kamera für Assist nutzen.
 - <a href="#app-pocket-id-pocket-id"><strong>Pocket ID (v3.4.0)</strong></a> · 3.4.0-20261224 · HA ≥ 2026.12.0 · Architektur: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 489<br>  Diese stabile Home-Assistant-App baut Pocket ID v3.1.0 aus dem…
 - <a href="#app-privatebin-privatebin"><strong>PrivateBin</strong></a> · 2.1.1-4 · Architektur: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 190<br>  Mit PrivateBin teilst du einen kurzen Text, etwas Code oder einen…
-- <a href="#app-renovate-renovate"><strong>Renovate</strong></a> · 45.50.3 · Architektur: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 257<br>  Repository-Abhängigkeiten aktuell halten.
+- <a href="#app-renovate-renovate"><strong>Renovate</strong></a> · 45.52.0 · Architektur: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 257<br>  Repository-Abhängigkeiten aktuell halten.
 - <a href="#app-rsync-local-rsync-local"><strong>Rsync Local</strong></a> · 1.75.1 · Architektur: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 54<br>  HA-Dateien lokal auf USB sichern.
 - <a href="#app-tuya-breaker-tuya_breaker"><strong>Tuya Breaker</strong></a> · 2026.11.26 · Architektur: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 31<br>  Eine Toolbox für kompatible Tuya-Geräte.
 - <a href="#app-untuyaos3-untuyaos3"><strong>UnTuyaOS3</strong></a> · 2026.11.26 · Architektur: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 24<br>  Kompatible Tuya-Geräte mit offener Firmware flashen.
@@ -75,15 +75,15 @@ Aus dieser Vorlage entsteht eine Supervisor-App mit Image-Builds für mehrere Ar
 
 <a name="app-assist-ai-router-assist_ai_router"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Assist-AI-Router-App/8f1deaf6d1bed20dac22db6c2589972c11834aba/assist_ai_router/icon.png" height="48" alt=""><br>Assist AI Router
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Assist-AI-Router-App/7936a79e8e7017587a28fc53a476cea0dca3e708/assist_ai_router/icon.png" height="48" alt=""><br>Assist AI Router
 
 Assist AI Router bündelt verschiedene KI-Anbieter und lokale Modelle hinter einem authentifizierten, OpenAI-kompatiblen Endpunkt für Home Assistant Assist. Die App nutzt das enthaltene **LiteLLM SDK** für Modellanfragen und ergänzt eine eigene Routinglogik, Verbrauchserfassung und Ingress-Oberfläche. Anbieter, Modelle, Schlüssel, Prioritäten und Limits verwaltest du im Browser. Speichern übernimmt Änderungen in die App-Konfiguration und wendet sie sofort an.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/blob/8f1deaf6d1bed20dac22db6c2589972c11834aba/README.de.md">Quellcode &amp; Dokumentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/blob/dev/assist_ai_router/CHANGELOG.md">Änderungen</a><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/blob/7936a79e8e7017587a28fc53a476cea0dca3e708/README.de.md">Quellcode &amp; Dokumentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/blob/dev/assist_ai_router/CHANGELOG.md">Änderungen</a><br>
   <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202026.8.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant" height="26"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/releases/tag/2026.11.21.1"><img src="https://img.shields.io/static/v1?label=App-Version&amp;message=2026.11.21.1&amp;color=1877A5&amp;style=flat" alt="App-Version" height="26"></a> <img src="https://img.shields.io/static/v1?label=Image-Pulls&amp;message=15&amp;color=1877A5&amp;style=flat" alt="Image-Pulls" height="26"><br>
-  <img src="https://img.shields.io/static/v1?label=Status&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="Status" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=Architektur%20%26%20Gr%C3%B6%C3%9Fe&amp;message=amd64%20175.2%20%C2%B7%20aarch64%20173.0%20MiB&amp;color=157F71&amp;style=flat" alt="Architektur &amp; Größe" height="22"><br>
+  <img src="https://img.shields.io/static/v1?label=Status&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="Status" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=Architektur%20%26%20Gr%C3%B6%C3%9Fe&amp;message=amd64%20184.3%20%C2%B7%20aarch64%20182.1%20MiB&amp;color=157F71&amp;style=flat" alt="Architektur &amp; Größe" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Assist-AI-Router-App/ci.yml?branch=dev&amp;label=Pr%C3%BCfungen&amp;style=flat" alt="Prüfungen" height="20"></a> <img src="https://img.shields.io/static/v1?label=Laufzeittests&amp;message=5%20bestanden&amp;color=2F855A&amp;style=flat" alt="Laufzeittests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Assist-AI-Router-App?label=Issues&amp;style=flat" alt="Issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-assist_ai_router-app">Container-Image</a>
 </p>
@@ -91,7 +91,7 @@ Assist AI Router bündelt verschiedene KI-Anbieter und lokale Modelle hinter ein
 <details>
 <summary>Build-, Image- und Repository-Details</summary>
 
-[Fixierter Commit 8f1deaf](https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/commit/8f1deaf6d1bed20dac22db6c2589972c11834aba)
+[Fixierter Commit 7936a79](https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/commit/7936a79e8e7017587a28fc53a476cea0dca3e708)
 
 </details>
 
@@ -427,13 +427,13 @@ Mit PrivateBin teilst du einen kurzen Text, etwas Code oder einen kleinen Dateia
 
 <a name="app-renovate-renovate"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Renovate-App/3bc6953fbe37e4c2c1c9c4ce8e499ca082a74d4a/renovate/icon.png" height="48" alt=""><br>Renovate
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Renovate-App/9e84b43b4d86c1f48b79c0099a067a4b8aa0a1f9/renovate/icon.png" height="48" alt=""><br>Renovate
 
 Abhängigkeiten veralten unbemerkt: ein Docker-Tag hier, eine GitHub Action dort, ein Python-Paket in deiner Custom Integration. **Renovate** beobachtet deine Repositories und öffnet einen Pull Request, sobald es von etwas, das du nutzt, eine neue Version gibt. Aus einer lästigen Pflicht wird eine Prüfung. Diese App betreibt Renovate **auf deinem eigenen Home Assistant**, neben deinem eigenen Git-Server, mit einer Weboberfläche ohne Kommandozeile.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/blob/3bc6953fbe37e4c2c1c9c4ce8e499ca082a74d4a/README.de.md">Quellcode &amp; Dokumentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/blob/main/renovate/CHANGELOG.md">Änderungen</a><br>
-  <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/releases/tag/v45.50.3"><img src="https://img.shields.io/static/v1?label=App-Version&amp;message=45.50.3&amp;color=1877A5&amp;style=flat" alt="App-Version" height="26"></a> <img src="https://img.shields.io/static/v1?label=Image-Pulls&amp;message=257&amp;color=1877A5&amp;style=flat" alt="Image-Pulls" height="26"><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/blob/9e84b43b4d86c1f48b79c0099a067a4b8aa0a1f9/README.de.md">Quellcode &amp; Dokumentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/blob/main/renovate/CHANGELOG.md">Änderungen</a><br>
+  <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/releases"><img src="https://img.shields.io/static/v1?label=App-Version&amp;message=45.52.0&amp;color=1877A5&amp;style=flat" alt="App-Version" height="26"></a> <img src="https://img.shields.io/static/v1?label=Image-Pulls&amp;message=257&amp;color=1877A5&amp;style=flat" alt="Image-Pulls" height="26"><br>
   <img src="https://img.shields.io/static/v1?label=Status&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="Status" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=Architektur%20%26%20Gr%C3%B6%C3%9Fe&amp;message=amd64%2083.3%20%C2%B7%20aarch64%2082.6%20%C2%B7%20armv7%2079.4%20%C2%B7%20armhf%2081.1%20%C2%B7%20i386%2082.5%20MiB&amp;color=157F71&amp;style=flat" alt="Architektur &amp; Größe" height="22"> <img src="https://img.shields.io/static/v1?label=mounts%20%28read-only%29&amp;message=addon_config%20%C2%B7%20ssl&amp;color=157F71&amp;style=flat" alt="mounts (read-only)" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Renovate-App/ci.yml?branch=main&amp;label=Pr%C3%BCfungen&amp;style=flat" alt="Prüfungen" height="20"></a> <img src="https://img.shields.io/static/v1?label=Laufzeittests&amp;message=121%20bestanden&amp;color=2F855A&amp;style=flat" alt="Laufzeittests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Renovate-App?label=Issues&amp;style=flat" alt="Issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-renovate-app">Container-Image</a>
@@ -442,7 +442,7 @@ Abhängigkeiten veralten unbemerkt: ein Docker-Tag hier, eine GitHub Action dort
 <details>
 <summary>Build-, Image- und Repository-Details</summary>
 
-[Fixierter Commit 3bc6953](https://github.com/seb5594/Home-Assistant-Renovate-App/commit/3bc6953fbe37e4c2c1c9c4ce8e499ca082a74d4a)
+[Fixierter Commit 9e84b43](https://github.com/seb5594/Home-Assistant-Renovate-App/commit/9e84b43b4d86c1f48b79c0099a067a4b8aa0a1f9)
 
 </details>
 
