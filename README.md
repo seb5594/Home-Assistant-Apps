@@ -15,10 +15,10 @@ Welcome to my Home Assistant apps and add-ons! 🏠 From local backups to smart 
 
 ## Contents
 
-📦 **21 Apps** · ⬇ **1,763 known image pulls**
+📦 **21 Apps** · ⬇ **1,769 known image pulls**
 
 - <a href="#app-addon-rollback-manager-example-app"><strong>Example App</strong></a> · 0.1.0 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: —<br>  Starting point for a new Home Assistant app.
-- <a href="#app-assist-ai-router-assist_ai_router"><strong>Assist AI Router</strong></a> · 2026.12.25 · HA ≥ 2026.8.0 · Architecture: amd64, aarch64 · ⬇ Pulls: 19<br>  Connect Assist to multiple AI providers.
+- <a href="#app-assist-ai-router-assist_ai_router"><strong>Assist AI Router</strong></a> · 2026.12.25 · HA ≥ 2026.8.0 · Architecture: amd64, aarch64 · ⬇ Pulls: 25<br>  Connect Assist to multiple AI providers.
 - <a href="#app-caddy-forge-caddy-forge"><strong>Caddy Forge</strong></a> · 2026.11.21.10 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 59<br>  Build Caddy with the plugins you choose.
 - <a href="#app-cryptgeon-cryptgeon"><strong>Cryptgeon</strong></a> · 3.0.0-rc.4.2026.12.08.1 · Architecture: amd64, aarch64 · ⬇ Pulls: 28<br>  Ephemeral, client-side encrypted notes and file sharing from Home…
 - <a href="#app-docker-socket-proxy-docker-socket-proxy"><strong>Docker Socket Proxy</strong></a> · 1.0.0 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 19<br>  Read-only access to the Docker API.
@@ -82,7 +82,7 @@ Assist AI Router combines cloud providers and local models behind an authenticat
 <p>
   📖 <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/blob/37a1b9501e1149bc978fb75527964a6a1c6c2690/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/blob/dev/assist_ai_router/CHANGELOG.md">Changelog</a><br>
   <img src="https://img.shields.io/static/v1?label=home%20assistant&amp;message=%E2%89%A5%202026.8.0&amp;color=1877A5&amp;style=flat" alt="home assistant" height="26"><br>
-  <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/releases/tag/2026.12.25"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=2026.12.25&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=19&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
+  <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/releases/tag/2026.12.25"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=2026.12.25&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=25&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
   <img src="https://img.shields.io/static/v1?label=stage&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%20184.3%20%C2%B7%20aarch64%20182.1%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Assist-AI-Router-App/ci.yml?branch=dev&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <img src="https://img.shields.io/static/v1?label=runtime%20tests&amp;message=5%20passed&amp;color=2F855A&amp;style=flat" alt="runtime tests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Assist-AI-Router-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-assist_ai_router-app">Container image</a>
