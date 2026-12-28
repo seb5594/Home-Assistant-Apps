@@ -5,7 +5,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Assist-AI-Router-App",
-    "commit": "37a1b9501e1149bc978fb75527964a6a1c6c2690"
+    "commit": "a22da8f2fbf7a15fb091338f6563b3bc33af16a4"
   },
   {
     "repository": "seb5594/Home-Assistant-Caddy-Forge-App",
@@ -25,7 +25,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Git-Exporter-Addon",
-    "commit": "14a64967e7cbcdf9ac96fcde84c10854c3766423"
+    "commit": "04b39df22beae6142d21c887118f93b29bea2570"
   },
   {
     "repository": "seb5594/Home-Assistant-Gitea-MCP-Server-App",
@@ -53,7 +53,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Pocket-ID-App",
-    "commit": "3f9078375b9d4bb3557a863d55c454689505927a"
+    "commit": "6d2eceeb75a9afffc68dfeff6e9d47e284b06e22"
   },
   {
     "repository": "seb5594/Home-Assistant-PrivateBin-App",
@@ -61,7 +61,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Renovate-App",
-    "commit": "aac71ebe9e611dd929961abafb531be1328ea849"
+    "commit": "d2edec615d9ef778d29350ab96a9392b6f56a1b0"
   },
   {
     "repository": "seb5594/Home-Assistant-Rsync-Local-Addon",
