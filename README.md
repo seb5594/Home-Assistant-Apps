@@ -151,14 +151,14 @@ This Home Assistant app lives in this folder. See the repository README and DOCS
 
 <a name="app-docker-socket-proxy-docker-socket-proxy"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App/7f4d9245a71f96aa90d28c2ecfd5cb31625384a7/docker-socket-proxy/icon.png" height="48" alt=""><br>Docker Socket Proxy
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App/d31cf9ac7e543cfff7e15c36a35d12630164dc95/docker-socket-proxy/icon.png" height="48" alt=""><br>Docker Socket Proxy
 
 Read-only access to the Docker API over TCP, for Home Assistant. It is made for
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App/blob/7f4d9245a71f96aa90d28c2ecfd5cb31625384a7/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App/blob/main/docker-socket-proxy/CHANGELOG.md">Changelog</a><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App/blob/d31cf9ac7e543cfff7e15c36a35d12630164dc95/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App/blob/main/docker-socket-proxy/CHANGELOG.md">Changelog</a><br>
   <a href="https://github.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App/releases/tag/v1.0.0"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=1.0.0&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=19&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
-  <img src="https://img.shields.io/static/v1?label=stage&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%2020.2%20%C2%B7%20aarch64%2020.2%20%C2%B7%20armv7%2018.6%20%C2%B7%20armhf%2019.2%20%C2%B7%20i386%2020.0%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"><br>
+  <img src="https://img.shields.io/static/v1?label=stage&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%2020.6%20%C2%B7%20aarch64%2020.6%20%C2%B7%20armv7%2019.0%20%C2%B7%20armhf%2019.6%20%C2%B7%20i386%2020.4%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Docker-Socket-Proxy-App/ci.yml?branch=main&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <img src="https://img.shields.io/static/v1?label=runtime%20tests&amp;message=47%20passed&amp;color=2F855A&amp;style=flat" alt="runtime tests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Docker-Socket-Proxy-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-docker-socket-proxy-app">Container image</a>
 </p>
@@ -166,7 +166,7 @@ Read-only access to the Docker API over TCP, for Home Assistant. It is made for
 <details>
 <summary>Build, image and repository details</summary>
 
-[Pinned commit 7f4d924](https://github.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App/commit/7f4d9245a71f96aa90d28c2ecfd5cb31625384a7)
+[Pinned commit d31cf9a](https://github.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App/commit/d31cf9ac7e543cfff7e15c36a35d12630164dc95)
 
 </details>
 
@@ -552,14 +552,14 @@ Local camera bridge for RTSP, HTTP(S), KY UFO, JieLi/HF and Lewei video sources.
 
 <a name="app-wifi-helper-wifi_helper"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-WiFi-Helper-App/cbfbdb915949d77840b6cc24d3d8c074f074d20c/wifi_helper/icon.png" height="48" alt=""><br>WiFi App Helper
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-WiFi-Helper-App/d00bfeaee7d8ee80abd5ea1dacbbfdcdca773b9e/wifi_helper/icon.png" height="48" alt=""><br>WiFi App Helper
 
 Reusable local service for Home Assistant apps: lends one unused, AP-capable WLAN PHY to a client's isolated network namespace and restores it afterwards. It has no Web UI, Docker API or host PID access. Client apps reach its small HTTP API by host name (`4c7fee11-wifi-helper`); no pairing secret is needed.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/blob/cbfbdb915949d77840b6cc24d3d8c074f074d20c/wifi_helper/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/blob/dev/wifi_helper/CHANGELOG.md">Changelog</a><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/blob/d00bfeaee7d8ee80abd5ea1dacbbfdcdca773b9e/wifi_helper/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/blob/dev/wifi_helper/CHANGELOG.md">Changelog</a><br>
   <a href="https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/releases/tag/2026.11.26"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=2026.11.26&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=20&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
-  <img src="https://img.shields.io/static/v1?label=stage&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%2074.5%20%C2%B7%20aarch64%2073.4%20%C2%B7%20armv7%2072.3%20%C2%B7%20armhf%2074.8%20%C2%B7%20i386%2075.8%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"> <img src="https://img.shields.io/static/v1?label=mounts%20%28read-write%29&amp;message=share&amp;color=B45309&amp;style=flat" alt="mounts (read-write)" height="22"> <img src="https://img.shields.io/static/v1?label=privileged&amp;message=NET_ADMIN&amp;color=B45309&amp;style=flat" alt="privileged" height="22"><br>
+  <img src="https://img.shields.io/static/v1?label=stage&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%2075.8%20%C2%B7%20aarch64%2074.7%20%C2%B7%20armv7%2073.6%20%C2%B7%20armhf%2076.2%20%C2%B7%20i386%2077.1%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"> <img src="https://img.shields.io/static/v1?label=mounts%20%28read-write%29&amp;message=share&amp;color=B45309&amp;style=flat" alt="mounts (read-write)" height="22"> <img src="https://img.shields.io/static/v1?label=privileged&amp;message=NET_ADMIN&amp;color=B45309&amp;style=flat" alt="privileged" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/forks"><img src="https://img.shields.io/github/forks/seb5594/Home-Assistant-WiFi-Helper-App?label=forks&amp;style=flat" alt="forks" height="20"></a> <a href="https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-WiFi-Helper-App/ci.yml?branch=dev&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <img src="https://img.shields.io/static/v1?label=runtime%20tests&amp;message=2%20passed&amp;color=2F855A&amp;style=flat" alt="runtime tests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-WiFi-Helper-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-wifi_helper-app">Container image</a>
 </p>
@@ -567,7 +567,7 @@ Reusable local service for Home Assistant apps: lends one unused, AP-capable WLA
 <details>
 <summary>Build, image and repository details</summary>
 
-[Pinned commit cbfbdb9](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/commit/cbfbdb915949d77840b6cc24d3d8c074f074d20c)
+[Pinned commit d00bfea](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/commit/d00bfeaee7d8ee80abd5ea1dacbbfdcdca773b9e)
 
 </details>
 

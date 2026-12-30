@@ -17,7 +17,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Docker-Socket-Proxy-App",
-    "commit": "7f4d9245a71f96aa90d28c2ecfd5cb31625384a7"
+    "commit": "d31cf9ac7e543cfff7e15c36a35d12630164dc95"
   },
   {
     "repository": "seb5594/Home-Assistant-Enclosed-App",
@@ -81,6 +81,6 @@
   },
   {
     "repository": "seb5594/Home-Assistant-WiFi-Helper-App",
-    "commit": "cbfbdb915949d77840b6cc24d3d8c074f074d20c"
+    "commit": "d00bfeaee7d8ee80abd5ea1dacbbfdcdca773b9e"
   }
 ]
