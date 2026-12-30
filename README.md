@@ -226,12 +226,12 @@ Exports your Home Assistant configuration to one or more git repositories (GitHu
 
 <a name="app-gitea-mcp-server-gitea_mcp_server"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-MCP-Server-App/7e937b19e0180c93d5694311308dac1eb7681ee0/gitea_mcp_server/icon.png" height="48" alt=""><br>Gitea MCP-Server
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-MCP-Server-App/b4b2ae6e29db6b0bc0fc4fcfbf59ab668c06ae3b/gitea_mcp_server/icon.png" height="48" alt=""><br>Gitea MCP-Server
 
 Connect MCP clients to your Gitea repositories, files, issues and pull requests through Home Assistant.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-Gitea-MCP-Server-App/blob/7e937b19e0180c93d5694311308dac1eb7681ee0/gitea_mcp_server/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Gitea-MCP-Server-App/blob/master/gitea_mcp_server/CHANGELOG.md">Changelog</a><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Gitea-MCP-Server-App/blob/b4b2ae6e29db6b0bc0fc4fcfbf59ab668c06ae3b/gitea_mcp_server/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Gitea-MCP-Server-App/blob/master/gitea_mcp_server/CHANGELOG.md">Changelog</a><br>
   <a href="https://github.com/seb5594/Home-Assistant-Gitea-MCP-Server-App/releases"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=1.15.0&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=132&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
   <img src="https://img.shields.io/static/v1?label=stage&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%2058.1%20%C2%B7%20aarch64%2066.4%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Gitea-MCP-Server-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Gitea-MCP-Server-App/ci.yml?branch=master&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <img src="https://img.shields.io/static/v1?label=runtime%20tests&amp;message=23%20passed&amp;color=2F855A&amp;style=flat" alt="runtime tests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-Gitea-MCP-Server-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Gitea-MCP-Server-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
@@ -241,7 +241,7 @@ Connect MCP clients to your Gitea repositories, files, issues and pull requests 
 <details>
 <summary>Build, image and repository details</summary>
 
-[Pinned commit 7e937b1](https://github.com/seb5594/Home-Assistant-Gitea-MCP-Server-App/commit/7e937b19e0180c93d5694311308dac1eb7681ee0)
+[Pinned commit b4b2ae6](https://github.com/seb5594/Home-Assistant-Gitea-MCP-Server-App/commit/b4b2ae6e29db6b0bc0fc4fcfbf59ab668c06ae3b)
 
 </details>
 
@@ -301,22 +301,22 @@ Runs the Actions workflows of your own Gitea on Home Assistant, inside an isolat
 
 <a name="app-mail-forwarder-mail_forwarder"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Mail-Forwarder-App/fb90a75fafcb701a7e15d80d549f14d8a9e448f3/mail_forwarder/icon.png" height="48" alt=""><br>Mail Forwarder
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Mail-Forwarder-App/d86430ebfcad8b43c5f65dfc8f8d8011a8238d43/mail_forwarder/icon.png" height="48" alt=""><br>Mail Forwarder
 
 Give your family and friends e-mail addresses on **your own domain** and forward everything to the inbox they already use (Gmail, Outlook/Hotmail, WEB.DE, ...), without running a mail server that stores mail.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-Mail-Forwarder-App/blob/fb90a75fafcb701a7e15d80d549f14d8a9e448f3/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Mail-Forwarder-App/blob/main/mail_forwarder/CHANGELOG.md">Changelog</a><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Mail-Forwarder-App/blob/d86430ebfcad8b43c5f65dfc8f8d8011a8238d43/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Mail-Forwarder-App/blob/main/mail_forwarder/CHANGELOG.md">Changelog</a><br>
   <a href="https://github.com/seb5594/Home-Assistant-Mail-Forwarder-App/releases/tag/2026.11.20.4"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=2026.11.20.4&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=21&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
-  <img src="https://img.shields.io/static/v1?label=stage&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%2038.9%20%C2%B7%20aarch64%2038.7%20%C2%B7%20armv7%2036.6%20%C2%B7%20armhf%2037.4%20%C2%B7%20i386%2038.9%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"><br>
-  <a href="https://github.com/seb5594/Home-Assistant-Mail-Forwarder-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Mail-Forwarder-App/ci.yml?branch=main&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <img src="https://img.shields.io/static/v1?label=runtime%20tests&amp;message=18%20passed&amp;color=2F855A&amp;style=flat" alt="runtime tests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-Mail-Forwarder-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Mail-Forwarder-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
+  <img src="https://img.shields.io/static/v1?label=stage&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%2039.6%20%C2%B7%20aarch64%2039.5%20%C2%B7%20armv7%2037.3%20%C2%B7%20armhf%2038.2%20%C2%B7%20i386%2039.7%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"><br>
+  <a href="https://github.com/seb5594/Home-Assistant-Mail-Forwarder-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Mail-Forwarder-App/ci.yml?branch=main&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <img src="https://img.shields.io/static/v1?label=runtime%20tests&amp;message=22%20passed&amp;color=2F855A&amp;style=flat" alt="runtime tests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-Mail-Forwarder-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Mail-Forwarder-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-mail_forwarder-app">Container image</a>
 </p>
 
 <details>
 <summary>Build, image and repository details</summary>
 
-[Pinned commit fb90a75](https://github.com/seb5594/Home-Assistant-Mail-Forwarder-App/commit/fb90a75fafcb701a7e15d80d549f14d8a9e448f3)
+[Pinned commit d86430e](https://github.com/seb5594/Home-Assistant-Mail-Forwarder-App/commit/d86430ebfcad8b43c5f65dfc8f8d8011a8238d43)
 
 </details>
 

@@ -29,7 +29,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Gitea-MCP-Server-App",
-    "commit": "7e937b19e0180c93d5694311308dac1eb7681ee0"
+    "commit": "b4b2ae6e29db6b0bc0fc4fcfbf59ab668c06ae3b"
   },
   {
     "repository": "seb5594/Home-Assistant-Gitea-Mirror-App",
@@ -41,7 +41,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Mail-Forwarder-App",
-    "commit": "fb90a75fafcb701a7e15d80d549f14d8a9e448f3"
+    "commit": "d86430ebfcad8b43c5f65dfc8f8d8011a8238d43"
   },
   {
     "repository": "seb5594/Home-Assistant-NPMplus-App",
