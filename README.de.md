@@ -126,14 +126,14 @@ Caddy und seine Build-Werkstatt in einer einzigen Home-Assistant-App. Starte mit
 
 <a name="app-cryptgeon-cryptgeon"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Cryptgeon-App/2fa89153221a2706b4c858bc44d040aa10031baa/cryptgeon/icon.png" height="48" alt=""><br>Cryptgeon
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Cryptgeon-App/71ad735565e1ba1672601489a2df46b96c599a05/cryptgeon/icon.png" height="48" alt=""><br>Cryptgeon
 
 This Home Assistant app lives in this folder. See the repository README and DOCS.md for installation and configuration.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-Cryptgeon-App/blob/2fa89153221a2706b4c858bc44d040aa10031baa/cryptgeon/README.md">Englische Dokumentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Cryptgeon-App/blob/main/cryptgeon/CHANGELOG.md">Änderungen</a><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Cryptgeon-App/blob/71ad735565e1ba1672601489a2df46b96c599a05/cryptgeon/README.md">Englische Dokumentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Cryptgeon-App/blob/main/cryptgeon/CHANGELOG.md">Änderungen</a><br>
   <a href="https://github.com/seb5594/Home-Assistant-Cryptgeon-App/releases/tag/v3.0.0-rc.4.2026.12.08.1"><img src="https://img.shields.io/static/v1?label=App-Version&amp;message=RC%204&amp;color=1877A5&amp;style=flat" alt="App-Version" height="26"></a> <img src="https://img.shields.io/static/v1?label=Image-Pulls&amp;message=28&amp;color=1877A5&amp;style=flat" alt="Image-Pulls" height="26"><br>
-  <img src="https://img.shields.io/static/v1?label=Status&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="Status" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=Architektur%20%26%20Gr%C3%B6%C3%9Fe&amp;message=amd64%2022.2%20%C2%B7%20aarch64%2022.3%20MiB&amp;color=157F71&amp;style=flat" alt="Architektur &amp; Größe" height="22"><br>
+  <img src="https://img.shields.io/static/v1?label=Status&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="Status" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=Architektur%20%26%20Gr%C3%B6%C3%9Fe&amp;message=amd64%2023.3%20%C2%B7%20aarch64%2023.4%20MiB&amp;color=157F71&amp;style=flat" alt="Architektur &amp; Größe" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Cryptgeon-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Cryptgeon-App/ci.yml?branch=main&amp;label=Pr%C3%BCfungen&amp;style=flat" alt="Prüfungen" height="20"></a> <a href="https://github.com/seb5594/Home-Assistant-Cryptgeon-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Cryptgeon-App?label=Issues&amp;style=flat" alt="Issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-cryptgeon-app">Container-Image</a>
 </p>
@@ -141,7 +141,7 @@ This Home Assistant app lives in this folder. See the repository README and DOCS
 <details>
 <summary>Build-, Image- und Repository-Details</summary>
 
-[Fixierter Commit 2fa8915](https://github.com/seb5594/Home-Assistant-Cryptgeon-App/commit/2fa89153221a2706b4c858bc44d040aa10031baa)
+[Fixierter Commit 71ad735](https://github.com/seb5594/Home-Assistant-Cryptgeon-App/commit/71ad735565e1ba1672601489a2df46b96c599a05)
 
 </details>
 
