@@ -9,11 +9,11 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Caddy-Forge-App",
-    "commit": "f11e72d50ad887438d8249a2f25e09cafcc931a0"
+    "commit": "73e7f201ab8283e3f50fa5f00d99638405add2ea"
   },
   {
     "repository": "seb5594/Home-Assistant-Cryptgeon-App",
-    "commit": "60bb9c2110f674356b90679fa9463256a90dd9ee"
+    "commit": "2fa89153221a2706b4c858bc44d040aa10031baa"
   },
   {
     "repository": "seb5594/Home-Assistant-Docker-Socket-Proxy-App",
@@ -69,7 +69,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Tuya-Breaker-App",
-    "commit": "7d8765f4814c8e938db01110acaac4b0997eb707"
+    "commit": "0d26e540df75268373a327c1b09f0d73a455f4ef"
   },
   {
     "repository": "seb5594/Home-Assistant-UnTuyaOS3-App",
