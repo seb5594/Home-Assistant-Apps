@@ -5,11 +5,11 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Assist-AI-Router-App",
-    "commit": "a22da8f2fbf7a15fb091338f6563b3bc33af16a4"
+    "commit": "0f576ae1f5853e235709da45ff0209d9d4560e53"
   },
   {
     "repository": "seb5594/Home-Assistant-Caddy-Forge-App",
-    "commit": "413620d8bbdab504399b2c37b4289d2d3f330f45"
+    "commit": "15aec0aa0128ec2859c53abea10b82d367446cf5"
   },
   {
     "repository": "seb5594/Home-Assistant-Cryptgeon-App",
@@ -21,7 +21,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Enclosed-App",
-    "commit": "f7ce82d116407e95c0c30e31c6bec54992abc6ad"
+    "commit": "4984299c0d91857776c4ad79186678ac44e3c6f1"
   },
   {
     "repository": "seb5594/Home-Assistant-Git-Exporter-Addon",
@@ -49,7 +49,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App",
-    "commit": "8a2d434bfcecea53e2dec7ede57096b3cb6b12d5"
+    "commit": "c8beb81755db2fcb092789393b9832383814f34b"
   },
   {
     "repository": "seb5594/Home-Assistant-Pocket-ID-App",
@@ -73,7 +73,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-UnTuyaOS3-App",
-    "commit": "210fe4805cb4c3ade8004379b233421dd071346e"
+    "commit": "f9fea90e497154618876c7212a38968b6dc4fe3e"
   },
   {
     "repository": "seb5594/Home-Assistant-WiFi-Drone-App",
