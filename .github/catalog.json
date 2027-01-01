@@ -37,7 +37,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Gitea-Runner-App",
-    "commit": "4840565c765f59a4b3eddf4f6757afd7218f77a4"
+    "commit": "2b824ddec865ddb1b0a1c1d668f70509e7354804"
   },
   {
     "repository": "seb5594/Home-Assistant-Mail-Forwarder-App",
@@ -77,10 +77,10 @@
   },
   {
     "repository": "seb5594/Home-Assistant-WiFi-Drone-App",
-    "commit": "0bcde900998494d001def876198303f0c8940814"
+    "commit": "5eb8051965857cb1bfe92fbee22778f2e2f6f341"
   },
   {
     "repository": "seb5594/Home-Assistant-WiFi-Helper-App",
-    "commit": "d00bfeaee7d8ee80abd5ea1dacbbfdcdca773b9e"
+    "commit": "acc808b80b2fc5292c540d7aa1b5493ba6f0e63e"
   }
 ]
