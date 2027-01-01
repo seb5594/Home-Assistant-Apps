@@ -15,10 +15,10 @@ Welcome to my Home Assistant apps and add-ons! 🏠 From local backups to smart 
 
 ## Contents
 
-📦 **21 Apps** · ⬇ **2,045 known image pulls**
+📦 **21 Apps** · ⬇ **2,035 known image pulls**
 
 - <a href="#app-addon-rollback-manager-example-app"><strong>Example App</strong></a> · 0.1.0 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: —<br>  Starting point for a new Home Assistant app.
-- <a href="#app-assist-ai-router-assist_ai_router"><strong>Assist AI Router</strong></a> · 2027.01.01 · HA ≥ 2026.8.0 · Architecture: amd64, aarch64 · ⬇ Pulls: 25<br>  Connect Assist to multiple AI providers.
+- <a href="#app-assist-ai-router-assist_ai_router"><strong>Assist AI Router</strong></a> · 2027.01.01 · HA ≥ 2026.8.0 · Architecture: amd64, aarch64 · ⬇ Pulls: 29<br>  Connect Assist to multiple AI providers.
 - <a href="#app-caddy-forge-caddy-forge"><strong>Caddy Forge</strong></a> · 2027.1.1 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 59<br>  Build Caddy with the plugins you choose.
 - <a href="#app-cryptgeon-cryptgeon"><strong>Cryptgeon</strong></a> · 3.0.0-rc.4.2026.12.08.1 · Architecture: amd64, aarch64 · ⬇ Pulls: 28<br>  Ephemeral, client-side encrypted notes and file sharing from Home…
 - <a href="#app-docker-socket-proxy-docker-socket-proxy"><strong>Docker Socket Proxy</strong></a> · 1.0.1 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 35<br>  Read-only access to the Docker API.
@@ -29,7 +29,7 @@ Welcome to my Home Assistant apps and add-ons! 🏠 From local backups to smart 
 - <a href="#app-gitea-runner-gitea_runner"><strong>Gitea Runner</strong></a> · 6.2.1 · Architecture: amd64, aarch64 · ⬇ Pulls: 26<br>  Run Gitea Actions in an isolated app.
 - <a href="#app-mail-forwarder-mail_forwarder"><strong>Mail Forwarder</strong></a> · 2027.01.01 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 37<br>  Forward mail from your own domains.
 - <a href="#app-npmplus-npmplus"><strong>NPMplus</strong></a> · 2026.12.19 · Architecture: amd64, aarch64 · ⬇ Pulls: 92<br>  Reverse proxy with TLS and HTTP/3.
-- <a href="#app-playstation-vr-camera-loader-sony_playstation_vr_camera_loader"><strong>Sony PlayStation VR Camera Loader</strong></a> · 1.0.0-beta.7 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 24<br>  Reuse your PlayStation camera for Assist.
+- <a href="#app-playstation-vr-camera-loader-sony_playstation_vr_camera_loader"><strong>Sony PlayStation VR Camera Loader</strong></a> · 1.0.0-beta.7 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 10<br>  Reuse your PlayStation camera for Assist.
 - <a href="#app-pocket-id-pocket-id"><strong>Pocket ID (v3.6.0)</strong></a> · 3.6.0-20261231 · HA ≥ 2026.12.0 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 537<br>  Home Assistant app for Pocket ID v3.1.0 with rootless execution,…
 - <a href="#app-privatebin-privatebin"><strong>PrivateBin</strong></a> · 2.1.1-5 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 206<br>  Encrypted, self-hosted paste sharing with Home Assistant Ingress
 - <a href="#app-renovate-renovate"><strong>Renovate</strong></a> · 45.60.5 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 360<br>  Keep repository dependencies up to date.
@@ -75,15 +75,15 @@ A starting point for a Home Assistant app with the shared pipeline already wired
 
 <a name="app-assist-ai-router-assist_ai_router"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Assist-AI-Router-App/0f576ae1f5853e235709da45ff0209d9d4560e53/assist_ai_router/icon.png" height="48" alt=""><br>Assist AI Router
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Assist-AI-Router-App/da519ac0572c36b7d308f613c72269a8b09a6bc8/assist_ai_router/icon.png" height="48" alt=""><br>Assist AI Router
 
 Assist AI Router combines cloud providers and local models behind an authenticated OpenAI-compatible endpoint. The app uses the included **LiteLLM SDK** for model requests and adds its own routing, usage accounting and ingress interface. Manage profiles, keys, models, priorities and limits in your browser. Saving writes to the app configuration and applies changes immediately.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/blob/0f576ae1f5853e235709da45ff0209d9d4560e53/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/blob/dev/assist_ai_router/CHANGELOG.md">Changelog</a><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/blob/da519ac0572c36b7d308f613c72269a8b09a6bc8/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/blob/dev/assist_ai_router/CHANGELOG.md">Changelog</a><br>
   <img src="https://img.shields.io/static/v1?label=home%20assistant&amp;message=%E2%89%A5%202026.8.0&amp;color=1877A5&amp;style=flat" alt="home assistant" height="26"><br>
-  <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/releases"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=2027.01.01&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=25&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
-  <img src="https://img.shields.io/static/v1?label=stage&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%20184.3%20%C2%B7%20aarch64%20182.1%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"><br>
+  <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/releases/tag/2027.01.01"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=2027.01.01&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=29&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
+  <img src="https://img.shields.io/static/v1?label=stage&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%20184.9%20%C2%B7%20aarch64%20182.7%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Assist-AI-Router-App/ci.yml?branch=dev&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <img src="https://img.shields.io/static/v1?label=runtime%20tests&amp;message=5%20passed&amp;color=2F855A&amp;style=flat" alt="runtime tests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Assist-AI-Router-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-assist_ai_router-app">Container image</a>
 </p>
@@ -91,7 +91,7 @@ Assist AI Router combines cloud providers and local models behind an authenticat
 <details>
 <summary>Build, image and repository details</summary>
 
-[Pinned commit 0f576ae](https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/commit/0f576ae1f5853e235709da45ff0209d9d4560e53)
+[Pinned commit da519ac](https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/commit/da519ac0572c36b7d308f613c72269a8b09a6bc8)
 
 </details>
 
@@ -351,14 +351,14 @@ services behind HTTPS with free certificates, managed in a web interface that op
 
 <a name="app-playstation-vr-camera-loader-sony_playstation_vr_camera_loader"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App/c8beb81755db2fcb092789393b9832383814f34b/sony_playstation_vr_camera_loader/icon.png" height="48" alt=""><br>Sony PlayStation VR Camera Loader
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App/80c2f3b5393e637d1714ff5c59d9f522993fd8ce/sony_playstation_vr_camera_loader/icon.png" height="48" alt=""><br>Sony PlayStation VR Camera Loader
 
 A far-field microphone for Assist, made from a PlayStation 4 / PlayStation VR camera.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App/blob/c8beb81755db2fcb092789393b9832383814f34b/sony_playstation_vr_camera_loader/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App/blob/main/sony_playstation_vr_camera_loader/CHANGELOG.md">Changelog</a><br>
-  <a href="https://github.com/seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App/releases"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=Beta%207&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=24&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
-  <img src="https://img.shields.io/static/v1?label=stage&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%2093.9%20%C2%B7%20aarch64%2090.4%20%C2%B7%20armv7%2077.9%20%C2%B7%20armhf%2080.5%20%C2%B7%20i386%2086.8%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"> <img src="https://img.shields.io/static/v1?label=mounts%20%28read-write%29&amp;message=addon_config&amp;color=B45309&amp;style=flat" alt="mounts (read-write)" height="22"> <img src="https://img.shields.io/static/v1?label=local%20disks&amp;message=attached&amp;color=1877A5&amp;style=flat" alt="local disks" height="22"><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App/blob/80c2f3b5393e637d1714ff5c59d9f522993fd8ce/sony_playstation_vr_camera_loader/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App/blob/main/sony_playstation_vr_camera_loader/CHANGELOG.md">Changelog</a><br>
+  <a href="https://github.com/seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App/releases/tag/v1.0.0-beta.7"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=Beta%207&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=10&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
+  <img src="https://img.shields.io/static/v1?label=stage&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%2094.2%20%C2%B7%20aarch64%2090.7%20%C2%B7%20armv7%2078.3%20%C2%B7%20armhf%2080.8%20%C2%B7%20i386%2087.2%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"> <img src="https://img.shields.io/static/v1?label=mounts%20%28read-write%29&amp;message=addon_config&amp;color=B45309&amp;style=flat" alt="mounts (read-write)" height="22"> <img src="https://img.shields.io/static/v1?label=local%20disks&amp;message=attached&amp;color=1877A5&amp;style=flat" alt="local disks" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App/ci.yml?branch=main&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <img src="https://img.shields.io/static/v1?label=runtime%20tests&amp;message=5%20passed&amp;color=2F855A&amp;style=flat" alt="runtime tests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-sony_playstation_vr_camera_loader-app">Container image</a>
 </p>
@@ -366,7 +366,7 @@ A far-field microphone for Assist, made from a PlayStation 4 / PlayStation VR ca
 <details>
 <summary>Build, image and repository details</summary>
 
-[Pinned commit c8beb81](https://github.com/seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App/commit/c8beb81755db2fcb092789393b9832383814f34b)
+[Pinned commit 80c2f3b](https://github.com/seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App/commit/80c2f3b5393e637d1714ff5c59d9f522993fd8ce)
 
 </details>
 
