@@ -15,11 +15,11 @@ Welcome to my Home Assistant apps and add-ons! 🏠 From local backups to smart 
 
 ## Contents
 
-📦 **21 Apps** · ⬇ **2,035 known image pulls**
+📦 **21 Apps** · ⬇ **2,045 known image pulls**
 
 - <a href="#app-addon-rollback-manager-example-app"><strong>Example App</strong></a> · 0.1.0 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: —<br>  Starting point for a new Home Assistant app.
 - <a href="#app-assist-ai-router-assist_ai_router"><strong>Assist AI Router</strong></a> · 2027.01.01 · HA ≥ 2026.8.0 · Architecture: amd64, aarch64 · ⬇ Pulls: 29<br>  Connect Assist to multiple AI providers.
-- <a href="#app-caddy-forge-caddy-forge"><strong>Caddy Forge</strong></a> · 2027.1.1 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 59<br>  Build Caddy with the plugins you choose.
+- <a href="#app-caddy-forge-caddy-forge"><strong>Caddy Forge</strong></a> · 2027.1.1 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 69<br>  Build Caddy with the plugins you choose.
 - <a href="#app-cryptgeon-cryptgeon"><strong>Cryptgeon</strong></a> · 3.0.0-rc.4.2026.12.08.1 · Architecture: amd64, aarch64 · ⬇ Pulls: 28<br>  Ephemeral, client-side encrypted notes and file sharing from Home…
 - <a href="#app-docker-socket-proxy-docker-socket-proxy"><strong>Docker Socket Proxy</strong></a> · 1.0.1 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 35<br>  Read-only access to the Docker API.
 - <a href="#app-enclosed-enclosed"><strong>Enclosed</strong></a> · 1.16.1-dev5 · Architecture: amd64, aarch64 · ⬇ Pulls: 24<br>  Experimental, client-side encrypted private-note alternative with Home…
@@ -101,13 +101,13 @@ Assist AI Router combines cloud providers and local models behind an authenticat
 
 <a name="app-caddy-forge-caddy-forge"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Caddy-Forge-App/15aec0aa0128ec2859c53abea10b82d367446cf5/caddy-forge/icon.png" height="48" alt=""><br>Caddy Forge
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Caddy-Forge-App/79a34128c4a7da55d81a066279e86f106b936662/caddy-forge/icon.png" height="48" alt=""><br>Caddy Forge
 
 Caddy and its build workshop in a single Home Assistant app. Start with the pinned upstream release, or list the plugins you need and let the app compile a matching binary, check for newer releases on every start and swap the result in only after it passed validation. No Caddyfile knowledge needed for the usual setups; a full Caddyfile mode is there when they are not enough.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-Caddy-Forge-App/blob/15aec0aa0128ec2859c53abea10b82d367446cf5/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Caddy-Forge-App/blob/dev/caddy-forge/CHANGELOG.md">Changelog</a><br>
-  <a href="https://github.com/seb5594/Home-Assistant-Caddy-Forge-App/releases"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=2027.1.1&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=59&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Caddy-Forge-App/blob/79a34128c4a7da55d81a066279e86f106b936662/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Caddy-Forge-App/blob/dev/caddy-forge/CHANGELOG.md">Changelog</a><br>
+  <a href="https://github.com/seb5594/Home-Assistant-Caddy-Forge-App/releases/tag/2027.1.1"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=2027.1.1&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=69&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
   <img src="https://img.shields.io/static/v1?label=stage&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%20168.5%20%C2%B7%20aarch64%20155.5%20%C2%B7%20armv7%20139.4%20%C2%B7%20armhf%20144.9%20%C2%B7%20i386%20162.3%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"> <img src="https://img.shields.io/static/v1?label=mounts&amp;message=addon_config%20%28rw%29%20%C2%B7%20app%20configs%20%C2%B7%20homeassistant_config%20%C2%B7%20media%20%C2%B7%20share%20%C2%B7%20ssl&amp;color=B45309&amp;style=flat" alt="mounts" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Caddy-Forge-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Caddy-Forge-App/ci.yml?branch=dev&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <img src="https://img.shields.io/static/v1?label=runtime%20tests&amp;message=286%20passed&amp;color=2F855A&amp;style=flat" alt="runtime tests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-Caddy-Forge-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Caddy-Forge-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-caddy-forge-app">Container image</a>
@@ -116,7 +116,7 @@ Caddy and its build workshop in a single Home Assistant app. Start with the pinn
 <details>
 <summary>Build, image and repository details</summary>
 
-[Pinned commit 15aec0a](https://github.com/seb5594/Home-Assistant-Caddy-Forge-App/commit/15aec0aa0128ec2859c53abea10b82d367446cf5)
+[Pinned commit 79a3412](https://github.com/seb5594/Home-Assistant-Caddy-Forge-App/commit/79a34128c4a7da55d81a066279e86f106b936662)
 
 </details>
 
