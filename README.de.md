@@ -15,7 +15,7 @@ Willkommen in meiner Sammlung an Home-Assistant-Apps und Add-ons! 🏠 Von lokal
 
 ## Inhaltsverzeichnis
 
-📦 **21 Apps** · ⬇ **2.214 bekannte Image-Pulls**
+📦 **21 Apps** · ⬇ **2.224 bekannte Image-Pulls**
 
 - <a href="#app-addon-rollback-manager-example-app"><strong>Example App</strong></a> · 0.1.0 · Architektur: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: —<br>  Aus dieser Vorlage entsteht eine Supervisor-App mit Image-Builds für…
 - <a href="#app-assist-ai-router-assist_ai_router"><strong>Assist AI Router</strong></a> · 2027.01.01 · HA ≥ 2026.8.0 · Architektur: amd64, aarch64 · ⬇ Pulls: 35<br>  Mehrere KI-Anbieter für Assist bündeln.
@@ -30,7 +30,7 @@ Willkommen in meiner Sammlung an Home-Assistant-Apps und Add-ons! 🏠 Von lokal
 - <a href="#app-mail-forwarder-mail_forwarder"><strong>Mail Forwarder</strong></a> · 2027.01.01 · Architektur: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 43<br>  E-Mails eigener Domains weiterleiten.
 - <a href="#app-npmplus-npmplus"><strong>NPMplus</strong></a> · 2026.12.19.2 · Architektur: amd64, aarch64 · ⬇ Pulls: 99<br>  Reverse Proxy mit TLS und HTTP/3.
 - <a href="#app-playstation-vr-camera-loader-sony_playstation_vr_camera_loader"><strong>Sony PlayStation VR Camera Loader</strong></a> · 1.0.0-beta.7 · Architektur: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 22<br>  Deine PlayStation-Kamera für Assist nutzen.
-- <a href="#app-pocket-id-pocket-id"><strong>Pocket ID (v3.6.0)</strong></a> · 3.6.0-20270101 · HA ≥ 2026.12.0 · Architektur: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 550<br>  Diese stabile Home-Assistant-App baut Pocket ID v3.1.0 aus dem…
+- <a href="#app-pocket-id-pocket-id"><strong>Pocket ID (v3.6.0)</strong></a> · 3.6.0-20270101 · HA ≥ 2026.12.0 · Architektur: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 560<br>  Diese stabile Home-Assistant-App baut Pocket ID v3.1.0 aus dem…
 - <a href="#app-privatebin-privatebin"><strong>PrivateBin</strong></a> · 2.1.1-5 · Architektur: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 212<br>  Mit PrivateBin teilst du einen kurzen Text, etwas Code oder einen…
 - <a href="#app-renovate-renovate"><strong>Renovate</strong></a> · 45.60.9 · Architektur: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 376<br>  Repository-Abhängigkeiten aktuell halten.
 - <a href="#app-rsync-local-rsync-local"><strong>Rsync Local</strong></a> · 1.75.2 · Architektur: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 86<br>  HA-Dateien lokal auf USB sichern.
@@ -376,15 +376,15 @@ A far-field microphone for Assist, made from a PlayStation 4 / PlayStation VR ca
 
 <a name="app-pocket-id-pocket-id"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Pocket-ID-App/9cf041cb2ca2ac4ccc40eb2bec2d4d5a3c4c3013/pocket-id/icon.png" height="48" alt=""><br>Pocket ID (v3.6.0)
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Pocket-ID-App/665920c3bdd828535d7b80b6ec11e5bffd6df28f/pocket-id/icon.png" height="48" alt=""><br>Pocket ID (v3.6.0)
 
 Diese stabile Home-Assistant-App baut Pocket ID v3.1.0 aus dem festgehaltenen Upstream-Release auf Sebastians Alpine-Home-Assistant-Basisimage. Sie unterstützt amd64, aarch64, armv7, armhf und i386. Pocket ID läuft ohne Root-Rechte; die Daten liegen im von Supervisor verwalteten Konfigurations-Mount.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/blob/9cf041cb2ca2ac4ccc40eb2bec2d4d5a3c4c3013/README.de.md">Quellcode &amp; Dokumentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/blob/main/pocket-id/CHANGELOG.md">Änderungen</a><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/blob/665920c3bdd828535d7b80b6ec11e5bffd6df28f/README.de.md">Quellcode &amp; Dokumentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/blob/main/pocket-id/CHANGELOG.md">Änderungen</a><br>
   <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202026.12.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant" height="26"><br>
-  <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/releases"><img src="https://img.shields.io/static/v1?label=App-Version&amp;message=3.6.0-20270101&amp;color=1877A5&amp;style=flat" alt="App-Version" height="26"></a> <img src="https://img.shields.io/static/v1?label=Image-Pulls&amp;message=550&amp;color=1877A5&amp;style=flat" alt="Image-Pulls" height="26"><br>
-  <img src="https://img.shields.io/static/v1?label=Status&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="Status" height="22"> <img src="https://img.shields.io/static/v1?label=Architektur%20%26%20Gr%C3%B6%C3%9Fe&amp;message=amd64%2093.5%20%C2%B7%20aarch64%2089.7%20%C2%B7%20armv7%2088.0%20%C2%B7%20armhf%2089.3%20%C2%B7%20i386%2091.8%20MiB&amp;color=157F71&amp;style=flat" alt="Architektur &amp; Größe" height="22"> <img src="https://img.shields.io/static/v1?label=Mounts&amp;message=addon_config%20%28rw%29%20%C2%B7%20backup%20%C2%B7%20ssl&amp;color=B45309&amp;style=flat" alt="Mounts" height="22"><br>
+  <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/releases/tag/v3.6.0-20270101"><img src="https://img.shields.io/static/v1?label=App-Version&amp;message=3.6.0-20270101&amp;color=1877A5&amp;style=flat" alt="App-Version" height="26"></a> <img src="https://img.shields.io/static/v1?label=Image-Pulls&amp;message=560&amp;color=1877A5&amp;style=flat" alt="Image-Pulls" height="26"><br>
+  <img src="https://img.shields.io/static/v1?label=Status&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="Status" height="22"> <img src="https://img.shields.io/static/v1?label=Architektur%20%26%20Gr%C3%B6%C3%9Fe&amp;message=amd64%2094.6%20%C2%B7%20aarch64%2090.8%20%C2%B7%20armv7%2089.1%20%C2%B7%20armhf%2090.5%20%C2%B7%20i386%2092.9%20MiB&amp;color=157F71&amp;style=flat" alt="Architektur &amp; Größe" height="22"> <img src="https://img.shields.io/static/v1?label=Mounts&amp;message=addon_config%20%28rw%29%20%C2%B7%20backup%20%C2%B7%20ssl&amp;color=B45309&amp;style=flat" alt="Mounts" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Pocket-ID-App/ci.yml?branch=main&amp;label=Pr%C3%BCfungen&amp;style=flat" alt="Prüfungen" height="20"></a> <a href="https://github.com/seb5594/Home-Assistant-Pocket-ID-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Pocket-ID-App?label=Issues&amp;style=flat" alt="Issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-pocket-id-app">Container-Image</a>
 </p>
@@ -392,7 +392,7 @@ Diese stabile Home-Assistant-App baut Pocket ID v3.1.0 aus dem festgehaltenen Up
 <details>
 <summary>Build-, Image- und Repository-Details</summary>
 
-[Fixierter Commit 9cf041c](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/commit/9cf041cb2ca2ac4ccc40eb2bec2d4d5a3c4c3013)
+[Fixierter Commit 665920c](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/commit/665920c3bdd828535d7b80b6ec11e5bffd6df28f)
 
 </details>
 
