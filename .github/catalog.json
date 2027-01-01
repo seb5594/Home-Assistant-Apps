@@ -17,7 +17,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Docker-Socket-Proxy-App",
-    "commit": "4d00ae40dcb10a311992b788eea062491b66fa28"
+    "commit": "0b2d01814b585c095efdf31504473ee2dd037a20"
   },
   {
     "repository": "seb5594/Home-Assistant-Enclosed-App",
@@ -57,7 +57,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-PrivateBin-App",
-    "commit": "79ca8a9c025ee44e043a3f5a54d600ffa15a557a"
+    "commit": "24ce7e956a06734f052df837ee14ef2faf110ec2"
   },
   {
     "repository": "seb5594/Home-Assistant-Renovate-App",
@@ -73,7 +73,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-UnTuyaOS3-App",
-    "commit": "4bd68ba44f4a395c06f8315deb492f26c11f7d7b"
+    "commit": "210fe4805cb4c3ade8004379b233421dd071346e"
   },
   {
     "repository": "seb5594/Home-Assistant-WiFi-Drone-App",
@@ -81,6 +81,6 @@
   },
   {
     "repository": "seb5594/Home-Assistant-WiFi-Helper-App",
-    "commit": "acc808b80b2fc5292c540d7aa1b5493ba6f0e63e"
+    "commit": "6d2ea86a6348cb12b98ed1396c8dfec5568f30fe"
   }
 ]
