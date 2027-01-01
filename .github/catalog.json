@@ -53,7 +53,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Pocket-ID-App",
-    "commit": "18eba79a42327aed8c0a5a78bbbc93de2dbe84e7"
+    "commit": "9cf041cb2ca2ac4ccc40eb2bec2d4d5a3c4c3013"
   },
   {
     "repository": "seb5594/Home-Assistant-PrivateBin-App",
@@ -61,7 +61,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Renovate-App",
-    "commit": "ee92f6182c4d8f56f164f0290211512b94e0d11d"
+    "commit": "2a49e1e3dba604f13e98f1fb5bff6606ca3b6f64"
   },
   {
     "repository": "seb5594/Home-Assistant-Rsync-Local-Addon",
