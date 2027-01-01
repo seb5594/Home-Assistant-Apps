@@ -13,7 +13,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Cryptgeon-App",
-    "commit": "71ad735565e1ba1672601489a2df46b96c599a05"
+    "commit": "5af5c67ec7e719ce8921900c9aad6f4af344bc3f"
   },
   {
     "repository": "seb5594/Home-Assistant-Docker-Socket-Proxy-App",
@@ -21,7 +21,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Enclosed-App",
-    "commit": "4984299c0d91857776c4ad79186678ac44e3c6f1"
+    "commit": "489aaed01ef7eafd59a8ffcbba91422367a5edc0"
   },
   {
     "repository": "seb5594/Home-Assistant-Git-Exporter-Addon",
@@ -45,7 +45,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-NPMplus-App",
-    "commit": "bf14f2dcde9e94d3da4526a2a2afa45847a3ae20"
+    "commit": "e73c7abf15b5c8febbf48ea6c3d642943895822e"
   },
   {
     "repository": "seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App",
@@ -53,7 +53,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Pocket-ID-App",
-    "commit": "0ff064ce65a3ef3a0dcd09c07f6ddeb64931976f"
+    "commit": "18eba79a42327aed8c0a5a78bbbc93de2dbe84e7"
   },
   {
     "repository": "seb5594/Home-Assistant-PrivateBin-App",
@@ -69,7 +69,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Tuya-Breaker-App",
-    "commit": "0d26e540df75268373a327c1b09f0d73a455f4ef"
+    "commit": "6aa6729649aefb5934d337548ad1bc36c9b81bd5"
   },
   {
     "repository": "seb5594/Home-Assistant-UnTuyaOS3-App",
