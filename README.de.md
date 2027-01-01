@@ -15,7 +15,7 @@ Willkommen in meiner Sammlung an Home-Assistant-Apps und Add-ons! 🏠 Von lokal
 
 ## Inhaltsverzeichnis
 
-📦 **21 Apps** · ⬇ **2.081 bekannte Image-Pulls**
+📦 **21 Apps** · ⬇ **2.085 bekannte Image-Pulls**
 
 - <a href="#app-addon-rollback-manager-example-app"><strong>Example App</strong></a> · 0.1.0 · Architektur: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: —<br>  Aus dieser Vorlage entsteht eine Supervisor-App mit Image-Builds für…
 - <a href="#app-assist-ai-router-assist_ai_router"><strong>Assist AI Router</strong></a> · 2027.01.01 · HA ≥ 2026.8.0 · Architektur: amd64, aarch64 · ⬇ Pulls: 32<br>  Mehrere KI-Anbieter für Assist bündeln.
@@ -28,7 +28,7 @@ Willkommen in meiner Sammlung an Home-Assistant-Apps und Add-ons! 🏠 Von lokal
 - <a href="#app-gitea-mirror-gitea_mirror"><strong>Gitea Mirror</strong></a> · 3.97.1 · Architektur: amd64, aarch64 · ⬇ Pulls: 49<br>  Git-Repositorys automatisch nach Gitea spiegeln.
 - <a href="#app-gitea-runner-gitea_runner"><strong>Gitea Runner</strong></a> · 6.2.1 · Architektur: amd64, aarch64 · ⬇ Pulls: 26<br>  Gitea Actions in einer isolierten App ausführen.
 - <a href="#app-mail-forwarder-mail_forwarder"><strong>Mail Forwarder</strong></a> · 2027.01.01 · Architektur: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 37<br>  E-Mails eigener Domains weiterleiten.
-- <a href="#app-npmplus-npmplus"><strong>NPMplus</strong></a> · 2026.12.19.2 · Architektur: amd64, aarch64 · ⬇ Pulls: 92<br>  Reverse Proxy mit TLS und HTTP/3.
+- <a href="#app-npmplus-npmplus"><strong>NPMplus</strong></a> · 2026.12.19.2 · Architektur: amd64, aarch64 · ⬇ Pulls: 96<br>  Reverse Proxy mit TLS und HTTP/3.
 - <a href="#app-playstation-vr-camera-loader-sony_playstation_vr_camera_loader"><strong>Sony PlayStation VR Camera Loader</strong></a> · 1.0.0-beta.7 · Architektur: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 16<br>  Deine PlayStation-Kamera für Assist nutzen.
 - <a href="#app-pocket-id-pocket-id"><strong>Pocket ID (v3.6.0)</strong></a> · 3.6.0-20261231 · HA ≥ 2026.12.0 · Architektur: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 538<br>  Diese stabile Home-Assistant-App baut Pocket ID v3.1.0 aus dem…
 - <a href="#app-privatebin-privatebin"><strong>PrivateBin</strong></a> · 2.1.1-5 · Architektur: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 206<br>  Mit PrivateBin teilst du einen kurzen Text, etwas Code oder einen…
@@ -326,14 +326,14 @@ Mail Forwarder gibt dir und deiner Familie E-Mail-Adressen auf **deiner eigenen 
 
 <a name="app-npmplus-npmplus"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-NPMplus-App/e73c7abf15b5c8febbf48ea6c3d642943895822e/npmplus/icon.png" height="48" alt=""><br>NPMplus
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-NPMplus-App/ae0b5e49748127ba7e6975f8a630e567edc76518/npmplus/icon.png" height="48" alt=""><br>NPMplus
 
 Dienste mit kostenlosen Zertifikaten hinter HTTPS stellt. Verwaltet wird er in einer Weboberfläche, die direkt in der Home-Assistant-Seitenleiste öffnet.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-NPMplus-App/blob/e73c7abf15b5c8febbf48ea6c3d642943895822e/README.de.md">Quellcode &amp; Dokumentation</a> · <a href="https://github.com/seb5594/Home-Assistant-NPMplus-App/blob/main/npmplus/CHANGELOG.md">Änderungen</a><br>
-  <a href="https://github.com/seb5594/Home-Assistant-NPMplus-App/releases"><img src="https://img.shields.io/static/v1?label=App-Version&amp;message=2026.12.19.2&amp;color=1877A5&amp;style=flat" alt="App-Version" height="26"></a> <img src="https://img.shields.io/static/v1?label=Image-Pulls&amp;message=92&amp;color=1877A5&amp;style=flat" alt="Image-Pulls" height="26"><br>
-  <img src="https://img.shields.io/static/v1?label=Status&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="Status" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=Architektur%20%26%20Gr%C3%B6%C3%9Fe&amp;message=amd64%2096.4%20%C2%B7%20aarch64%2095.4%20MiB&amp;color=157F71&amp;style=flat" alt="Architektur &amp; Größe" height="22"> <img src="https://img.shields.io/static/v1?label=Mounts&amp;message=addon_config%20%28rw%29%20%C2%B7%20app%20configs&amp;color=B45309&amp;style=flat" alt="Mounts" height="22"><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-NPMplus-App/blob/ae0b5e49748127ba7e6975f8a630e567edc76518/README.de.md">Quellcode &amp; Dokumentation</a> · <a href="https://github.com/seb5594/Home-Assistant-NPMplus-App/blob/main/npmplus/CHANGELOG.md">Änderungen</a><br>
+  <a href="https://github.com/seb5594/Home-Assistant-NPMplus-App/releases/tag/2026.12.19.2"><img src="https://img.shields.io/static/v1?label=App-Version&amp;message=2026.12.19.2&amp;color=1877A5&amp;style=flat" alt="App-Version" height="26"></a> <img src="https://img.shields.io/static/v1?label=Image-Pulls&amp;message=96&amp;color=1877A5&amp;style=flat" alt="Image-Pulls" height="26"><br>
+  <img src="https://img.shields.io/static/v1?label=Status&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="Status" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=Architektur%20%26%20Gr%C3%B6%C3%9Fe&amp;message=amd64%2097.4%20%C2%B7%20aarch64%2096.5%20MiB&amp;color=157F71&amp;style=flat" alt="Architektur &amp; Größe" height="22"> <img src="https://img.shields.io/static/v1?label=Mounts&amp;message=addon_config%20%28rw%29%20%C2%B7%20app%20configs&amp;color=B45309&amp;style=flat" alt="Mounts" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-NPMplus-App/stargazers"><img src="https://img.shields.io/github/stars/seb5594/Home-Assistant-NPMplus-App?label=stars&amp;style=flat" alt="stars" height="20"></a> <a href="https://github.com/seb5594/Home-Assistant-NPMplus-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-NPMplus-App/ci.yml?branch=main&amp;label=Pr%C3%BCfungen&amp;style=flat" alt="Prüfungen" height="20"></a> <img src="https://img.shields.io/static/v1?label=Laufzeittests&amp;message=28%20bestanden&amp;color=2F855A&amp;style=flat" alt="Laufzeittests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-NPMplus-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-NPMplus-App?label=Issues&amp;style=flat" alt="Issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-npmplus-app">Container-Image</a>
 </p>
@@ -341,7 +341,7 @@ Dienste mit kostenlosen Zertifikaten hinter HTTPS stellt. Verwaltet wird er in e
 <details>
 <summary>Build-, Image- und Repository-Details</summary>
 
-[Fixierter Commit e73c7ab](https://github.com/seb5594/Home-Assistant-NPMplus-App/commit/e73c7abf15b5c8febbf48ea6c3d642943895822e)
+[Fixierter Commit ae0b5e4](https://github.com/seb5594/Home-Assistant-NPMplus-App/commit/ae0b5e49748127ba7e6975f8a630e567edc76518)
 
 </details>
 
