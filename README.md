@@ -15,13 +15,13 @@ Welcome to my Home Assistant apps and add-ons! 🏠 From local backups to smart 
 
 ## Contents
 
-📦 **21 Apps** · ⬇ **2,017 known image pulls**
+📦 **21 Apps** · ⬇ **2,023 known image pulls**
 
 - <a href="#app-addon-rollback-manager-example-app"><strong>Example App</strong></a> · 0.1.0 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: —<br>  Starting point for a new Home Assistant app.
 - <a href="#app-assist-ai-router-assist_ai_router"><strong>Assist AI Router</strong></a> · 2026.12.25 · HA ≥ 2026.8.0 · Architecture: amd64, aarch64 · ⬇ Pulls: 25<br>  Connect Assist to multiple AI providers.
 - <a href="#app-caddy-forge-caddy-forge"><strong>Caddy Forge</strong></a> · 2026.11.21.10 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 59<br>  Build Caddy with the plugins you choose.
 - <a href="#app-cryptgeon-cryptgeon"><strong>Cryptgeon</strong></a> · 3.0.0-rc.4.2026.12.08.1 · Architecture: amd64, aarch64 · ⬇ Pulls: 28<br>  Ephemeral, client-side encrypted notes and file sharing from Home…
-- <a href="#app-docker-socket-proxy-docker-socket-proxy"><strong>Docker Socket Proxy</strong></a> · 1.0.1 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 31<br>  Read-only access to the Docker API.
+- <a href="#app-docker-socket-proxy-docker-socket-proxy"><strong>Docker Socket Proxy</strong></a> · 1.0.1 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 35<br>  Read-only access to the Docker API.
 - <a href="#app-enclosed-enclosed"><strong>Enclosed</strong></a> · 1.16.1-dev4 · Architecture: amd64, aarch64 · ⬇ Pulls: 24<br>  Experimental, client-side encrypted private-note alternative with Home…
 - <a href="#app-git-exporter-git-exporter"><strong>Home Assistant Git Exporter</strong></a> · 2.0.0-beta.4 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 158<br>  Export your HA configuration to Git.
 - <a href="#app-gitea-mcp-server-gitea_mcp_server"><strong>Gitea MCP-Server</strong></a> · 1.15.0 · Architecture: amd64, aarch64 · ⬇ Pulls: 132<br>  Connect MCP clients to your Gitea.
@@ -31,7 +31,7 @@ Welcome to my Home Assistant apps and add-ons! 🏠 From local backups to smart 
 - <a href="#app-npmplus-npmplus"><strong>NPMplus</strong></a> · 2026.12.19 · Architecture: amd64, aarch64 · ⬇ Pulls: 92<br>  Reverse proxy with TLS and HTTP/3.
 - <a href="#app-playstation-vr-camera-loader-sony_playstation_vr_camera_loader"><strong>Sony PlayStation VR Camera Loader</strong></a> · 1.0.0-beta.6 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 24<br>  Reuse your PlayStation camera for Assist.
 - <a href="#app-pocket-id-pocket-id"><strong>Pocket ID (v3.6.0)</strong></a> · 3.6.0-20261231 · HA ≥ 2026.12.0 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 537<br>  Home Assistant app for Pocket ID v3.1.0 with rootless execution,…
-- <a href="#app-privatebin-privatebin"><strong>PrivateBin</strong></a> · 2.1.1-5 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 204<br>  Encrypted, self-hosted paste sharing with Home Assistant Ingress
+- <a href="#app-privatebin-privatebin"><strong>PrivateBin</strong></a> · 2.1.1-5 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 206<br>  Encrypted, self-hosted paste sharing with Home Assistant Ingress
 - <a href="#app-renovate-renovate"><strong>Renovate</strong></a> · 45.60.5 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 360<br>  Keep repository dependencies up to date.
 - <a href="#app-rsync-local-rsync-local"><strong>Rsync Local</strong></a> · 1.75.2 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 74<br>  Back up HA files to a local USB drive.
 - <a href="#app-tuya-breaker-tuya_breaker"><strong>Tuya Breaker</strong></a> · 2026.11.26 · Architecture: amd64, aarch64, armv7, armhf, i386 · ⬇ Pulls: 31<br>  A workspace for compatible Tuya devices.
@@ -157,7 +157,7 @@ Read-only access to the Docker API over TCP, for Home Assistant. It is made for
 
 <p>
   📖 <a href="https://github.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App/blob/0b2d01814b585c095efdf31504473ee2dd037a20/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App/blob/main/docker-socket-proxy/CHANGELOG.md">Changelog</a><br>
-  <a href="https://github.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App/releases/tag/v1.0.1"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=1.0.1&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=31&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
+  <a href="https://github.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App/releases/tag/v1.0.1"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=1.0.1&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=35&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
   <img src="https://img.shields.io/static/v1?label=stage&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%2021.2%20%C2%B7%20aarch64%2021.3%20%C2%B7%20armv7%2019.7%20%C2%B7%20armhf%2020.3%20%C2%B7%20i386%2021.1%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Docker-Socket-Proxy-App/ci.yml?branch=main&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <img src="https://img.shields.io/static/v1?label=runtime%20tests&amp;message=47%20passed&amp;color=2F855A&amp;style=flat" alt="runtime tests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Docker-Socket-Proxy-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-docker-socket-proxy-app">Container image</a>
@@ -201,14 +201,14 @@ An experimental Home Assistant app that packages the open-source
 
 <a name="app-git-exporter-git-exporter"></a>
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Git-Exporter-Addon/7b84c8252e19dd67f6a3bc8c0d16656ec5053bdd/git-exporter/icon.png" height="48" alt=""><br>Home Assistant Git Exporter
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Git-Exporter-Addon/b55e13d2277dca4d4b80c1b37a5389feee7dfd04/git-exporter/icon.png" height="48" alt=""><br>Home Assistant Git Exporter
 
 Exports your Home Assistant configuration to one or more git repositories (GitHub, GitLab, Gitea, Bitbucket or your own server) and keeps them up to date. A web interface shows what would change before anything is pushed, which files the exclude rules keep out, and lets you adjust those rules with a click.
 
 <p>
-  📖 <a href="https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/blob/7b84c8252e19dd67f6a3bc8c0d16656ec5053bdd/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/blob/main/git-exporter/CHANGELOG.md">Changelog</a><br>
+  📖 <a href="https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/blob/b55e13d2277dca4d4b80c1b37a5389feee7dfd04/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/blob/main/git-exporter/CHANGELOG.md">Changelog</a><br>
   <a href="https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/releases"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=Beta%204&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=158&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
-  <img src="https://img.shields.io/static/v1?label=stage&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%2043.6%20%C2%B7%20aarch64%2043.5%20%C2%B7%20armv7%2040.1%20%C2%B7%20armhf%2041.3%20%C2%B7%20i386%2043.0%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"> <img src="https://img.shields.io/static/v1?label=mounts%20%28read-only%29&amp;message=app%20configs%20%C2%B7%20config%20%C2%B7%20local%20apps&amp;color=157F71&amp;style=flat" alt="mounts (read-only)" height="22"><br>
+  <img src="https://img.shields.io/static/v1?label=stage&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%2044.6%20%C2%B7%20aarch64%2044.5%20%C2%B7%20armv7%2041.1%20%C2%B7%20armhf%2042.4%20%C2%B7%20i386%2044.0%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"> <img src="https://img.shields.io/static/v1?label=mounts%20%28read-only%29&amp;message=app%20configs%20%C2%B7%20config%20%C2%B7%20local%20apps&amp;color=157F71&amp;style=flat" alt="mounts (read-only)" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/stargazers"><img src="https://img.shields.io/github/stars/seb5594/Home-Assistant-Git-Exporter-Addon?label=stars&amp;style=flat" alt="stars" height="20"></a> <a href="https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/forks"><img src="https://img.shields.io/github/forks/seb5594/Home-Assistant-Git-Exporter-Addon?label=forks&amp;style=flat" alt="forks" height="20"></a> <a href="https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Git-Exporter-Addon/ci.yml?branch=main&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <img src="https://img.shields.io/static/v1?label=runtime%20tests&amp;message=49%20passed&amp;color=2F855A&amp;style=flat" alt="runtime tests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Git-Exporter-Addon?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-git-exporter-app">Container image</a>
 </p>
@@ -216,7 +216,7 @@ Exports your Home Assistant configuration to one or more git repositories (GitHu
 <details>
 <summary>Build, image and repository details</summary>
 
-[Pinned commit 7b84c82](https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/commit/7b84c8252e19dd67f6a3bc8c0d16656ec5053bdd)
+[Pinned commit b55e13d](https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/commit/b55e13d2277dca4d4b80c1b37a5389feee7dfd04)
 
 </details>
 
@@ -408,7 +408,7 @@ PrivateBin lets you share a short note, a piece of code, or a small attachment t
 
 <p>
   📖 <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/blob/24ce7e956a06734f052df837ee14ef2faf110ec2/README.md">Source &amp; documentation</a> · <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/blob/dev/privatebin/CHANGELOG.md">Changelog</a><br>
-  <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/releases/tag/v2.1.1-5"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=2.1.1-5&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=204&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
+  <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/releases/tag/v2.1.1-5"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=2.1.1-5&amp;color=1877A5&amp;style=flat" alt="app version" height="26"></a> <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=206&amp;color=1877A5&amp;style=flat" alt="image pulls" height="26"><br>
   <img src="https://img.shields.io/static/v1?label=stage&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="stage" height="22"> <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="22"> <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%2025.6%20%C2%B7%20aarch64%2025.6%20%C2%B7%20armv7%2023.9%20%C2%B7%20armhf%2024.8%20%C2%B7%20i386%2025.9%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="22"> <img src="https://img.shields.io/static/v1?label=mounts%20%28read-write%29&amp;message=app_config&amp;color=B45309&amp;style=flat" alt="mounts (read-write)" height="22"><br>
   <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-PrivateBin-App/ci.yml?branch=dev&amp;label=checks&amp;style=flat" alt="checks" height="20"></a> <img src="https://img.shields.io/static/v1?label=runtime%20tests&amp;message=1%20passed&amp;color=2F855A&amp;style=flat" alt="runtime tests" height="20"> <a href="https://github.com/seb5594/Home-Assistant-PrivateBin-App/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-PrivateBin-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
   📦 <a href="https://github.com/users/seb5594/packages/container/package/hass-privatebin-app">Container image</a>
