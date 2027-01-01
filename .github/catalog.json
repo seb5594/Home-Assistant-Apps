@@ -5,7 +5,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Assist-AI-Router-App",
-    "commit": "da519ac0572c36b7d308f613c72269a8b09a6bc8"
+    "commit": "05fe78d5da7099633e3049db0e9708872c4a3db4"
   },
   {
     "repository": "seb5594/Home-Assistant-Caddy-Forge-App",
@@ -61,7 +61,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Renovate-App",
-    "commit": "181de92fea6fe0c622a77885a44b8e316d800bd2"
+    "commit": "ee92f6182c4d8f56f164f0290211512b94e0d11d"
   },
   {
     "repository": "seb5594/Home-Assistant-Rsync-Local-Addon",
