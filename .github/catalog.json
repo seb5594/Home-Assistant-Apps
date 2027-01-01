@@ -17,7 +17,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Docker-Socket-Proxy-App",
-    "commit": "d31cf9ac7e543cfff7e15c36a35d12630164dc95"
+    "commit": "4d00ae40dcb10a311992b788eea062491b66fa28"
   },
   {
     "repository": "seb5594/Home-Assistant-Enclosed-App",
@@ -25,11 +25,11 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Git-Exporter-Addon",
-    "commit": "04b39df22beae6142d21c887118f93b29bea2570"
+    "commit": "7b84c8252e19dd67f6a3bc8c0d16656ec5053bdd"
   },
   {
     "repository": "seb5594/Home-Assistant-Gitea-MCP-Server-App",
-    "commit": "b4b2ae6e29db6b0bc0fc4fcfbf59ab668c06ae3b"
+    "commit": "4b0aa54f8809e7c384453f5e955f22771ed921a2"
   },
   {
     "repository": "seb5594/Home-Assistant-Gitea-Mirror-App",
@@ -37,11 +37,11 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Gitea-Runner-App",
-    "commit": "1e0a3264a107f880ff6dddebfff9f6f486b5072a"
+    "commit": "4840565c765f59a4b3eddf4f6757afd7218f77a4"
   },
   {
     "repository": "seb5594/Home-Assistant-Mail-Forwarder-App",
-    "commit": "d86430ebfcad8b43c5f65dfc8f8d8011a8238d43"
+    "commit": "76ad120394ec9e4d7f279c4b256835b11cce6f1f"
   },
   {
     "repository": "seb5594/Home-Assistant-NPMplus-App",
@@ -57,7 +57,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-PrivateBin-App",
-    "commit": "34fb44cb89f943a3344e90ef152f30392ad0c075"
+    "commit": "79ca8a9c025ee44e043a3f5a54d600ffa15a557a"
   },
   {
     "repository": "seb5594/Home-Assistant-Renovate-App",
@@ -65,7 +65,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-Rsync-Local-Addon",
-    "commit": "5ecf4ab261fb50a27c498fd033aece19ee20988b"
+    "commit": "5be524c2be4f945f79584357c290dbb92bd27e4a"
   },
   {
     "repository": "seb5594/Home-Assistant-Tuya-Breaker-App",
@@ -77,7 +77,7 @@
   },
   {
     "repository": "seb5594/Home-Assistant-WiFi-Drone-App",
-    "commit": "344b22981e1ddfc6a05227d25f3587ed8d6b872d"
+    "commit": "0bcde900998494d001def876198303f0c8940814"
   },
   {
     "repository": "seb5594/Home-Assistant-WiFi-Helper-App",
